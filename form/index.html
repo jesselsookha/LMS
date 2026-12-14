@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LMS.md — Prompt Generator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="header__inner">
+      <div class="header__brand">
+        <a href="../index.html" class="header__logo">LMS.md</a>
+        <span class="header__tagline">Prompt Generator</span>
+      </div>
+      <div class="header__actions">
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">
+          <span class="theme-toggle__icon">☾</span>
+        </button>
+        <a href="../index.html" class="header__link">Back to Documentation</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- INSTRUCTIONS — full width, with LMS.md context -->
+  <section class="instructions">
+    <div class="instructions__inner">
+      <h1>Generate a Custom Prompt</h1>
+      <p>
+        This form helps you create a customised prompt for generating a Lecturer Marking Guide
+        using <strong>LMS.md</strong> — the Lecturer Marking Specification Framework.
+      </p>
+      <p>
+        LMS.md is a framework that helps lecturers produce consistent, evidence-based marking guides
+        from their assessment rubrics. It is not a marking tool — it helps you prepare to mark
+        consistently. The framework is documented in full on the <a href="../index.html">documentation site</a>,
+        and you can <a href="../downloads/LMS-v4.md">download LMS.md</a> to provide alongside the prompt.
+      </p>
+      <p>
+        This form asks you to select your assessment type, configure your preferences, and declare
+        what materials you have available. It then generates a prompt that you can copy into a
+        conversation with an AI assistant. The AI will follow the LMS.md process to produce a
+        Lecturer Marking Guide for your assessment.
+      </p>
+      <p class="instructions__note">
+        <strong>Note:</strong> The prompt is not a marking tool. It helps you prepare to mark
+        consistently. You will still provide your assessment materials in the conversation, and
+        the AI will guide you through the process step by step.
+      </p>
+    </div>
+  </section>
+
+  <!-- MAIN LAYOUT -->
+  <div class="layout">
+
+    <!-- LEFT SIDEBAR — Checklist -->
+    <aside class="sidebar">
+      <div class="sidebar__inner">
+        <h2 class="sidebar__title">Progress</h2>
+        <div class="progress">
+          <div class="progress__bar">
+            <div id="progress-fill" class="progress__fill"></div>
+          </div>
+          <p class="progress__text"><span id="progress-count">0</span> of <span id="progress-total">11</span> required fields completed</p>
+        </div>
+
+        <nav class="checklist" aria-label="Form progress">
+          <h3 class="checklist__heading">Required</h3>
+          <ul class="checklist__list">
+            <li class="checklist__item" data-target="field-variant">
+              <span class="checklist__status">○</span>
+              <span class="checklist__label">Prompt Variant</span>
+            </li>
+            <li class="checklist__item" data-target="field-assessment-type">
+              <span class="checklist__status">○</span>
+              <span class="checklist__label">Assessment Type</span>
+            </li>
+            <li class="checklist__item" data-target="field-assessment-format">
+              <span class="checklist__status">○</span>
+              <span class="checklist__label">Assessment Format</span>
+            </li>
+            <li class="checklist__item" data-target="field-assessment-structure">
+              <span class="checklist__status">○</span>
+              <span class="checklist__label">Assessment Structure</span>
+            </li>
+            <li class="checklist__item" data-target="field-marking-scale">
+              <span class="checklist__status">○</span>
+              <span class="checklist__label">Marking Scale</span>
+            </li>
+            <li class="checklist__item" data-target="field-deduction-conventions">
+              <span class="checklist__status">○</span>
+              <span class="checklist__label">Deduction Conventions</span>
+            </li>
+            <li class="checklist__item" data-target="field-feedback-voice">
+              <span class="checklist__status">○</span>
+              <span class="checklist__label">Feedback Voice</span>
+            </li>
+            <li class="checklist__item" data-target="field-referencing-standard">
+              <span class="checklist__status">○</span>
+              <span class="checklist__label">Referencing Standard</span>
+            </li>
+            <li class="checklist__item" data-target="field-moderation-requirements">
+              <span class="checklist__status">○</span>
+              <span class="checklist__label">Moderation Requirements</span>
+            </li>
+            <li class="checklist__item" data-target="field-output-preferences">
+              <span class="checklist__status">○</span>
+              <span class="checklist__label">Output Preferences</span>
+            </li>
+            <li class="checklist__item" data-target="field-materials">
+              <span class="checklist__status">○</span>
+              <span class="checklist__label">Materials Available</span>
+            </li>
+          </ul>
+
+          <h3 class="checklist__heading checklist__heading--optional">Optional</h3>
+          <ul class="checklist__list">
+            <li class="checklist__item checklist__item--optional" data-target="field-sample-feedback">
+              <span class="checklist__status">○</span>
+              <span class="checklist__label">Sample Feedback Comments</span>
+            </li>
+            <li class="checklist__item checklist__item--optional" data-target="field-additional">
+              <span class="checklist__status">○</span>
+              <span class="checklist__label">Additional Preferences</span>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </aside>
+
+    <!-- RIGHT CONTENT — Form -->
+    <main class="content">
+      <form id="prompt-form" class="form" novalidate>
+
+        <!-- 1. Prompt Variant -->
+        <fieldset class="form__group" id="field-variant">
+          <legend class="form__legend">1. Prompt Variant</legend>
+          <p class="form__hint">Select the variant that best matches your assessment type.</p>
+          <select name="variant" id="variant" class="form__select" required>
+            <option value="">— Select a variant —</option>
+            <option value="general">General</option>
+            <option value="theory">Theory</option>
+            <option value="practical">Practical</option>
+            <option value="poe">PoE (Portfolio of Evidence)</option>
+            <option value="exam">Exam</option>
+            <option value="group">Group Work</option>
+          </select>
+        </fieldset>
+
+        <!-- 2. Assessment Type -->
+        <fieldset class="form__group" id="field-assessment-type">
+          <legend class="form__legend">2. Assessment Type</legend>
+          <p class="form__hint">What is being assessed? "Practical" covers any artefact intended to be used — code, designs, posters, slides, forms, checklists.</p>
+          <div class="form__radios">
+            <label class="form__radio"><input type="radio" name="assessment-type" value="theory" required> Theory</label>
+            <label class="form__radio"><input type="radio" name="assessment-type" value="practical" required> Practical</label>
+            <label class="form__radio"><input type="radio" name="assessment-type" value="mixed" required> Mixed</label>
+          </div>
+        </fieldset>
+
+        <!-- 3. Assessment Format -->
+        <fieldset class="form__group" id="field-assessment-format">
+          <legend class="form__legend">3. Assessment Format</legend>
+          <p class="form__hint">How is the assessment delivered?</p>
+          <select name="assessment-format" id="assessment-format" class="form__select" required>
+            <option value="">— Select a format —</option>
+            <option value="assignment">Assignment</option>
+            <option value="test">Test</option>
+            <option value="exam">Exam</option>
+            <option value="presentation">Presentation</option>
+            <option value="portfolio">Portfolio</option>
+          </select>
+        </fieldset>
+
+        <!-- 4. Assessment Structure -->
+        <fieldset class="form__group" id="field-assessment-structure">
+          <legend class="form__legend">4. Assessment Structure</legend>
+          <p class="form__hint">How does the assessment relate to other assessments?</p>
+          <select name="assessment-structure" id="assessment-structure" class="form__select" required>
+            <option value="">— Select a structure —</option>
+            <option value="standalone">Standalone</option>
+            <option value="continuous">Continuous (PoE)</option>
+            <option value="group">Group</option>
+            <option value="individual">Individual</option>
+          </select>
+        </fieldset>
+
+        <!-- 5. Marking Scale -->
+        <fieldset class="form__group" id="field-marking-scale">
+          <legend class="form__legend">5. Marking Scale</legend>
+          <p class="form__hint">What scale is used for marking?</p>
+          <select name="marking-scale" id="marking-scale" class="form__select" required>
+            <option value="">— Select a scale —</option>
+            <option value="0-100">0–100</option>
+            <option value="0-10">0–10</option>
+            <option value="a-f">A–F</option>
+            <option value="pass-fail">Pass / Fail</option>
+          </select>
+        </fieldset>
+
+        <!-- 6. Deduction Conventions -->
+        <fieldset class="form__group" id="field-deduction-conventions">
+          <legend class="form__legend">6. Deduction Conventions</legend>
+          <p class="form__hint">How should deductions be expressed?</p>
+          <select name="deduction-conventions" id="deduction-conventions" class="form__select" required>
+            <option value="">— Select a convention —</option>
+            <option value="descriptive">Descriptive bands</option>
+            <option value="fixed">Fixed ranges</option>
+            <option value="checklist">Checklist-based</option>
+          </select>
+        </fieldset>
+
+        <!-- 7. Feedback Voice -->
+        <fieldset class="form__group" id="field-feedback-voice">
+          <legend class="form__legend">7. Feedback Voice</legend>
+          <p class="form__hint">How should feedback be written?</p>
+          <select name="feedback-voice" id="feedback-voice" class="form__select" required>
+            <option value="">— Select a voice —</option>
+            <option value="developmental">Developmental (default)</option>
+            <option value="formal">Formal Academic</option>
+            <option value="direct">Direct and Concise</option>
+            <option value="supportive">Supportive</option>
+            <option value="technical">Technical</option>
+            <option value="balanced">Balanced</option>
+          </select>
+        </fieldset>
+
+        <!-- 8. Referencing Standard -->
+        <fieldset class="form__group" id="field-referencing-standard">
+          <legend class="form__legend">8. Referencing Standard</legend>
+          <p class="form__hint">Which referencing style is required? (Optional for exams.)</p>
+          <select name="referencing-standard" id="referencing-standard" class="form__select">
+            <option value="">— Select a standard —</option>
+            <option value="harvard">Harvard</option>
+            <option value="apa">APA</option>
+            <option value="mla">MLA</option>
+            <option value="chicago">Chicago</option>
+            <option value="institution">Institution-specific</option>
+          </select>
+        </fieldset>
+
+        <!-- 9. Moderation Requirements -->
+        <fieldset class="form__group" id="field-moderation-requirements">
+          <legend class="form__legend">9. Moderation Requirements</legend>
+          <p class="form__hint">What level of moderation applies?</p>
+          <select name="moderation-requirements" id="moderation-requirements" class="form__select" required>
+            <option value="">— Select a requirement —</option>
+            <option value="single">Single marker</option>
+            <option value="second">Second marker</option>
+            <option value="external">External examiner</option>
+            <option value="panel">Moderation panel</option>
+          </select>
+        </fieldset>
+
+        <!-- 10. Output Preferences -->
+        <fieldset class="form__group" id="field-output-preferences">
+          <legend class="form__legend">10. Output Preferences</legend>
+          <p class="form__hint">What format(s) should the Lecturer Marking Guide be exported in? (Select at least one.)</p>
+          <div class="form__checkboxes">
+            <label class="form__checkbox"><input type="checkbox" name="output" value="markdown"> Markdown</label>
+            <label class="form__checkbox"><input type="checkbox" name="output" value="word"> Word</label>
+            <label class="form__checkbox"><input type="checkbox" name="output" value="excel"> Excel</label>
+            <label class="form__checkbox"><input type="checkbox" name="output" value="pdf"> PDF</label>
+            <label class="form__checkbox"><input type="checkbox" name="output" value="core-table"> Core table only</label>
+            <label class="form__checkbox"><input type="checkbox" name="output" value="core-supplemental"> Core table + supplemental page</label>
+            <label class="form__checkbox"><input type="checkbox" name="output" value="extended"> Extended guide</label>
+          </div>
+        </fieldset>
+
+        <!-- 11. Materials Available -->
+        <fieldset class="form__group" id="field-materials">
+          <legend class="form__legend">11. Materials Available</legend>
+          <p class="form__hint">Select all materials you have available. (At least one is required.)</p>
+          <div class="form__checkboxes">
+            <label class="form__checkbox"><input type="checkbox" name="materials" value="brief"> Assignment Brief</label>
+            <label class="form__checkbox"><input type="checkbox" name="materials" value="rubric"> Rubric</label>
+            <label class="form__checkbox"><input type="checkbox" name="materials" value="memorandum"> Memorandum</label>
+            <label class="form__checkbox"><input type="checkbox" name="materials" value="past-examples"> Past Examples</label>
+            <label class="form__checkbox"><input type="checkbox" name="materials" value="learning-outcomes"> Learning Outcomes</label>
+            <label class="form__checkbox"><input type="checkbox" name="materials" value="policies"> Assessment Policies</label>
+            <label class="form__checkbox"><input type="checkbox" name="materials" value="moderation"> Moderation Guidelines</label>
+          </div>
+        </fieldset>
+
+        <!-- Optional: Sample Feedback Comments -->
+        <fieldset class="form__group form__group--optional" id="field-sample-feedback">
+          <legend class="form__legend">Optional: Sample Feedback Comments</legend>
+          <p class="form__hint">Paste sample comments to infer your feedback voice. (Optional.)</p>
+          <textarea name="sample-feedback" id="sample-feedback" class="form__textarea" rows="4" placeholder="Example: 'The analysis is strong, but the conclusion does not follow from the evidence.'"></textarea>
+        </fieldset>
+
+        <!-- Optional: Additional Preferences -->
+        <fieldset class="form__group form__group--optional" id="field-additional">
+          <legend class="form__legend">Optional: Additional Preferences</legend>
+          <p class="form__hint">Any other preferences? (Optional.)</p>
+          <textarea name="additional" id="additional" class="form__textarea" rows="3" placeholder="e.g., 'Prefer concise feedback', 'Use British spelling'"></textarea>
+        </fieldset>
+
+        <!-- Actions -->
+        <div class="form__actions">
+          <button type="submit" id="generate-btn" class="btn btn--primary" disabled>Generate Prompt</button>
+          <button type="button" id="reset-btn" class="btn btn--danger">Reset</button>
+        </div>
+        <p class="form__error" id="form-error" hidden>Please complete all required fields before generating.</p>
+      </form>
+
+      <!-- Output -->
+      <section class="output" id="output" hidden>
+        <h2 class="output__title">Your Prompt</h2>
+        <p class="output__hint">Copy the text below into your conversation with an AI assistant.</p>
+        <textarea id="output-text" class="output__text" rows="16" readonly></textarea>
+        <div class="output__actions">
+          <button id="copy-btn" class="btn btn--primary">Copy</button>
+          <button id="download-btn" class="btn btn--secondary">Download .txt</button>
+          <button id="new-btn" class="btn btn--secondary">New Prompt</button>
+        </div>
+
+        <!-- What Happens Next — outside the text block -->
+        <div class="output__next">
+          <h3 class="output__next-title">What Happens Next</h3>
+          <ol class="output__next-list">
+            <li>The AI will acknowledge the process and ask the intake questions.</li>
+            <li>You will provide your assessment materials and answer the intake questions.</li>
+            <li>The AI will present <strong>Checkpoint 1 — Intake Confirmation</strong>. You will confirm or correct.</li>
+            <li>The AI will extract and infer the marking guidance, then present <strong>Checkpoint 2 — Evidence Gate</strong>. You will confirm or correct.</li>
+            <li>The AI will generate the Lecturer Marking Guide, then present <strong>Checkpoint 3 — Output Validation</strong>. You will review and confirm.</li>
+            <li>The AI will export the guide in the format(s) you requested.</li>
+          </ol>
+          <p class="output__next-hint">
+            For more detail, see the <a href="../index.html">documentation</a>.
+            You can also <a href="../downloads/LMS-v4.md">download LMS.md</a> to provide alongside the prompt.
+          </p>
+        </div>
+
+        <div id="tooltip" class="tooltip" role="status" aria-live="polite">Copied!</div>
+      </section>
+
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

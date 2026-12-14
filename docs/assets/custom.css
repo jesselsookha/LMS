@@ -1,0 +1,136 @@
+/* =============================================================================
+   LMS.md Documentation — Custom Colour Scheme
+   Palette:
+     Pale Amber    #F1E379
+     Honeydew      #D0E1CB
+     Muted Teal    #87BBA2
+     Blue Slate    #5D737E
+     Black Cherry  #500303
+   ============================================================================= */
+
+[data-md-color-scheme="default"] {
+  /* Primary — Blue Slate (anchors the header cleanly) */
+  --md-primary-fg-color: #5D737E;
+  --md-primary-fg-color--light: #7A8E99;
+  --md-primary-fg-color--dark: #3D4F58;
+  --md-primary-bg-color: #FFFFFF;
+  --md-primary-bg-color--light: #F8FAF7;
+
+  /* Accent — Black Cherry (high-contrast links & active states) */
+  --md-accent-fg-color: #500303;
+  --md-accent-fg-color--transparent: rgba(80, 3, 3, 0.08);
+  --md-accent-bg-color: #F1E379;
+  --md-accent-bg-color--light: #F5EB9A;
+
+  /* Text — Deepened Slate for readability, Blue Slate for secondary */
+  --md-default-fg-color: #263136;
+  --md-default-fg-color--light: #5D737E;
+  --md-default-fg-color--lighter: #7A8E99;
+  --md-default-fg-color--lightest: #D0E1CB;
+
+  /* Background — Crisp off-white with Honeydew accents */
+  --md-default-bg-color: #FAFDF9;
+  --md-default-bg-color--light: #FFFFFF;
+  --md-default-bg-color--lighter: #F0F5EE;
+  --md-default-bg-color--lightest: #D0E1CB;
+
+  /* Code & Footer */
+  --md-code-fg-color: #263136;
+  --md-code-bg-color: #EDF3EB;
+  --md-footer-fg-color: #263136;
+  --md-footer-bg-color: #D0E1CB;
+}
+
+/* -----------------------------------------------------------------------------
+   DARK MODE
+----------------------------------------------------------------------------- */
+[data-md-color-scheme="slate"] {
+  /* Primary — Deep Slate with Muted Teal accents */
+  --md-primary-fg-color: #252F34;
+  --md-primary-fg-color--light: #3D4F58;
+  --md-primary-fg-color--dark: #181F23;
+  --md-primary-bg-color: #D0E1CB;
+  --md-primary-bg-color--light: #87BBA2;
+
+  /* Accent — Pale Amber (shines on dark backgrounds) */
+  --md-accent-fg-color: #F1E379;
+  --md-accent-fg-color--transparent: rgba(241, 227, 121, 0.12);
+  --md-accent-bg-color: #500303;
+  --md-accent-bg-color--light: #7A1A1A;
+
+  /* Text — Soft Honeydew */
+  --md-default-fg-color: #E2EDE0;
+  --md-default-fg-color--light: #B8C9B3;
+  --md-default-fg-color--lighter: #87BBA2;
+  --md-default-fg-color--lightest: #3D4F58;
+
+  /* Background — Deep Slate */
+  --md-default-bg-color: #181F23;
+  --md-default-bg-color--light: #20292E;
+  --md-default-bg-color--lighter: #2A353B;
+  --md-default-bg-color--lightest: #354249;
+
+  /* Code & Footer */
+  --md-code-fg-color: #D0E1CB;
+  --md-code-bg-color: #20292E;
+  --md-footer-fg-color: #D0E1CB;
+  --md-footer-bg-color: #13181B;
+}
+
+/* Optional: Use Muted Teal & Pale Amber for custom highlights/borders */
+.md-typeset a:hover {
+  color: #87BBA2;
+}
+[data-md-color-scheme="default"] .md-header {
+  border-bottom: 3px solid #87BBA2;
+}
+
+
+/* -----------------------------------------------------------------------------
+   TYPOGRAPHY
+   ----------------------------------------------------------------------------- */
+
+html {
+  font-size: 112.5%; /* originally 125%, adjusted down to 112.5% */
+}
+
+body {
+  font-family: 'Manrope', sans-serif;
+   font-size: 0.9rem; 
+}
+
+code, pre, kbd {
+  font-family: 'Fira Mono', monospace;
+   font-size: 0.7rem;
+}
+
+/* Reduce body text size slightly */
+.md-typeset {
+  font-size: 0.9rem; /* Default is usually 0.8rem or 0.9rem depending on version */
+}
+
+.md-typeset h1 { font-size: 1.8rem; }
+
+.md-nav__link,
+.md-nav--secondary .md-nav__link {
+  font-size: 0.75rem;
+}
+
+/* Force long lines in code blocks to wrap */
+.md-typeset pre > code {
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+/* Ensure wide tables scroll horizontally within their container */
+.md-typeset table:not([class]) {
+  display: block;
+  width: fit-content;
+  max-width: 90%;
+  overflow-x: auto;
+}
+
+.md-typeset table:not([class]) tbody tr:nth-child(odd) {
+  background-color: var(--md-default-fg-color--lightest);
+}
+

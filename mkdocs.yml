@@ -1,0 +1,190 @@
+# =============================================================================
+# LMS.md Documentation Site — MkDocs Configuration
+# =============================================================================
+
+site_name: LMS.md
+site_description: Lecturer Marking Specification Framework
+site_author: Jessel Sookha
+site_url: https://jesselsookha.github.io/LMS/
+
+# Repository
+repo_name: jesselsookha/LMS
+repo_url: https://github.com/jesselsookha/LMS
+
+# Copyright
+copyright: Copyright &copy; 2026 Jessel Sookha
+
+# =============================================================================
+# THEME — Material for MkDocs
+# =============================================================================
+theme:
+  name: material
+  language: en
+
+  # Logo and favicon (add your own files to docs/assets/)
+  # logo: assets/logo.png
+  # favicon: assets/favicon.png
+
+  # ---------------------------------------------------------------------------
+  # Colour Scheme
+  # ---------------------------------------------------------------------------
+  palette:
+    # Light mode
+    - scheme: default
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    # Dark mode
+    - scheme: slate
+      primary: custom
+      accent: custom
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+
+  # ---------------------------------------------------------------------------
+  # Fonts
+  # ---------------------------------------------------------------------------
+  font:
+    text: Manrope
+    code: Fira Mono
+
+  # ---------------------------------------------------------------------------
+  # Navigation Features
+  # ---------------------------------------------------------------------------
+  features:
+    # Navigation — left sidebar with sections
+    - navigation.sections          # Top-level items as groups in sidebar
+    - navigation.expand            # Expand all sections by default
+    - navigation.indexes           # Section index pages
+    - navigation.top               # Back-to-top button
+    - navigation.tracking          # Update URL with current anchor
+    - navigation.instant           # Instant loading (SPA-like)
+
+    # Search
+    - search.suggest               # Search suggestions
+    - search.highlight             # Highlight search matches
+    - search.share                 # Share search results
+
+    # Code
+    - content.code.copy            # Copy button on code blocks
+    - content.code.annotate        # Code annotations
+
+    # Table of Contents — right sidebar (default)
+    - toc.follow                   # TOC follows scroll position
+
+    # Footer — previous/next page links (CORRECTED: was "fotter")
+    - navigation.footer
+
+  # ---------------------------------------------------------------------------
+  # Custom directory for CSS overrides
+  # ---------------------------------------------------------------------------
+  custom_dir: docs/overrides
+
+# =============================================================================
+# EXTRA CSS — Custom colours and fonts
+# =============================================================================
+extra_css:
+  - assets/custom.css
+
+# =============================================================================
+# MARKDOWN EXTENSIONS
+# =============================================================================
+markdown_extensions:
+  # Python Markdown
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - toc:
+      permalink: true
+      toc_depth: 3
+
+  # Python Markdown Extensions
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.betterem:
+      smart_enable: all
+  - pymdownx.caret
+  - pymdownx.details
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.keys
+  - pymdownx.mark
+  - pymdownx.smartsymbols
+  - pymdownx.snippets
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.tilde
+
+# =============================================================================
+# PLUGINS
+# =============================================================================
+plugins:
+  - search
+  # - extrafiles:   # Uncomment after installing mkdocs-extrafiles
+  #     files:
+  #       - src: form/  # Copy form/ into built site
+  #         dest: form/
+
+# =============================================================================
+# NAVIGATION
+# =============================================================================
+nav:
+  - Home: index.md
+  - Part 1 — Foundations: part-1-foundations.md
+  - Part 2 — The Generation Process: part-2-generation-process.md
+  - Part 3 — The Marking Specification Structure: part-3-marking-structure.md
+  - Part 4 — Assessment Type Guidance: part-4-assessment-types.md
+  - Part 5 — Institutional Configuration: part-5-configuration.md
+  - Part 6 — Worked Examples: part-6-worked-examples.md
+  - Part 7 — The Universal Prompt: part-7-universal-prompt.md
+  - Appendix A — Criterion-Level Marking Template: appendix-a-marking-template.md
+  - Appendix B — Theory Rubric Performance Level Table: appendix-b-theory-tables.md
+  - Appendix C — Practical Rubric Performance Level Table: appendix-c-practical-tables.md
+  - Appendix D — Feedback Comment Bank: appendix-d-feedback-bank.md
+  - Appendix E — Moderation Checklist: appendix-e-moderation-checklist.md
+  - Appendix F — Glossary: appendix-f-glossary.md
+  - Downloads:
+    - Overview: downloads/index.md
+    - Full LMS.md (V4): downloads/LMS-v4.md
+  - Prompt Generator: form/index.html
+
+# =============================================================================
+# EXTRA
+# =============================================================================
+extra:
+  # Social links (top bar)
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/jesselsookha
+      name: Jessel Sookha on GitHub
+    - icon: fontawesome/brands/linkedin
+      link: https://www.linkedin.com/in/jesselsookha/
+      name: Jessel Sookha on LinkedIn
+
+  # Generator (optional)
+  generator: false
+
+# =============================================================================
+# EXTRA JAVASCRIPT (for Mermaid)
+# =============================================================================
+extra_javascript:
+  - https://unpkg.com/mermaid@10/dist/mermaid.min.js

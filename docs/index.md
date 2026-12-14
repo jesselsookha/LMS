@@ -42,4 +42,4 @@ This document is organised into seven parts and six appendices:
 
 Ready to create a Lecturer Marking Guide? Use the online form to select your assessment type, configure your preferences, and generate a prompt to start your conversation.
 
-<a href="./LMS/form/index.html" class="md-button md-button--primary">Go to the Prompt Generator</a>
+<a href="./form/index.html" class="md-button md-button--primary">Go to the Prompt Generator</a>

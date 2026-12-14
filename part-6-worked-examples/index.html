@@ -1,0 +1,3132 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Lecturer Marking Specification Framework">
+      
+      
+        <meta name="author" content="Jessel Sookha">
+      
+      
+        <link rel="canonical" href="https://jesselsookha.github.io/LMS/part-6-worked-examples/">
+      
+      
+        <link rel="prev" href="../part-5-configuration/">
+      
+      
+        <link rel="next" href="../part-7-universal-prompt/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Part 6 — Worked Examples - LMS.md</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Manrope:300,300i,400,400i,700,700i%7CFira+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Manrope";--md-code-font:"Fira Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/custom.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#part-6-worked-examples" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="LMS.md" class="md-header__button md-logo" aria-label="LMS.md" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            LMS.md
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Part 6 — Worked Examples
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Share" aria-label="Share" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/jesselsookha/LMS" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    jesselsookha/LMS
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="LMS.md" class="md-nav__button md-logo" aria-label="LMS.md" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    LMS.md
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/jesselsookha/LMS" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    jesselsookha/LMS
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../part-1-foundations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 1 — Foundations
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../part-2-generation-process/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 2 — The Generation Process
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../part-3-marking-structure/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 3 — The Marking Specification Structure
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../part-4-assessment-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 4 — Assessment Type Guidance
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../part-5-configuration/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 5 — Institutional Configuration
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 6 — Worked Examples
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 6 — Worked Examples
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#61-overview-of-the-worked-examples" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.1 Overview of the Worked Examples
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#62-practical-assignment-poe-wede5020-part-3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.2 Practical Assignment (PoE) — WEDE5020 Part 3
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#63-theory-assignment-business-management-report" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.3 Theory Assignment — Business Management Report
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#64-theory-exam-short-answer-and-essay" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.4 Theory Exam — Short Answer and Essay
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#65-mixed-presentation-capstone-project" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.5 Mixed Presentation — Capstone Project
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#66-practical-test-web-development-test" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.6 Practical Test — Web Development Test
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#67-practical-assignment-poster-design-health-awareness-campaign" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.7 Practical Assignment (Poster Design) — Health Awareness Campaign
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#68-summary-of-worked-examples" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.8 Summary of Worked Examples
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../part-7-universal-prompt/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 7 — The Universal Prompt
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../appendix-a-marking-template/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Appendix A — Criterion-Level Marking Template
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../appendix-b-theory-tables/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Appendix B — Theory Rubric Performance Level Table
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../appendix-c-practical-tables/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Appendix C — Practical Rubric Performance Level Table
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../appendix-d-feedback-bank/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Appendix D — Feedback Comment Bank
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../appendix-e-moderation-checklist/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Appendix E — Moderation Checklist
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../appendix-f-glossary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Appendix F — Glossary
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_15" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../downloads/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Downloads
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_15" id="__nav_15_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_15_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_15">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Downloads
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../downloads/LMS-v4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Full LMS.md (V4)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#61-overview-of-the-worked-examples" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.1 Overview of the Worked Examples
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#62-practical-assignment-poe-wede5020-part-3" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.2 Practical Assignment (PoE) — WEDE5020 Part 3
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#63-theory-assignment-business-management-report" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.3 Theory Assignment — Business Management Report
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#64-theory-exam-short-answer-and-essay" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.4 Theory Exam — Short Answer and Essay
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#65-mixed-presentation-capstone-project" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.5 Mixed Presentation — Capstone Project
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#66-practical-test-web-development-test" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.6 Practical Test — Web Development Test
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#67-practical-assignment-poster-design-health-awareness-campaign" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.7 Practical Assignment (Poster Design) — Health Awareness Campaign
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#68-summary-of-worked-examples" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        6.8 Summary of Worked Examples
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="part-6-worked-examples">Part 6 — Worked Examples<a class="headerlink" href="#part-6-worked-examples" title="Permanent link">&para;</a></h1>
+<h3 id="61-overview-of-the-worked-examples">6.1 Overview of the Worked Examples<a class="headerlink" href="#61-overview-of-the-worked-examples" title="Permanent link">&para;</a></h3>
+<p>Part 6 provides six worked examples, each demonstrating a different combination of the three dimensions (mode, format, structure):</p>
+<table>
+<thead>
+<tr>
+<th>Example</th>
+<th>Mode</th>
+<th>Format</th>
+<th>Structure</th>
+<th>Why It's Included</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>6.2 Practical Assignment (PoE)</strong></td>
+<td>Practical</td>
+<td>Assignment</td>
+<td>Continuous (PoE)</td>
+<td>Demonstrates the PoE structure — the most complex combination</td>
+</tr>
+<tr>
+<td><strong>6.3 Theory Assignment</strong></td>
+<td>Theory</td>
+<td>Assignment</td>
+<td>Standalone</td>
+<td>Demonstrates the most common theory assessment</td>
+</tr>
+<tr>
+<td><strong>6.4 Theory Exam</strong></td>
+<td>Theory</td>
+<td>Exam</td>
+<td>Standalone</td>
+<td>Demonstrates the paper-based marking context</td>
+</tr>
+<tr>
+<td><strong>6.5 Mixed Presentation</strong></td>
+<td>Mixed</td>
+<td>Presentation</td>
+<td>Standalone</td>
+<td>Demonstrates the presentation format</td>
+</tr>
+<tr>
+<td><strong>6.6 Practical Test</strong></td>
+<td>Practical</td>
+<td>Test</td>
+<td>Standalone</td>
+<td>Demonstrates the time-constrained practical context</td>
+</tr>
+<tr>
+<td><strong>6.7 Practical Assignment (Poster Design)</strong></td>
+<td>Practical</td>
+<td>Assignment</td>
+<td>Standalone</td>
+<td>Demonstrates a non-code practical artefact — the broadened definition of "practical"</td>
+</tr>
+</tbody>
+</table>
+<p>Each example follows the same structure:</p>
+<table>
+<thead>
+<tr>
+<th>Section</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Assessment Context</strong></td>
+<td>What is being assessed, and how</td>
+</tr>
+<tr>
+<td><strong>Source Materials</strong></td>
+<td>What the lecturer provided</td>
+</tr>
+<tr>
+<td><strong>Generated Lecturer Marking Guide</strong></td>
+<td>The core table and extended guide (abbreviated)</td>
+</tr>
+<tr>
+<td><strong>Real-World Use</strong></td>
+<td>How the guide is used in practice</td>
+</tr>
+<tr>
+<td><strong>Marking Workflow</strong></td>
+<td>A walkthrough of marking one submission</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="62-practical-assignment-poe-wede5020-part-3">6.2 Practical Assignment (PoE) — WEDE5020 Part 3<a class="headerlink" href="#62-practical-assignment-poe-wede5020-part-3" title="Permanent link">&para;</a></h3>
+<h4 id="assessment-context">Assessment Context<a class="headerlink" href="#assessment-context" title="Permanent link">&para;</a></h4>
+<table>
+<thead>
+<tr>
+<th>Element</th>
+<th>Details</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Subject</strong></td>
+<td>Introduction to Web Development (WEDE5020)</td>
+</tr>
+<tr>
+<td><strong>Assessment</strong></td>
+<td>Portfolio of Evidence — Part 3</td>
+</tr>
+<tr>
+<td><strong>Mode</strong></td>
+<td>Practical</td>
+</tr>
+<tr>
+<td><strong>Format</strong></td>
+<td>Assignment</td>
+</tr>
+<tr>
+<td><strong>Structure</strong></td>
+<td>Continuous (PoE) — Part 3 builds on Parts 1 and 2</td>
+</tr>
+<tr>
+<td><strong>Total Marks</strong></td>
+<td>100</td>
+</tr>
+<tr>
+<td><strong>Submission Format</strong></td>
+<td>GitHub repository + deployed website + README documentation</td>
+</tr>
+</tbody>
+</table>
+<h4 id="source-materials">Source Materials<a class="headerlink" href="#source-materials" title="Permanent link">&para;</a></h4>
+<p>The lecturer provided:</p>
+<table>
+<thead>
+<tr>
+<th>Material</th>
+<th>Provided?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Assignment brief</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Rubric</td>
+<td>Yes (20 criteria, 5 marks each)</td>
+</tr>
+<tr>
+<td>Memorandum</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Past examples</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Learning outcomes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Assessment policies</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Moderation guidelines</td>
+<td>No</td>
+</tr>
+</tbody>
+</table>
+<h4 id="generated-lecturer-marking-guide-core-table-abbreviated">Generated Lecturer Marking Guide — Core Table (Abbreviated)<a class="headerlink" href="#generated-lecturer-marking-guide-core-table-abbreviated" title="Permanent link">&para;</a></h4>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Criterion</th>
+<th>Where to Look</th>
+<th>Full Marks</th>
+<th>Deduct Marks When</th>
+<th>Typical Feedback Comment</th>
+<th>Marks</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Part 2 Feedback Implementation</td>
+<td>README, Changelog, Commit History, Website Improvements</td>
+<td>Feedback addressed and improvements clearly documented</td>
+<td>Feedback ignored, minimal changes, no evidence of corrections</td>
+<td>Feedback from Part 2 was only partially addressed. Greater evidence of corrective action and documentation was required.</td>
+<td>5</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Interactive Elements</td>
+<td>Live Website, JS Files</td>
+<td>Functional accordions, tabs, modals, animations or similar that improve UX</td>
+<td>Missing, broken, decorative only, poor user experience</td>
+<td>Interactive elements are present but could be expanded and refined to provide greater user engagement.</td>
+<td>5</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Interactive Maps</td>
+<td>Contact Page, Locations Section</td>
+<td>Interactive map works correctly and supports organisational locations</td>
+<td>Static image used, map broken, inaccurate locations, poor integration</td>
+<td>Map functionality has been implemented; however additional interactivity or improved integration would strengthen the feature.</td>
+<td>5</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Gallery Lightbox</td>
+<td>Gallery Page</td>
+<td>Images enlarge correctly, navigation works, mobile responsive</td>
+<td>Lightbox broken, images fail to open, poor responsiveness</td>
+<td>Gallery functionality has been implemented but some aspects of the lightbox experience require refinement.</td>
+<td>5</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Dynamic Content &amp; Search</td>
+<td>Gallery, Services, Products, JS Files</td>
+<td>Search/filter features work dynamically and provide accurate results</td>
+<td>Search broken, non-functional filters, static implementation</td>
+<td>Dynamic functionality is present, though improvements to filtering accuracy and user feedback are recommended.</td>
+<td>5</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Title Tags</td>
+<td>Source Code of Every Page</td>
+<td>Every page contains a unique, relevant and descriptive title</td>
+<td>Missing, duplicated or generic titles</td>
+<td>Page titles are present but further optimisation could improve SEO effectiveness.</td>
+<td>5</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Meta Keywords</td>
+<td>Head Section of Pages</td>
+<td>Relevant keywords aligned to organisation and page content</td>
+<td>Missing keywords, keyword stuffing, irrelevant terms</td>
+<td>Keyword optimisation has been attempted but greater relevance and consistency are required.</td>
+<td>5</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Meta Descriptions</td>
+<td>Head Section of Pages</td>
+<td>Unique descriptions accurately summarise each page</td>
+<td>Missing descriptions, duplicated content, vague descriptions</td>
+<td>Meta descriptions are present but could better reflect page content and search intent.</td>
+<td>5</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Image File Names &amp; Alt Text</td>
+<td>Images Folder, HTML Code</td>
+<td>Descriptive filenames and meaningful alt text throughout</td>
+<td>Generic names, missing alt text, accessibility concerns</td>
+<td>"Image optimisation has been addressed; however additional descriptive alt text would strengthen accessibility and SEO."</td>
+<td>5</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Enquiry Controls</td>
+<td>enquiry.html</td>
+<td>Appropriate fields, labels, inputs and controls included</td>
+<td>Missing controls, limited fields, poor design</td>
+<td>The enquiry form contains the necessary controls but would benefit from improved usability and completeness.</td>
+<td>5</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Enquiry Validation</td>
+<td>enquiry.html, JS Files</td>
+<td>Robust validation with clear user-friendly messages</td>
+<td>Validation inconsistent, missing checks, unclear messages</td>
+<td>Input validation has been implemented but additional validation checks would improve reliability.</td>
+<td>5</td>
+</tr>
+<tr>
+<td>12</td>
+<td>Enquiry Process Response</td>
+<td>enquiry.html, JS Files</td>
+<td>Input is processed and meaningful output generated</td>
+<td>Form only collects data, no processing, no response</td>
+<td>"The enquiry form captures information successfully; however greater evidence of input processing and response generation was required."</td>
+<td>5</td>
+</tr>
+<tr>
+<td>13</td>
+<td>Contact Controls</td>
+<td>contact.html</td>
+<td>All required fields included with clear purpose and usability</td>
+<td>Missing essential fields, poor structure</td>
+<td>Contact form controls are present but additional refinement would improve user experience.</td>
+<td>5</td>
+</tr>
+<tr>
+<td>14</td>
+<td>Contact Validation</td>
+<td>contact.html, JS Files</td>
+<td>Appropriate client-side validation on all major fields;Missing validation, inconsistent validation, poor feedback</td>
+<td>Validation functionality is present but not consistently applied across all fields.</td>
+<td>5</td>
+<td></td>
+</tr>
+<tr>
+<td>15</td>
+<td>Contact Process Email</td>
+<td>contact.html, mailto/AJAX/email logic</td>
+<td>Form successfully compiles and sends message information</td>
+<td>Email process incomplete, broken, not tested</td>
+<td>Contact processing functionality has been attempted but requires further development to ensure reliable operation.</td>
+<td>5</td>
+</tr>
+<tr>
+<td>16</td>
+<td>Multiple Descriptive Commits</td>
+<td>GitHub Commit History</td>
+<td>Regular commits with meaningful messages showing progression</td>
+<td>Few commits, vague messages, bulk uploads</td>
+<td>Development history is evident but commit frequency and descriptions could be improved.</td>
+<td>5</td>
+</tr>
+<tr>
+<td>17</td>
+<td>README Documentation</td>
+<td>README.md</td>
+<td>Comprehensive project documentation with evidence, screenshots and explanations</td>
+<td>Minimal README, missing information, weak evidence</td>
+<td>README documentation is present but would benefit from additional detail and supporting evidence.</td>
+<td>5</td>
+</tr>
+<tr>
+<td>18</td>
+<td>Changelog Documentation</td>
+<td>README.md Changelog</td>
+<td>Clear record of development and improvements</td>
+<td>Missing entries, sparse information, unclear progression</td>
+<td>Changelog entries are present but require greater detail regarding project evolution.</td>
+<td>5</td>
+</tr>
+<tr>
+<td>19</td>
+<td>References</td>
+<td>README.md References</td>
+<td>Harvard-compliant referencing of all external resources</td>
+<td>Missing references, inconsistent formatting, uncited resources</td>
+<td>Referencing has been included but improvements in completeness and formatting are required.</td>
+<td>5</td>
+</tr>
+<tr>
+<td>20</td>
+<td>Website Deployment</td>
+<td>Live Site URL</td>
+<td>All pages, assets and functionality work correctly online</td>
+<td>Broken pages, missing assets, deployment errors</td>
+<td>The website has been deployed successfully; however functionality and deployment stability require further refinement.</td>
+<td>5</td>
+</tr>
+</tbody>
+</table>
+<h4 id="generated-lecturer-marking-guide-supplemental-page-abbreviated">Generated Lecturer Marking Guide — Supplemental Page (Abbreviated)<a class="headerlink" href="#generated-lecturer-marking-guide-supplemental-page-abbreviated" title="Permanent link">&para;</a></h4>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>┌─────────────────────────────────────────────────────────────┐
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>│  LECTURER MARKING GUIDE — WEDE5020 Part 3                   │
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>│  Practical | Assignment | Continuous (PoE) | 100 Marks      │
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>├─────────────────────────────────────────────────────────────┤
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>│                                                             │
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>│  ASSESSMENT OVERVIEW                                        │
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>│  - Learning outcomes: JavaScript, SEO, forms, deployment    │
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>│  - Submission: GitHub repository + deployed website +       │
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>│    README                                                   │
+</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>│  - Marking scale: 0–100                                     │
+</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>│                                                             │
+</span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>│  MARKING GUIDANCE                                           │
+</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>│  - Use the core table for each criterion                    │
+</span><span id="__span-0-14"><a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a>│  - Check the live website, the repository, and the README   │
+</span><span id="__span-0-15"><a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a>│  - For PoE criteria (1), check Part 2 feedback and changelog│
+</span><span id="__span-0-16"><a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a>│                                                             │
+</span><span id="__span-0-17"><a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a>│  FEEDBACK FRAMING                                           │
+</span><span id="__span-0-18"><a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a>│  - Developmental tone, second person                        │
+</span><span id="__span-0-19"><a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a>│  - Strength + gap + suggestion                              │
+</span><span id="__span-0-20"><a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a>│                                                             │
+</span><span id="__span-0-21"><a id="__codelineno-0-21" name="__codelineno-0-21" href="#__codelineno-0-21"></a>│  MEMORANDUM GUIDANCE                                        │
+</span><span id="__span-0-22"><a id="__codelineno-0-22" name="__codelineno-0-22" href="#__codelineno-0-22"></a>│  - No memorandum provided                                   │
+</span><span id="__span-0-23"><a id="__codelineno-0-23" name="__codelineno-0-23" href="#__codelineno-0-23"></a>│  - Use the full-mark expectations and deduction triggers    │
+</span><span id="__span-0-24"><a id="__codelineno-0-24" name="__codelineno-0-24" href="#__codelineno-0-24"></a>│  - Calibrate against the rubric descriptors                 │
+</span><span id="__span-0-25"><a id="__codelineno-0-25" name="__codelineno-0-25" href="#__codelineno-0-25"></a>│                                                             │
+</span><span id="__span-0-26"><a id="__codelineno-0-26" name="__codelineno-0-26" href="#__codelineno-0-26"></a>│  MODERATION NOTES                                           │
+</span><span id="__span-0-27"><a id="__codelineno-0-27" name="__codelineno-0-27" href="#__codelineno-0-27"></a>│  - Check that similar-quality submissions are marked        │
+</span><span id="__span-0-28"><a id="__codelineno-0-28" name="__codelineno-0-28" href="#__codelineno-0-28"></a>│    similarly                                                │
+</span><span id="__span-0-29"><a id="__codelineno-0-29" name="__codelineno-0-29" href="#__codelineno-0-29"></a>│  - Verify that deductions are justified by triggers         │
+</span><span id="__span-0-30"><a id="__codelineno-0-30" name="__codelineno-0-30" href="#__codelineno-0-30"></a>│                                                             │
+</span><span id="__span-0-31"><a id="__codelineno-0-31" name="__codelineno-0-31" href="#__codelineno-0-31"></a>└─────────────────────────────────────────────────────────────┘
+</span></code></pre></div>
+<h4 id="generated-lecturer-marking-guide-extended-guide-abbreviated">Generated Lecturer Marking Guide — Extended Guide (Abbreviated)<a class="headerlink" href="#generated-lecturer-marking-guide-extended-guide-abbreviated" title="Permanent link">&para;</a></h4>
+<p><strong>Criterion 12 — Enquiry Process Response</strong></p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Weighting</strong></td>
+<td>5 marks</td>
+</tr>
+<tr>
+<td><strong>Purpose</strong></td>
+<td>To evaluate the student's ability to process enquiry form input and provide a meaningful response — not merely collect data</td>
+</tr>
+<tr>
+<td><strong>Evidence Locations</strong></td>
+<td>enquiry.html, JavaScript files, live deployed website</td>
+</tr>
+<tr>
+<td><strong>Expected Evidence</strong></td>
+<td>Input is processed; a response is generated; the response is relevant to the enquiry</td>
+</tr>
+<tr>
+<td><strong>Full Mark Expectations</strong></td>
+<td>Input → Validation → Processing → Response; the response is meaningful (e.g., quotation estimate, availability, volunteer summary)</td>
+</tr>
+<tr>
+<td><strong>Minor Deduction Triggers</strong></td>
+<td>Response is present but generic; processing is limited</td>
+</tr>
+<tr>
+<td><strong>Moderate Deduction Triggers</strong></td>
+<td>Form collects data but processing is minimal; response is unclear</td>
+</tr>
+<tr>
+<td><strong>Major Deduction Triggers</strong></td>
+<td>Form only collects data; no processing; no response</td>
+</tr>
+<tr>
+<td><strong>Zero Mark Conditions</strong></td>
+<td>No form; no processing; no response</td>
+</tr>
+<tr>
+<td><strong>Common Student Errors</strong></td>
+<td>Confusing collection with processing; no response generated</td>
+</tr>
+<tr>
+<td><strong>Reusable Feedback Comments</strong></td>
+<td><strong>Strong:</strong> "The enquiry form processes input and provides a meaningful response related to cost and availability." <strong>Meets:</strong> "The form processes input and provides a response." <strong>Minor:</strong> "Processing is present but the response could be more meaningful." <strong>Significant:</strong> "The form captures information successfully; however greater evidence of input processing and response generation was required." <strong>Insufficient:</strong> "No meaningful processing or response was demonstrated."</td>
+</tr>
+<tr>
+<td><strong>Moderation Notes</strong></td>
+<td>Verify that processing is not simply a confirmation message; verify that the response is relevant to the enquiry</td>
+</tr>
+</tbody>
+</table>
+<h4 id="real-world-use">Real-World Use<a class="headerlink" href="#real-world-use" title="Permanent link">&para;</a></h4>
+<table>
+<thead>
+<tr>
+<th>Context</th>
+<th>How It's Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>On screen</strong></td>
+<td>The lecturer opens the extended guide in a second window while reviewing the student's GitHub repository and deployed website. For each criterion, they look up the row in the core table or the entry in the extended guide, then check the student's submission.</td>
+</tr>
+<tr>
+<td><strong>On paper</strong></td>
+<td>The lecturer prints the core table and supplemental page. While reviewing printed evidence (e.g., screenshots of the website, README printouts), they refer to the core table for each criterion.</td>
+</tr>
+</tbody>
+</table>
+<h4 id="marking-workflow-walkthrough">Marking Workflow — Walkthrough<a class="headerlink" href="#marking-workflow-walkthrough" title="Permanent link">&para;</a></h4>
+<p><strong>Student submission:</strong> A deployed website with an enquiry form that collects name, email, and message, and displays a confirmation message on submission.</p>
+<p><strong>Marking Criterion 12 — Enquiry Process Response:</strong></p>
+<ol>
+<li><strong>Look where the guide says to look:</strong> The lecturer opens <code>enquiry.html</code> and the JavaScript files, and tests the form on the live website.</li>
+<li><strong>Compare against full-mark expectations:</strong> The full-mark expectation is "Input → Validation → Processing → Response; the response is meaningful." The student's form collects input and displays a confirmation message. There is no processing — no calculation, no summary, no relevant response.</li>
+<li><strong>Identify the deduction band:</strong> The form collects data but does not process it. The response is a generic confirmation, not a meaningful response. This matches the <strong>Major Deduction</strong> trigger: "Form only collects data; no processing; no response."</li>
+<li><strong>Select the feedback comment:</strong> The lecturer selects the "Significant Improvements Required" comment: "The enquiry form captures information successfully; however greater evidence of input processing and response generation was required."</li>
+<li><strong>Personalise the feedback:</strong> The lecturer adds: "Consider adding JavaScript that calculates an estimate or summarises the enquiry, and displays it to the user."</li>
+<li><strong>Record the mark and the reason:</strong> The lecturer records &#8533; (Major Deduction) and the reason: "Form collects data only; no processing or meaningful response."</li>
+</ol>
+<p><strong>Result:</strong> The student receives clear, criterion-specific feedback that tells them what was missing and what to do next.</p>
+<hr />
+<h3 id="63-theory-assignment-business-management-report">6.3 Theory Assignment — Business Management Report<a class="headerlink" href="#63-theory-assignment-business-management-report" title="Permanent link">&para;</a></h3>
+<h4 id="assessment-context_1">Assessment Context<a class="headerlink" href="#assessment-context_1" title="Permanent link">&para;</a></h4>
+<table>
+<thead>
+<tr>
+<th>Element</th>
+<th>Details</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Subject</strong></td>
+<td>Introduction to Business Management</td>
+</tr>
+<tr>
+<td><strong>Assessment</strong></td>
+<td>Research Report — The Impact of Remote Work on Organisational Performance</td>
+</tr>
+<tr>
+<td><strong>Mode</strong></td>
+<td>Theory</td>
+</tr>
+<tr>
+<td><strong>Format</strong></td>
+<td>Assignment</td>
+</tr>
+<tr>
+<td><strong>Structure</strong></td>
+<td>Standalone</td>
+</tr>
+<tr>
+<td><strong>Total Marks</strong></td>
+<td>100</td>
+</tr>
+<tr>
+<td><strong>Submission Format</strong></td>
+<td>2,500-word report, Harvard referencing</td>
+</tr>
+</tbody>
+</table>
+<h4 id="source-materials_1">Source Materials<a class="headerlink" href="#source-materials_1" title="Permanent link">&para;</a></h4>
+<p>The lecturer provided:</p>
+<table>
+<thead>
+<tr>
+<th>Material</th>
+<th>Provided?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Assignment brief</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Rubric</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Memorandum</td>
+<td>Yes (marking guide with expected content)</td>
+</tr>
+<tr>
+<td>Past examples</td>
+<td>Yes (two sample reports — one distinction, one pass)</td>
+</tr>
+<tr>
+<td>Learning outcomes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Assessment policies</td>
+<td>Yes (late submission, plagiarism)</td>
+</tr>
+<tr>
+<td>Moderation guidelines</td>
+<td>Yes</td>
+</tr>
+</tbody>
+</table>
+<h4 id="generated-lecturer-marking-guide-core-table-abbreviated_1">Generated Lecturer Marking Guide — Core Table (Abbreviated)<a class="headerlink" href="#generated-lecturer-marking-guide-core-table-abbreviated_1" title="Permanent link">&para;</a></h4>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Criterion</th>
+<th>Where to Look</th>
+<th>Full Marks</th>
+<th>Deduct Marks When</th>
+<th>Typical Feedback Comment</th>
+<th>Marks</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Introduction and Purpose</td>
+<td>Introduction section</td>
+<td>Clear topic overview, purpose, and scope</td>
+<td>Missing purpose, unclear scope, no roadmap</td>
+<td>The introduction provides a topic overview but could more clearly state the purpose and scope of the report.</td>
+<td>10</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Research Quality</td>
+<td>Entire report</td>
+<td>Credible, relevant, recent sources integrated throughout</td>
+<td>Weak sources, outdated sources, insufficient sources, unsupported claims</td>
+<td>Sources are present but greater use of recent, credible academic sources would strengthen the report.</td>
+<td>20</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Application of Theory</td>
+<td>Analysis and discussion sections</td>
+<td>Theories accurately explained and applied to the case</td>
+<td>Theory described but not applied; misapplication; irrelevant theory</td>
+<td>Theory is discussed accurately, but stronger application to the scenario is required.</td>
+<td>20</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Critical Analysis</td>
+<td>Main body</td>
+<td>Multiple perspectives evaluated; assumptions challenged; conclusions justified</td>
+<td>Descriptive only; no evaluation; unsupported conclusions</td>
+<td>Analysis is evident but remains somewhat descriptive. Greater critical engagement is required.</td>
+<td>20</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Recommendations</td>
+<td>Conclusion</td>
+<td>Practical, evidence-based recommendations</td>
+<td>Generic recommendations; not linked to findings</td>
+<td>Recommendations are present but could be more directly linked to the findings of the report.</td>
+<td>10</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Referencing</td>
+<td>Entire report</td>
+<td>Harvard-compliant, consistent, complete</td>
+<td>Missing references, inconsistent formatting, uncited sources</td>
+<td>Referencing has been included but improvements in completeness and formatting are required.</td>
+<td>10</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Academic Writing</td>
+<td>Entire report</td>
+<td>Clear, structured, professional academic language</td>
+<td>Poor structure, unclear writing, informal language</td>
+<td>The report is generally well-written but could benefit from clearer structure and more formal academic language.</td>
+<td>10</td>
+</tr>
+</tbody>
+</table>
+<h4 id="generated-lecturer-marking-guide-supplemental-page-abbreviated_1">Generated Lecturer Marking Guide — Supplemental Page (Abbreviated)<a class="headerlink" href="#generated-lecturer-marking-guide-supplemental-page-abbreviated_1" title="Permanent link">&para;</a></h4>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>┌─────────────────────────────────────────────────────────────┐
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>│  LECTURER MARKING GUIDE — Business Management Report        │
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>│  Theory | Assignment | Standalone | 100 Marks               │
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>├─────────────────────────────────────────────────────────────┤
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>│                                                             │
+</span><span id="__span-1-6"><a id="__codelineno-1-6" name="__codelineno-1-6" href="#__codelineno-1-6"></a>│  ASSESSMENT OVERVIEW                                        │
+</span><span id="__span-1-7"><a id="__codelineno-1-7" name="__codelineno-1-7" href="#__codelineno-1-7"></a>│  - Learning outcomes: research, theory application,         │
+</span><span id="__span-1-8"><a id="__codelineno-1-8" name="__codelineno-1-8" href="#__codelineno-1-8"></a>│    critical analysis, academic writing                      │
+</span><span id="__span-1-9"><a id="__codelineno-1-9" name="__codelineno-1-9" href="#__codelineno-1-9"></a>│  - Submission: 2,500-word report, Harvard referencing       │
+</span><span id="__span-1-10"><a id="__codelineno-1-10" name="__codelineno-1-10" href="#__codelineno-1-10"></a>│  - Marking scale: 0–100                                     │
+</span><span id="__span-1-11"><a id="__codelineno-1-11" name="__codelineno-1-11" href="#__codelineno-1-11"></a>│                                                             │
+</span><span id="__span-1-12"><a id="__codelineno-1-12" name="__codelineno-1-12" href="#__codelineno-1-12"></a>│  MARKING GUIDANCE                                           │
+</span><span id="__span-1-13"><a id="__codelineno-1-13" name="__codelineno-1-13" href="#__codelineno-1-13"></a>│  - Use the memorandum for expected content                  │
+</span><span id="__span-1-14"><a id="__codelineno-1-14" name="__codelineno-1-14" href="#__codelineno-1-14"></a>│  - Use the core table for evidence locations and deductions │
+</span><span id="__span-1-15"><a id="__codelineno-1-15" name="__codelineno-1-15" href="#__codelineno-1-15"></a>│  - Use the sample reports to calibrate                      │
+</span><span id="__span-1-16"><a id="__codelineno-1-16" name="__codelineno-1-16" href="#__codelineno-1-16"></a>│                                                             │
+</span><span id="__span-1-17"><a id="__codelineno-1-17" name="__codelineno-1-17" href="#__codelineno-1-17"></a>│  FEEDBACK FRAMING                                           │
+</span><span id="__span-1-18"><a id="__codelineno-1-18" name="__codelineno-1-18" href="#__codelineno-1-18"></a>│  - Developmental tone, second person                        │
+</span><span id="__span-1-19"><a id="__codelineno-1-19" name="__codelineno-1-19" href="#__codelineno-1-19"></a>│  - Strength + gap + suggestion                              │
+</span><span id="__span-1-20"><a id="__codelineno-1-20" name="__codelineno-1-20" href="#__codelineno-1-20"></a>│                                                             │
+</span><span id="__span-1-21"><a id="__codelineno-1-21" name="__codelineno-1-21" href="#__codelineno-1-21"></a>│  MEMORANDUM GUIDANCE                                        │
+</span><span id="__span-1-22"><a id="__codelineno-1-22" name="__codelineno-1-22" href="#__codelineno-1-22"></a>│  - A memorandum is provided                                 │
+</span><span id="__span-1-23"><a id="__codelineno-1-23" name="__codelineno-1-23" href="#__codelineno-1-23"></a>│  - Use it to check expected content                         │
+</span><span id="__span-1-24"><a id="__codelineno-1-24" name="__codelineno-1-24" href="#__codelineno-1-24"></a>│  - Use the core table to evaluate quality and depth         │
+</span><span id="__span-1-25"><a id="__codelineno-1-25" name="__codelineno-1-25" href="#__codelineno-1-25"></a>│  - Do not award marks for content alone — assess            │
+</span><span id="__span-1-26"><a id="__codelineno-1-26" name="__codelineno-1-26" href="#__codelineno-1-26"></a>│    application, analysis, and evidence                      │
+</span><span id="__span-1-27"><a id="__codelineno-1-27" name="__codelineno-1-27" href="#__codelineno-1-27"></a>│                                                             │
+</span><span id="__span-1-28"><a id="__codelineno-1-28" name="__codelineno-1-28" href="#__codelineno-1-28"></a>│  MODERATION NOTES                                           │
+</span><span id="__span-1-29"><a id="__codelineno-1-29" name="__codelineno-1-29" href="#__codelineno-1-29"></a>│  - Compare against the sample reports                       │
+</span><span id="__span-1-30"><a id="__codelineno-1-30" name="__codelineno-1-30" href="#__codelineno-1-30"></a>│  - Check that similar-quality reports are marked similarly  │
+</span><span id="__span-1-31"><a id="__codelineno-1-31" name="__codelineno-1-31" href="#__codelineno-1-31"></a>│  - Verify that theory is applied, not just described        │
+</span><span id="__span-1-32"><a id="__codelineno-1-32" name="__codelineno-1-32" href="#__codelineno-1-32"></a>│                                                             │
+</span><span id="__span-1-33"><a id="__codelineno-1-33" name="__codelineno-1-33" href="#__codelineno-1-33"></a>└─────────────────────────────────────────────────────────────┘
+</span></code></pre></div>
+<h4 id="generated-lecturer-marking-guide-extended-guide-abbreviated_1">Generated Lecturer Marking Guide — Extended Guide (Abbreviated)<a class="headerlink" href="#generated-lecturer-marking-guide-extended-guide-abbreviated_1" title="Permanent link">&para;</a></h4>
+<p><strong>Criterion 3 — Application of Theory</strong></p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Weighting</strong></td>
+<td>20 marks</td>
+</tr>
+<tr>
+<td><strong>Purpose</strong></td>
+<td>To evaluate the student's ability to move beyond describing a theory and demonstrate how the theory explains, supports, or challenges the business scenario being analysed</td>
+</tr>
+<tr>
+<td><strong>Evidence Locations</strong></td>
+<td>Literature review, analysis section, discussion section, conclusion</td>
+</tr>
+<tr>
+<td><strong>Expected Evidence</strong></td>
+<td>Relevant theories identified; theories accurately explained; theories applied to the scenario; links between theory and evidence; conclusions supported by theory</td>
+</tr>
+<tr>
+<td><strong>Full Mark Expectations</strong></td>
+<td>Multiple relevant theories applied; theory accurately explained; theory connected directly to the case; application demonstrates insight; conclusions supported by theoretical evidence</td>
+</tr>
+<tr>
+<td><strong>Minor Deduction Triggers</strong></td>
+<td>Theory applied correctly but discussion lacks depth; limited use of supporting evidence; some connections underdeveloped</td>
+</tr>
+<tr>
+<td><strong>Moderate Deduction Triggers</strong></td>
+<td>Theories mainly described rather than applied; weak links between theory and case; superficial discussion; limited critical engagement</td>
+</tr>
+<tr>
+<td><strong>Major Deduction Triggers</strong></td>
+<td>Theory largely incorrect; significant misunderstandings; generic discussion not linked to scenario; evidence unsupported</td>
+</tr>
+<tr>
+<td><strong>Zero Mark Conditions</strong></td>
+<td>No theory referenced; theory entirely irrelevant; no attempt at application</td>
+</tr>
+<tr>
+<td><strong>Common Student Errors</strong></td>
+<td>Theory dumping; generic statements; unsupported conclusions; misapplication</td>
+</tr>
+<tr>
+<td><strong>Reusable Feedback Comments</strong></td>
+<td><strong>Strong:</strong> "Management theories were accurately applied and effectively integrated into the discussion, resulting in a well-supported and insightful analysis." <strong>Meets:</strong> "Relevant theories were identified and generally applied correctly to the scenario under investigation." <strong>Minor:</strong> "Theory application is evident; however, stronger connections between theoretical concepts and the case study would improve analytical depth." <strong>Significant:</strong> "The report demonstrates knowledge of theory, but theory is largely described rather than applied to the scenario." <strong>Insufficient:</strong> "Limited evidence of theoretical application was observed. The discussion relies primarily on description rather than analysis."</td>
+</tr>
+<tr>
+<td><strong>Moderation Notes</strong></td>
+<td>Verify that theories are applied rather than merely defined; verify that conclusions follow from theoretical discussion; marks are not awarded solely for definitions</td>
+</tr>
+</tbody>
+</table>
+<h4 id="real-world-use_1">Real-World Use<a class="headerlink" href="#real-world-use_1" title="Permanent link">&para;</a></h4>
+<table>
+<thead>
+<tr>
+<th>Context</th>
+<th>How It's Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>On paper</strong></td>
+<td>The lecturer prints the core table and supplemental page. While marking printed reports, they refer to the core table for each criterion, and use the memorandum to check expected content. The sample reports are kept nearby for calibration.</td>
+</tr>
+<tr>
+<td><strong>On screen</strong></td>
+<td>The lecturer opens the extended guide in a second window while marking digital reports. The memorandum is open in a third window. The sample reports are open in a fourth window for calibration.</td>
+</tr>
+</tbody>
+</table>
+<h4 id="marking-workflow-walkthrough_1">Marking Workflow — Walkthrough<a class="headerlink" href="#marking-workflow-walkthrough_1" title="Permanent link">&para;</a></h4>
+<p><strong>Student submission:</strong> A report that explains Maslow's Hierarchy of Needs and Herzberg's Two-Factor Theory, but does not connect either theory to the remote work scenario. The report describes the theories accurately but does not apply them.</p>
+<p><strong>Marking Criterion 3 — Application of Theory:</strong></p>
+<ol>
+<li><strong>Look where the guide says to look:</strong> The lecturer reads the literature review, analysis section, discussion section, and conclusion.</li>
+<li><strong>Compare against full-mark expectations:</strong> The full-mark expectation is "theories applied to the scenario." The student describes the theories accurately but does not apply them to remote work. There is no connection between theory and case.</li>
+<li><strong>Identify the deduction band:</strong> The theories are described rather than applied. This matches the <strong>Moderate Deduction</strong> trigger: "Theories mainly described rather than applied."</li>
+<li><strong>Select the feedback comment:</strong> The lecturer selects the "Significant Improvements Required" comment: "The report demonstrates knowledge of theory, but theory is largely described rather than applied to the scenario."</li>
+<li><strong>Personalise the feedback:</strong> The lecturer adds: "For example, connect Maslow's belongingness needs to the virtual collaboration practices discussed in the report."</li>
+<li><strong>Record the mark and the reason:</strong> The lecturer records 12/20 (Moderate Deduction) and the reason: "Theories described but not applied to the scenario."</li>
+</ol>
+<p><strong>Result:</strong> The student receives clear, criterion-specific feedback that tells them what was missing and what to do next.</p>
+<hr />
+<h3 id="64-theory-exam-short-answer-and-essay">6.4 Theory Exam — Short Answer and Essay<a class="headerlink" href="#64-theory-exam-short-answer-and-essay" title="Permanent link">&para;</a></h3>
+<h4 id="assessment-context_2">Assessment Context<a class="headerlink" href="#assessment-context_2" title="Permanent link">&para;</a></h4>
+<table>
+<thead>
+<tr>
+<th>Element</th>
+<th>Details</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Subject</strong></td>
+<td>Introduction to Psychology</td>
+</tr>
+<tr>
+<td><strong>Assessment</strong></td>
+<td>Final Exam — Short Answer and Essay</td>
+</tr>
+<tr>
+<td><strong>Mode</strong></td>
+<td>Theory</td>
+</tr>
+<tr>
+<td><strong>Format</strong></td>
+<td>Exam</td>
+</tr>
+<tr>
+<td><strong>Structure</strong></td>
+<td>Standalone</td>
+</tr>
+<tr>
+<td><strong>Total Marks</strong></td>
+<td>100</td>
+</tr>
+<tr>
+<td><strong>Submission Format</strong></td>
+<td>Written exam, 3 hours, answer booklet</td>
+</tr>
+</tbody>
+</table>
+<h4 id="source-materials_2">Source Materials<a class="headerlink" href="#source-materials_2" title="Permanent link">&para;</a></h4>
+<p>The lecturer provided:</p>
+<table>
+<thead>
+<tr>
+<th>Material</th>
+<th>Provided?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Exam paper</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Rubric</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Memorandum</td>
+<td>Yes (model answers and marking guide)</td>
+</tr>
+<tr>
+<td>Past examples</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Learning outcomes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Assessment policies</td>
+<td>Yes (exam rules)</td>
+</tr>
+<tr>
+<td>Moderation guidelines</td>
+<td>Yes</td>
+</tr>
+</tbody>
+</table>
+<h4 id="generated-lecturer-marking-guide-core-table-abbreviated_2">Generated Lecturer Marking Guide — Core Table (Abbreviated)<a class="headerlink" href="#generated-lecturer-marking-guide-core-table-abbreviated_2" title="Permanent link">&para;</a></h4>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Criterion</th>
+<th>Where to Look</th>
+<th>Full Marks</th>
+<th>Deduct Marks When</th>
+<th>Typical Feedback Comment</th>
+<th>Marks</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Short Answer Accuracy</td>
+<td>Section A answers</td>
+<td>All short answers accurate and complete</td>
+<td>Inaccurate answers, incomplete answers, missing answers</td>
+<td>Short answers are generally accurate but some responses could be more complete.</td>
+<td>20</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Short Answer Understanding</td>
+<td>Section A answers</td>
+<td>Demonstrates clear understanding of concepts</td>
+<td>Misunderstanding, superficial understanding, no explanation</td>
+<td>Understanding of key concepts is evident but could be demonstrated more clearly.</td>
+<td>10</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Essay Structure</td>
+<td>Section B essay</td>
+<td>Clear introduction, body, conclusion; logical flow</td>
+<td>Missing structure, unclear flow, no conclusion</td>
+<td>The essay has a clear structure but the conclusion could more effectively summarise the argument.</td>
+<td>10</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Essay Content</td>
+<td>Section B essay</td>
+<td>Accurate, comprehensive, relevant content</td>
+<td>Inaccurate content, missing key points, irrelevant content</td>
+<td>The essay covers the key content but could include more comprehensive discussion of the topic.</td>
+<td>20</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Essay Argument</td>
+<td>Section B essay</td>
+<td>Clear, supported, critical argument</td>
+<td>Unsupported claims, descriptive only, no critical analysis</td>
+<td>The essay presents an argument but greater critical analysis and supporting evidence would strengthen it.</td>
+<td>20</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Essay Evidence</td>
+<td>Section B essay</td>
+<td>Relevant evidence integrated throughout</td>
+<td>No evidence, weak evidence, unsupported claims</td>
+<td>Evidence is present but could be more effectively integrated to support the argument.</td>
+<td>10</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Time Management</td>
+<td>Entire exam</td>
+<td>All questions answered; appropriate length</td>
+<td>Unanswered questions, rushed answers, excessive length</td>
+<td>All questions were answered but some responses appear rushed.</td>
+<td>10</td>
+</tr>
+</tbody>
+</table>
+<h4 id="generated-lecturer-marking-guide-supplemental-page-abbreviated_2">Generated Lecturer Marking Guide — Supplemental Page (Abbreviated)<a class="headerlink" href="#generated-lecturer-marking-guide-supplemental-page-abbreviated_2" title="Permanent link">&para;</a></h4>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>┌─────────────────────────────────────────────────────────────┐
+</span><span id="__span-2-2"><a id="__codelineno-2-2" name="__codelineno-2-2" href="#__codelineno-2-2"></a>│  LECTURER MARKING GUIDE — Psychology Final Exam             │
+</span><span id="__span-2-3"><a id="__codelineno-2-3" name="__codelineno-2-3" href="#__codelineno-2-3"></a>│  Theory | Exam | Standalone | 100 Marks                     │
+</span><span id="__span-2-4"><a id="__codelineno-2-4" name="__codelineno-2-4" href="#__codelineno-2-4"></a>├─────────────────────────────────────────────────────────────┤
+</span><span id="__span-2-5"><a id="__codelineno-2-5" name="__codelineno-2-5" href="#__codelineno-2-5"></a>│                                                             │
+</span><span id="__span-2-6"><a id="__codelineno-2-6" name="__codelineno-2-6" href="#__codelineno-2-6"></a>│  ASSESSMENT OVERVIEW                                        │
+</span><span id="__span-2-7"><a id="__codelineno-2-7" name="__codelineno-2-7" href="#__codelineno-2-7"></a>│  - Learning outcomes: knowledge, understanding, analysis,   │
+</span><span id="__span-2-8"><a id="__codelineno-2-8" name="__codelineno-2-8" href="#__codelineno-2-8"></a>│    argumentation                                            │
+</span><span id="__span-2-9"><a id="__codelineno-2-9" name="__codelineno-2-9" href="#__codelineno-2-9"></a>│  - Submission: written exam, 3 hours                        │
+</span><span id="__span-2-10"><a id="__codelineno-2-10" name="__codelineno-2-10" href="#__codelineno-2-10"></a>│  - Marking scale: 0–100                                     │
+</span><span id="__span-2-11"><a id="__codelineno-2-11" name="__codelineno-2-11" href="#__codelineno-2-11"></a>│                                                             │
+</span><span id="__span-2-12"><a id="__codelineno-2-12" name="__codelineno-2-12" href="#__codelineno-2-12"></a>│  MARKING GUIDANCE                                           │
+</span><span id="__span-2-13"><a id="__codelineno-2-13" name="__codelineno-2-13" href="#__codelineno-2-13"></a>│  - Use the memorandum for expected content                  │
+</span><span id="__span-2-14"><a id="__codelineno-2-14" name="__codelineno-2-14" href="#__codelineno-2-14"></a>│  - Use the core table for evidence locations and deductions │
+</span><span id="__span-2-15"><a id="__codelineno-2-15" name="__codelineno-2-15" href="#__codelineno-2-15"></a>│  - Check that all questions are answered                    │
+</span><span id="__span-2-16"><a id="__codelineno-2-16" name="__codelineno-2-16" href="#__codelineno-2-16"></a>│                                                             │
+</span><span id="__span-2-17"><a id="__codelineno-2-17" name="__codelineno-2-17" href="#__codelineno-2-17"></a>│  FEEDBACK FRAMING                                           │
+</span><span id="__span-2-18"><a id="__codelineno-2-18" name="__codelineno-2-18" href="#__codelineno-2-18"></a>│  - Direct tone, third person (feedback to the script)       │
+</span><span id="__span-2-19"><a id="__codelineno-2-19" name="__codelineno-2-19" href="#__codelineno-2-19"></a>│  - Strength + gap + suggestion                              │
+</span><span id="__span-2-20"><a id="__codelineno-2-20" name="__codelineno-2-20" href="#__codelineno-2-20"></a>│                                                             │
+</span><span id="__span-2-21"><a id="__codelineno-2-21" name="__codelineno-2-21" href="#__codelineno-2-21"></a>│  MEMORANDUM GUIDANCE                                        │
+</span><span id="__span-2-22"><a id="__codelineno-2-22" name="__codelineno-2-22" href="#__codelineno-2-22"></a>│  - A memorandum is provided                                 │
+</span><span id="__span-2-23"><a id="__codelineno-2-23" name="__codelineno-2-23" href="#__codelineno-2-23"></a>│  - Use it to check expected content and marks               │
+</span><span id="__span-2-24"><a id="__codelineno-2-24" name="__codelineno-2-24" href="#__codelineno-2-24"></a>│  - Use the core table to evaluate structure and argument    │
+</span><span id="__span-2-25"><a id="__codelineno-2-25" name="__codelineno-2-25" href="#__codelineno-2-25"></a>│                                                             │
+</span><span id="__span-2-26"><a id="__codelineno-2-26" name="__codelineno-2-26" href="#__codelineno-2-26"></a>│  MODERATION NOTES                                           │
+</span><span id="__span-2-27"><a id="__codelineno-2-27" name="__codelineno-2-27" href="#__codelineno-2-27"></a>│  - Compare against the memorandum                           │
+</span><span id="__span-2-28"><a id="__codelineno-2-28" name="__codelineno-2-28" href="#__codelineno-2-28"></a>│  - Check that similar-quality answers are marked similarly  │
+</span><span id="__span-2-29"><a id="__codelineno-2-29" name="__codelineno-2-29" href="#__codelineno-2-29"></a>│  - Verify that method/working marks are awarded             │
+</span><span id="__span-2-30"><a id="__codelineno-2-30" name="__codelineno-2-30" href="#__codelineno-2-30"></a>│                                                             │
+</span><span id="__span-2-31"><a id="__codelineno-2-31" name="__codelineno-2-31" href="#__codelineno-2-31"></a>└─────────────────────────────────────────────────────────────┘
+</span></code></pre></div>
+<h4 id="generated-lecturer-marking-guide-extended-guide-abbreviated_2">Generated Lecturer Marking Guide — Extended Guide (Abbreviated)<a class="headerlink" href="#generated-lecturer-marking-guide-extended-guide-abbreviated_2" title="Permanent link">&para;</a></h4>
+<p><strong>Criterion 5 — Essay Argument</strong></p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Weighting</strong></td>
+<td>20 marks</td>
+</tr>
+<tr>
+<td><strong>Purpose</strong></td>
+<td>To evaluate the student's ability to construct a clear, supported, and critical argument in essay form</td>
+</tr>
+<tr>
+<td><strong>Evidence Locations</strong></td>
+<td>Section B essay</td>
+</tr>
+<tr>
+<td><strong>Expected Evidence</strong></td>
+<td>Clear argument stated; argument developed through the essay; claims supported by evidence; critical analysis of the topic; conclusion follows from the argument</td>
+</tr>
+<tr>
+<td><strong>Full Mark Expectations</strong></td>
+<td>Clear, well-developed argument; claims supported by evidence; critical analysis of multiple perspectives; conclusion justified by the argument</td>
+</tr>
+<tr>
+<td><strong>Minor Deduction Triggers</strong></td>
+<td>Argument present but could be clearer; some claims unsupported; limited critical analysis</td>
+</tr>
+<tr>
+<td><strong>Moderate Deduction Triggers</strong></td>
+<td>Argument weak or inconsistent; many claims unsupported; descriptive only; limited critical engagement</td>
+</tr>
+<tr>
+<td><strong>Major Deduction Triggers</strong></td>
+<td>No clear argument; unsupported claims throughout; no critical analysis; conclusion unrelated to argument</td>
+</tr>
+<tr>
+<td><strong>Zero Mark Conditions</strong></td>
+<td>No essay; essay does not address the question</td>
+</tr>
+<tr>
+<td><strong>Common Student Errors</strong></td>
+<td>Descriptive writing; unsupported claims; no critical analysis; conclusion not linked to argument</td>
+</tr>
+<tr>
+<td><strong>Reusable Feedback Comments</strong></td>
+<td><strong>Strong:</strong> "The essay presents a clear, well-supported argument with critical analysis of multiple perspectives." <strong>Meets:</strong> "The essay presents an argument that is generally supported by evidence and analysis." <strong>Minor:</strong> "The essay presents an argument but could be strengthened with clearer structure and more critical analysis." <strong>Significant:</strong> "The essay is largely descriptive and lacks a clear, supported argument." <strong>Insufficient:</strong> "No meaningful argument or critical analysis was demonstrated."</td>
+</tr>
+<tr>
+<td><strong>Moderation Notes</strong></td>
+<td>Verify that the argument is supported by evidence; verify that critical analysis is present; verify that the conclusion follows from the argument</td>
+</tr>
+</tbody>
+</table>
+<h4 id="real-world-use_2">Real-World Use<a class="headerlink" href="#real-world-use_2" title="Permanent link">&para;</a></h4>
+<table>
+<thead>
+<tr>
+<th>Context</th>
+<th>How It's Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>On paper</strong></td>
+<td>The lecturer prints the core table and supplemental page. While marking exam scripts, they keep the core table on the desk and the memorandum open beside it. For each essay, they refer to the core table for the argument criterion, and use the memorandum to check expected content.</td>
+</tr>
+</tbody>
+</table>
+<h4 id="marking-workflow-walkthrough_2">Marking Workflow — Walkthrough<a class="headerlink" href="#marking-workflow-walkthrough_2" title="Permanent link">&para;</a></h4>
+<p><strong>Student submission:</strong> An essay that describes the topic accurately but does not present a clear argument. Claims are made without supporting evidence. The conclusion summarises the description but does not draw a conclusion.</p>
+<p><strong>Marking Criterion 5 — Essay Argument:</strong></p>
+<ol>
+<li><strong>Look where the guide says to look:</strong> The lecturer reads the essay in Section B.</li>
+<li><strong>Compare against full-mark expectations:</strong> The full-mark expectation is "clear, well-developed argument; claims supported by evidence; critical analysis." The student's essay is descriptive, with no clear argument and no supporting evidence.</li>
+<li><strong>Identify the deduction band:</strong> The essay is descriptive only, with no clear argument. This matches the <strong>Moderate Deduction</strong> trigger: "Descriptive only; limited critical engagement."</li>
+<li><strong>Select the feedback comment:</strong> The lecturer selects the "Significant Improvements Required" comment: "The essay is largely descriptive and lacks a clear, supported argument."</li>
+<li><strong>Personalise the feedback:</strong> The lecturer adds: "State your argument in the introduction, support each claim with evidence, and ensure the conclusion follows from the argument."</li>
+<li><strong>Record the mark and the reason:</strong> The lecturer records 10/20 (Moderate Deduction) and the reason: "Descriptive essay; no clear argument; claims unsupported."</li>
+</ol>
+<p><strong>Result:</strong> The student receives clear, criterion-specific feedback that tells them what was missing and what to do next.</p>
+<hr />
+<h3 id="65-mixed-presentation-capstone-project">6.5 Mixed Presentation — Capstone Project<a class="headerlink" href="#65-mixed-presentation-capstone-project" title="Permanent link">&para;</a></h3>
+<h4 id="assessment-context_3">Assessment Context<a class="headerlink" href="#assessment-context_3" title="Permanent link">&para;</a></h4>
+<table>
+<thead>
+<tr>
+<th>Element</th>
+<th>Details</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Subject</strong></td>
+<td>Bachelor of Information Technology — Capstone</td>
+</tr>
+<tr>
+<td><strong>Assessment</strong></td>
+<td>Capstone Presentation</td>
+</tr>
+<tr>
+<td><strong>Mode</strong></td>
+<td>Mixed — theoretical understanding and practical implementation</td>
+</tr>
+<tr>
+<td><strong>Format</strong></td>
+<td>Presentation</td>
+</tr>
+<tr>
+<td><strong>Structure</strong></td>
+<td>Standalone</td>
+</tr>
+<tr>
+<td><strong>Total Marks</strong></td>
+<td>100</td>
+</tr>
+<tr>
+<td><strong>Submission Format</strong></td>
+<td>15-minute presentation + 5-minute Q&amp;A + submitted slides</td>
+</tr>
+</tbody>
+</table>
+<h4 id="source-materials_3">Source Materials<a class="headerlink" href="#source-materials_3" title="Permanent link">&para;</a></h4>
+<p>The lecturer provided:</p>
+<table>
+<thead>
+<tr>
+<th>Material</th>
+<th>Provided?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Presentation brief</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Rubric</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Memorandum</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Past examples</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Learning outcomes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Assessment policies</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Moderation guidelines</td>
+<td>Yes</td>
+</tr>
+</tbody>
+</table>
+<h4 id="generated-lecturer-marking-guide-core-table-abbreviated_3">Generated Lecturer Marking Guide — Core Table (Abbreviated)<a class="headerlink" href="#generated-lecturer-marking-guide-core-table-abbreviated_3" title="Permanent link">&para;</a></h4>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Criterion</th>
+<th>Where to Look</th>
+<th>Full Marks</th>
+<th>Deduct Marks When</th>
+<th>Typical Feedback Comment</th>
+<th>Marks</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Problem Definition</td>
+<td>Presentation slides, spoken content</td>
+<td>Clear, relevant problem stated; context provided</td>
+<td>Unclear problem, irrelevant problem, no context</td>
+<td>The problem is stated but could be more clearly defined and contextualised.</td>
+<td>10</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Technical Solution</td>
+<td>Presentation slides, spoken content</td>
+<td>Solution technically sound; appropriate for problem</td>
+<td>Technically flawed, inappropriate solution, incomplete</td>
+<td>The solution is technically sound but some aspects could be more clearly justified.</td>
+<td>20</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Theory Application</td>
+<td>Presentation slides, spoken content</td>
+<td>Relevant theory applied to justify decisions</td>
+<td>Theory absent, misapplied, irrelevant</td>
+<td>Theory is present but could be more directly applied to justify design decisions.</td>
+<td>15</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Evaluation</td>
+<td>Presentation slides, spoken content</td>
+<td>Solution evaluated against problem; limitations acknowledged</td>
+<td>No evaluation, superficial evaluation, limitations ignored</td>
+<td>Evaluation is present but could more critically assess limitations and future work.</td>
+<td>15</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Delivery</td>
+<td>Spoken content</td>
+<td>Clear, confident, engaging delivery</td>
+<td>Unclear, hesitant, disengaged</td>
+<td>Delivery is clear but could be more engaging through better pacing and audience interaction.</td>
+<td>15</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Visual Aids</td>
+<td>Slides</td>
+<td>Professional, supportive, clear slides</td>
+<td>Poor slides, cluttered, unsupportive</td>
+<td>Slides are professional but could be more visually effective in supporting the content.</td>
+<td>10</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Q&amp;A</td>
+<td>Q&amp;A session</td>
+<td>Answers questions clearly, accurately, confidently</td>
+<td>Unable to answer, inaccurate answers, uncertain</td>
+<td>Answers are generally accurate but could be more confidently delivered.</td>
+<td>15</td>
+</tr>
+</tbody>
+</table>
+<h4 id="generated-lecturer-marking-guide-supplemental-page-abbreviated_3">Generated Lecturer Marking Guide — Supplemental Page (Abbreviated)<a class="headerlink" href="#generated-lecturer-marking-guide-supplemental-page-abbreviated_3" title="Permanent link">&para;</a></h4>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>┌─────────────────────────────────────────────────────────────┐
+</span><span id="__span-3-2"><a id="__codelineno-3-2" name="__codelineno-3-2" href="#__codelineno-3-2"></a>│  LECTURER MARKING GUIDE — Capstone Presentation             │
+</span><span id="__span-3-3"><a id="__codelineno-3-3" name="__codelineno-3-3" href="#__codelineno-3-3"></a>│  Mixed | Presentation | Standalone | 100 Marks              │
+</span><span id="__span-3-4"><a id="__codelineno-3-4" name="__codelineno-3-4" href="#__codelineno-3-4"></a>├─────────────────────────────────────────────────────────────┤
+</span><span id="__span-3-5"><a id="__codelineno-3-5" name="__codelineno-3-5" href="#__codelineno-3-5"></a>│                                                             │
+</span><span id="__span-3-6"><a id="__codelineno-3-6" name="__codelineno-3-6" href="#__codelineno-3-6"></a>│  ASSESSMENT OVERVIEW                                        │
+</span><span id="__span-3-7"><a id="__codelineno-3-7" name="__codelineno-3-7" href="#__codelineno-3-7"></a>│  - Learning outcomes: problem definition, solution design,  │
+</span><span id="__span-3-8"><a id="__codelineno-3-8" name="__codelineno-3-8" href="#__codelineno-3-8"></a>│    evaluation, communication                                │
+</span><span id="__span-3-9"><a id="__codelineno-3-9" name="__codelineno-3-9" href="#__codelineno-3-9"></a>│  - Submission: 15-min presentation + 5-min Q&amp;A              │
+</span><span id="__span-3-10"><a id="__codelineno-3-10" name="__codelineno-3-10" href="#__codelineno-3-10"></a>│  - Marking scale: 0–100                                     │
+</span><span id="__span-3-11"><a id="__codelineno-3-11" name="__codelineno-3-11" href="#__codelineno-3-11"></a>│                                                             │
+</span><span id="__span-3-12"><a id="__codelineno-3-12" name="__codelineno-3-12" href="#__codelineno-3-12"></a>│  MARKING GUIDANCE                                           │
+</span><span id="__span-3-13"><a id="__codelineno-3-13" name="__codelineno-3-13" href="#__codelineno-3-13"></a>│  - Observe delivery and Q&amp;A; review slides                  │
+</span><span id="__span-3-14"><a id="__codelineno-3-14" name="__codelineno-3-14" href="#__codelineno-3-14"></a>│  - Use the core table for each criterion                    │
+</span><span id="__span-3-15"><a id="__codelineno-3-15" name="__codelineno-3-15" href="#__codelineno-3-15"></a>│  - Note specific examples for feedback                      │
+</span><span id="__span-3-16"><a id="__codelineno-3-16" name="__codelineno-3-16" href="#__codelineno-3-16"></a>│                                                             │
+</span><span id="__span-3-17"><a id="__codelineno-3-17" name="__codelineno-3-17" href="#__codelineno-3-17"></a>│  FEEDBACK FRAMING                                           │
+</span><span id="__span-3-18"><a id="__codelineno-3-18" name="__codelineno-3-18" href="#__codelineno-3-18"></a>│  - Developmental tone, second person                        │
+</span><span id="__span-3-19"><a id="__codelineno-3-19" name="__codelineno-3-19" href="#__codelineno-3-19"></a>│  - Strength + gap + suggestion                              │
+</span><span id="__span-3-20"><a id="__codelineno-3-20" name="__codelineno-3-20" href="#__codelineno-3-20"></a>│                                                             │
+</span><span id="__span-3-21"><a id="__codelineno-3-21" name="__codelineno-3-21" href="#__codelineno-3-21"></a>│  MEMORANDUM GUIDANCE                                        │
+</span><span id="__span-3-22"><a id="__codelineno-3-22" name="__codelineno-3-22" href="#__codelineno-3-22"></a>│  - No memorandum provided                                   │
+</span><span id="__span-3-23"><a id="__codelineno-3-23" name="__codelineno-3-23" href="#__codelineno-3-23"></a>│  - Use the full-mark expectations and deduction triggers    │
+</span><span id="__span-3-24"><a id="__codelineno-3-24" name="__codelineno-3-24" href="#__codelineno-3-24"></a>│  - Calibrate against the rubric descriptors                 │
+</span><span id="__span-3-25"><a id="__codelineno-3-25" name="__codelineno-3-25" href="#__codelineno-3-25"></a>│                                                             │
+</span><span id="__span-3-26"><a id="__codelineno-3-26" name="__codelineno-3-26" href="#__codelineno-3-26"></a>│  MODERATION NOTES                                           │
+</span><span id="__span-3-27"><a id="__codelineno-3-27" name="__codelineno-3-27" href="#__codelineno-3-27"></a>│  - If multiple markers, agree on the interpretation of      │
+</span><span id="__span-3-28"><a id="__codelineno-3-28" name="__codelineno-3-28" href="#__codelineno-3-28"></a>│    "technical soundness" and "theory application" before    │
+</span><span id="__span-3-29"><a id="__codelineno-3-29" name="__codelineno-3-29" href="#__codelineno-3-29"></a>│    marking                                                  │
+</span><span id="__span-3-30"><a id="__codelineno-3-30" name="__codelineno-3-30" href="#__codelineno-3-30"></a>│  - Check that similar-quality presentations are marked      │
+</span><span id="__span-3-31"><a id="__codelineno-3-31" name="__codelineno-3-31" href="#__codelineno-3-31"></a>│    similarly                                                │
+</span><span id="__span-3-32"><a id="__codelineno-3-32" name="__codelineno-3-32" href="#__codelineno-3-32"></a>│                                                             │
+</span><span id="__span-3-33"><a id="__codelineno-3-33" name="__codelineno-3-33" href="#__codelineno-3-33"></a>└─────────────────────────────────────────────────────────────┘
+</span></code></pre></div>
+<h4 id="generated-lecturer-marking-guide-extended-guide-abbreviated_3">Generated Lecturer Marking Guide — Extended Guide (Abbreviated)<a class="headerlink" href="#generated-lecturer-marking-guide-extended-guide-abbreviated_3" title="Permanent link">&para;</a></h4>
+<p><strong>Criterion 3 — Theory Application</strong></p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Weighting</strong></td>
+<td>15 marks</td>
+</tr>
+<tr>
+<td><strong>Purpose</strong></td>
+<td>To evaluate the student's ability to apply relevant theory to justify design and implementation decisions in the capstone project</td>
+</tr>
+<tr>
+<td><strong>Evidence Locations</strong></td>
+<td>Presentation slides (rationale section), spoken content during presentation</td>
+</tr>
+<tr>
+<td><strong>Expected Evidence</strong></td>
+<td>Relevant theory identified; theory accurately explained; theory applied to justify specific decisions; links between theory and practice</td>
+</tr>
+<tr>
+<td><strong>Full Mark Expectations</strong></td>
+<td>Relevant theory identified and accurately explained; theory directly applied to justify design and implementation decisions; links between theory and practice are clear and insightful</td>
+</tr>
+<tr>
+<td><strong>Minor Deduction Triggers</strong></td>
+<td>Theory present but application could be stronger; some decisions not justified by theory</td>
+</tr>
+<tr>
+<td><strong>Moderate Deduction Triggers</strong></td>
+<td>Theory described but not applied; weak links between theory and decisions; justification superficial</td>
+</tr>
+<tr>
+<td><strong>Major Deduction Triggers</strong></td>
+<td>Theory absent or misapplied; no justification of decisions; theory unrelated to practice</td>
+</tr>
+<tr>
+<td><strong>Zero Mark Conditions</strong></td>
+<td>No theory referenced; theory entirely irrelevant; no attempt at application</td>
+</tr>
+<tr>
+<td><strong>Common Student Errors</strong></td>
+<td>Theory mentioned in passing but not applied; decisions not justified; theory and practice disconnected</td>
+</tr>
+<tr>
+<td><strong>Reusable Feedback Comments</strong></td>
+<td><strong>Strong:</strong> "Relevant theory was accurately applied to justify design and implementation decisions, demonstrating strong integration of theory and practice." <strong>Meets:</strong> "Theory was identified and generally applied to justify key decisions." <strong>Minor:</strong> "Theory application is present but could more directly justify specific design decisions." <strong>Significant:</strong> "Theory is mentioned but not applied to justify decisions; stronger integration is required." <strong>Insufficient:</strong> "No meaningful theory application was demonstrated."</td>
+</tr>
+<tr>
+<td><strong>Moderation Notes</strong></td>
+<td>Verify that theory is applied to specific decisions, not just mentioned; verify that links between theory and practice are clear</td>
+</tr>
+</tbody>
+</table>
+<h4 id="real-world-use_3">Real-World Use<a class="headerlink" href="#real-world-use_3" title="Permanent link">&para;</a></h4>
+<table>
+<thead>
+<tr>
+<th>Context</th>
+<th>How It's Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>On paper</strong></td>
+<td>The lecturer prints the core table and supplemental page. While observing presentations, they keep the core table on the desk and note specific examples for each criterion. The supplemental page provides context for the assessment.</td>
+</tr>
+</tbody>
+</table>
+<h4 id="marking-workflow-walkthrough_3">Marking Workflow — Walkthrough<a class="headerlink" href="#marking-workflow-walkthrough_3" title="Permanent link">&para;</a></h4>
+<p><strong>Student presentation:</strong> A capstone project on a library management system. The student presents the problem, the solution, and the evaluation. They mention "usability theory" but do not explain what it is or how it informed the design. The design decisions are described but not justified.</p>
+<p><strong>Marking Criterion 3 — Theory Application:</strong></p>
+<ol>
+<li><strong>Look where the guide says to look:</strong> The lecturer listens to the presentation and reviews the slides, specifically looking for the rationale section.</li>
+<li><strong>Compare against full-mark expectations:</strong> The full-mark expectation is "theory directly applied to justify design decisions." The student mentions "usability theory" but does not explain it or apply it. The design decisions are described but not justified by theory.</li>
+<li><strong>Identify the deduction band:</strong> Theory is mentioned but not applied. This matches the <strong>Moderate Deduction</strong> trigger: "Theory described but not applied; weak links between theory and decisions."</li>
+<li><strong>Select the feedback comment:</strong> The lecturer selects the "Significant Improvements Required" comment: "Theory is mentioned but not applied to justify decisions; stronger integration is required."</li>
+<li><strong>Personalise the feedback:</strong> The lecturer adds: "For example, explain what usability theory is and how it informed the design of the user interface."</li>
+<li><strong>Record the mark and the reason:</strong> The lecturer records 6/15 (Moderate Deduction) and the reason: "Theory mentioned but not applied; decisions not justified."</li>
+</ol>
+<p><strong>Result:</strong> The student receives clear, criterion-specific feedback that tells them what was missing and what to do next.</p>
+<hr />
+<h3 id="66-practical-test-web-development-test">6.6 Practical Test — Web Development Test<a class="headerlink" href="#66-practical-test-web-development-test" title="Permanent link">&para;</a></h3>
+<h4 id="assessment-context_4">Assessment Context<a class="headerlink" href="#assessment-context_4" title="Permanent link">&para;</a></h4>
+<table>
+<thead>
+<tr>
+<th>Element</th>
+<th>Details</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Subject</strong></td>
+<td>Introduction to Web Development</td>
+</tr>
+<tr>
+<td><strong>Assessment</strong></td>
+<td>Practical Test — HTML, CSS, JavaScript</td>
+</tr>
+<tr>
+<td><strong>Mode</strong></td>
+<td>Practical</td>
+</tr>
+<tr>
+<td><strong>Format</strong></td>
+<td>Test</td>
+</tr>
+<tr>
+<td><strong>Structure</strong></td>
+<td>Standalone</td>
+</tr>
+<tr>
+<td><strong>Total Marks</strong></td>
+<td>50</td>
+</tr>
+<tr>
+<td><strong>Submission Format</strong></td>
+<td>2-hour lab test; submit files to LMS</td>
+</tr>
+</tbody>
+</table>
+<h4 id="source-materials_4">Source Materials<a class="headerlink" href="#source-materials_4" title="Permanent link">&para;</a></h4>
+<p>The lecturer provided:</p>
+<table>
+<thead>
+<tr>
+<th>Material</th>
+<th>Provided?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Test paper</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Rubric</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Memorandum</td>
+<td>Yes (model answers and marking guide)</td>
+</tr>
+<tr>
+<td>Past examples</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Learning outcomes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Assessment policies</td>
+<td>Yes (lab rules)</td>
+</tr>
+<tr>
+<td>Moderation guidelines</td>
+<td>No</td>
+</tr>
+</tbody>
+</table>
+<h4 id="generated-lecturer-marking-guide-core-table-abbreviated_4">Generated Lecturer Marking Guide — Core Table (Abbreviated)<a class="headerlink" href="#generated-lecturer-marking-guide-core-table-abbreviated_4" title="Permanent link">&para;</a></h4>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Criterion</th>
+<th>Where to Look</th>
+<th>Full Marks</th>
+<th>Deduct Marks When</th>
+<th>Typical Feedback Comment</th>
+<th>Marks</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>HTML Structure</td>
+<td>HTML file</td>
+<td>Valid, semantic HTML structure</td>
+<td>Invalid HTML, non-semantic tags, missing elements</td>
+<td>HTML structure is valid but could be more semantic.</td>
+<td>10</td>
+</tr>
+<tr>
+<td>2</td>
+<td>CSS Styling</td>
+<td>CSS file</td>
+<td>Styling applied correctly; matches specification</td>
+<td>Missing styles, incorrect styles, broken layout</td>
+<td>CSS styling is applied but some styles do not match the specification.</td>
+<td>10</td>
+</tr>
+<tr>
+<td>3</td>
+<td>JavaScript Functionality</td>
+<td>JS file, live browser</td>
+<td>Functions work correctly; meets requirements</td>
+<td>Broken functions, incomplete functionality, errors</td>
+<td>JavaScript functionality works but some requirements are incomplete.</td>
+<td>15</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Code Quality</td>
+<td>All files</td>
+<td>Readable, organised, commented</td>
+<td>Unreadable, disorganised, uncommented</td>
+<td>Code is functional but could be better organised and commented.</td>
+<td>5</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Testing</td>
+<td>Live browser</td>
+<td>All features tested and working</td>
+<td>Features untested, errors present, broken layout</td>
+<td>Testing appears to be incomplete; some features do not work as expected.</td>
+<td>5</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Submission</td>
+<td>LMS</td>
+<td>All required files submitted correctly</td>
+<td>Missing files, incorrect filenames, submission errors</td>
+<td>All required files were submitted but the folder structure could be improved.</td>
+<td>5</td>
+</tr>
+</tbody>
+</table>
+<h4 id="generated-lecturer-marking-guide-supplemental-page-abbreviated_4">Generated Lecturer Marking Guide — Supplemental Page (Abbreviated)<a class="headerlink" href="#generated-lecturer-marking-guide-supplemental-page-abbreviated_4" title="Permanent link">&para;</a></h4>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>┌─────────────────────────────────────────────────────────────┐
+</span><span id="__span-4-2"><a id="__codelineno-4-2" name="__codelineno-4-2" href="#__codelineno-4-2"></a>│  LECTURER MARKING GUIDE — Web Development Test              │
+</span><span id="__span-4-3"><a id="__codelineno-4-3" name="__codelineno-4-3" href="#__codelineno-4-3"></a>│  Practical | Test | Standalone | 50 Marks                   │
+</span><span id="__span-4-4"><a id="__codelineno-4-4" name="__codelineno-4-4" href="#__codelineno-4-4"></a>├─────────────────────────────────────────────────────────────┤
+</span><span id="__span-4-5"><a id="__codelineno-4-5" name="__codelineno-4-5" href="#__codelineno-4-5"></a>│                                                             │
+</span><span id="__span-4-6"><a id="__codelineno-4-6" name="__codelineno-4-6" href="#__codelineno-4-6"></a>│  ASSESSMENT OVERVIEW                                        │
+</span><span id="__span-4-7"><a id="__codelineno-4-7" name="__codelineno-4-7" href="#__codelineno-4-7"></a>│  - Learning outcomes: HTML, CSS, JavaScript, testing        │
+</span><span id="__span-4-8"><a id="__codelineno-4-8" name="__codelineno-4-8" href="#__codelineno-4-8"></a>│  - Submission: 2-hour lab test, files submitted to LMS      │
+</span><span id="__span-4-9"><a id="__codelineno-4-9" name="__codelineno-4-9" href="#__codelineno-4-9"></a>│  - Marking scale: 0–50                                      │
+</span><span id="__span-4-10"><a id="__codelineno-4-10" name="__codelineno-4-10" href="#__codelineno-4-10"></a>│                                                             │
+</span><span id="__span-4-11"><a id="__codelineno-4-11" name="__codelineno-4-11" href="#__codelineno-4-11"></a>│  MARKING GUIDANCE                                           │
+</span><span id="__span-4-12"><a id="__codelineno-4-12" name="__codelineno-4-12" href="#__codelineno-4-12"></a>│  - Use the memorandum for expected output                   │
+</span><span id="__span-4-13"><a id="__codelineno-4-13" name="__codelineno-4-13" href="#__codelineno-4-13"></a>│  - Use the core table for evidence locations and deductions │
+</span><span id="__span-4-14"><a id="__codelineno-4-14" name="__codelineno-4-14" href="#__codelineno-4-14"></a>│  - Check that all files are submitted                       │
+</span><span id="__span-4-15"><a id="__codelineno-4-15" name="__codelineno-4-15" href="#__codelineno-4-15"></a>│                                                             │
+</span><span id="__span-4-16"><a id="__codelineno-4-16" name="__codelineno-4-16" href="#__codelineno-4-16"></a>│  FEEDBACK FRAMING                                           │
+</span><span id="__span-4-17"><a id="__codelineno-4-17" name="__codelineno-4-17" href="#__codelineno-4-17"></a>│  - Direct tone, second person                               │
+</span><span id="__span-4-18"><a id="__codelineno-4-18" name="__codelineno-4-18" href="#__codelineno-4-18"></a>│  - Strength + gap + suggestion                              │
+</span><span id="__span-4-19"><a id="__codelineno-4-19" name="__codelineno-4-19" href="#__codelineno-4-19"></a>│                                                             │
+</span><span id="__span-4-20"><a id="__codelineno-4-20" name="__codelineno-4-20" href="#__codelineno-4-20"></a>│  MEMORANDUM GUIDANCE                                        │
+</span><span id="__span-4-21"><a id="__codelineno-4-21" name="__codelineno-4-21" href="#__codelineno-4-21"></a>│  - A memorandum is provided                                 │
+</span><span id="__span-4-22"><a id="__codelineno-4-22" name="__codelineno-4-22" href="#__codelineno-4-22"></a>│  - Use it to check expected output                          │
+</span><span id="__span-4-23"><a id="__codelineno-4-23" name="__codelineno-4-23" href="#__codelineno-4-23"></a>│  - Use the core table to evaluate code quality and testing  │
+</span><span id="__span-4-24"><a id="__codelineno-4-24" name="__codelineno-4-24" href="#__codelineno-4-24"></a>│                                                             │
+</span><span id="__span-4-25"><a id="__codelineno-4-25" name="__codelineno-4-25" href="#__codelineno-4-25"></a>│  MODERATION NOTES                                           │
+</span><span id="__span-4-26"><a id="__codelineno-4-26" name="__codelineno-4-26" href="#__codelineno-4-26"></a>│  - Check that similar-quality submissions are marked        │
+</span><span id="__span-4-27"><a id="__codelineno-4-27" name="__codelineno-4-27" href="#__codelineno-4-27"></a>│    similarly                                                │
+</span><span id="__span-4-28"><a id="__codelineno-4-28" name="__codelineno-4-28" href="#__codelineno-4-28"></a>│  - Verify that partial marks are awarded where appropriate  │
+</span><span id="__span-4-29"><a id="__codelineno-4-29" name="__codelineno-4-29" href="#__codelineno-4-29"></a>│                                                             │
+</span><span id="__span-4-30"><a id="__codelineno-4-30" name="__codelineno-4-30" href="#__codelineno-4-30"></a>└─────────────────────────────────────────────────────────────┘
+</span></code></pre></div>
+<h4 id="generated-lecturer-marking-guide-extended-guide-abbreviated_4">Generated Lecturer Marking Guide — Extended Guide (Abbreviated)<a class="headerlink" href="#generated-lecturer-marking-guide-extended-guide-abbreviated_4" title="Permanent link">&para;</a></h4>
+<p><strong>Criterion 3 — JavaScript Functionality</strong></p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Weighting</strong></td>
+<td>15 marks</td>
+</tr>
+<tr>
+<td><strong>Purpose</strong></td>
+<td>To evaluate the student's ability to implement JavaScript functionality that meets the test requirements</td>
+</tr>
+<tr>
+<td><strong>Evidence Locations</strong></td>
+<td>JavaScript file, live browser</td>
+</tr>
+<tr>
+<td><strong>Expected Evidence</strong></td>
+<td>All required functions implemented; functions work correctly; no errors in console</td>
+</tr>
+<tr>
+<td><strong>Full Mark Expectations</strong></td>
+<td>All required functions implemented; functions work correctly; no errors; code is efficient and appropriate</td>
+</tr>
+<tr>
+<td><strong>Minor Deduction Triggers</strong></td>
+<td>One function incomplete or has minor issues; code is functional but could be improved</td>
+</tr>
+<tr>
+<td><strong>Moderate Deduction Triggers</strong></td>
+<td>Several functions incomplete or have significant issues; errors present</td>
+</tr>
+<tr>
+<td><strong>Major Deduction Triggers</strong></td>
+<td>Most functions incomplete or broken; major errors; functionality does not meet requirements</td>
+</tr>
+<tr>
+<td><strong>Zero Mark Conditions</strong></td>
+<td>No JavaScript implemented; no functionality</td>
+</tr>
+<tr>
+<td><strong>Common Student Errors</strong></td>
+<td>Incomplete functions; syntax errors; functions not linked correctly; functionality not tested</td>
+</tr>
+<tr>
+<td><strong>Reusable Feedback Comments</strong></td>
+<td><strong>Strong:</strong> "All required JavaScript functions are implemented and work correctly." <strong>Meets:</strong> "JavaScript functionality is implemented and generally works correctly." <strong>Minor:</strong> "JavaScript functionality works but some functions are incomplete or could be improved." <strong>Significant:</strong> "Several JavaScript functions are incomplete or contain errors." <strong>Insufficient:</strong> "No meaningful JavaScript functionality was implemented."</td>
+</tr>
+<tr>
+<td><strong>Moderation Notes</strong></td>
+<td>Verify that functions work in the live browser; verify that no errors appear in the console; verify that partial marks are awarded for partial functionality</td>
+</tr>
+</tbody>
+</table>
+<h4 id="real-world-use_4">Real-World Use<a class="headerlink" href="#real-world-use_4" title="Permanent link">&para;</a></h4>
+<table>
+<thead>
+<tr>
+<th>Context</th>
+<th>How It's Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>On screen</strong></td>
+<td>The lecturer opens the extended guide in a second window while marking the student's submitted files. They open the HTML, CSS, and JavaScript files in a third window, and the live browser in a fourth window. For each criterion, they refer to the core table and the extended guide.</td>
+</tr>
+</tbody>
+</table>
+<h4 id="marking-workflow-walkthrough_4">Marking Workflow — Walkthrough<a class="headerlink" href="#marking-workflow-walkthrough_4" title="Permanent link">&para;</a></h4>
+<p><strong>Student submission:</strong> An HTML file, CSS file, and JavaScript file. The JavaScript includes three functions: one works correctly, one has a syntax error, and one is incomplete.</p>
+<p><strong>Marking Criterion 3 — JavaScript Functionality:</strong></p>
+<ol>
+<li><strong>Look where the guide says to look:</strong> The lecturer opens the JavaScript file and the live browser.</li>
+<li><strong>Compare against full-mark expectations:</strong> The full-mark expectation is "all required functions implemented and working correctly." One function works, one has a syntax error, one is incomplete.</li>
+<li><strong>Identify the deduction band:</strong> Several functions have significant issues. This matches the <strong>Moderate Deduction</strong> trigger: "Several functions incomplete or have significant issues; errors present."</li>
+<li><strong>Select the feedback comment:</strong> The lecturer selects the "Significant Improvements Required" comment: "Several JavaScript functions are incomplete or contain errors."</li>
+<li><strong>Personalise the feedback:</strong> The lecturer adds: "Function 1 works correctly. Function 2 has a syntax error (missing closing bracket). Function 3 is incomplete — it does not return a value."</li>
+<li><strong>Record the mark and the reason:</strong> The lecturer records 7/15 (Moderate Deduction) and the reason: "One function works; one has a syntax error; one is incomplete."</li>
+</ol>
+<p><strong>Result:</strong> The student receives clear, criterion-specific feedback that tells them what was missing and what to do next.</p>
+<hr />
+<h3 id="67-practical-assignment-poster-design-health-awareness-campaign">6.7 Practical Assignment (Poster Design) — Health Awareness Campaign<a class="headerlink" href="#67-practical-assignment-poster-design-health-awareness-campaign" title="Permanent link">&para;</a></h3>
+<h4 id="assessment-context_5">Assessment Context<a class="headerlink" href="#assessment-context_5" title="Permanent link">&para;</a></h4>
+<table>
+<thead>
+<tr>
+<th>Element</th>
+<th>Details</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Subject</strong></td>
+<td>Health Promotion and Communication</td>
+</tr>
+<tr>
+<td><strong>Assessment</strong></td>
+<td>Health Awareness Poster Design</td>
+</tr>
+<tr>
+<td><strong>Mode</strong></td>
+<td>Practical — non-code artefact</td>
+</tr>
+<tr>
+<td><strong>Format</strong></td>
+<td>Assignment</td>
+</tr>
+<tr>
+<td><strong>Structure</strong></td>
+<td>Standalone</td>
+</tr>
+<tr>
+<td><strong>Total Marks</strong></td>
+<td>50</td>
+</tr>
+<tr>
+<td><strong>Submission Format</strong></td>
+<td>A1 poster (PDF) + a 300-word rationale</td>
+</tr>
+</tbody>
+</table>
+<h4 id="source-materials_5">Source Materials<a class="headerlink" href="#source-materials_5" title="Permanent link">&para;</a></h4>
+<p>The lecturer provided:</p>
+<table>
+<thead>
+<tr>
+<th>Material</th>
+<th>Provided?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Assignment brief</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Rubric</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Memorandum</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Past examples</td>
+<td>Yes (two sample posters — one distinction, one pass)</td>
+</tr>
+<tr>
+<td>Learning outcomes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Assessment policies</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Moderation guidelines</td>
+<td>Yes</td>
+</tr>
+</tbody>
+</table>
+<h4 id="generated-lecturer-marking-guide-core-table-abbreviated_5">Generated Lecturer Marking Guide — Core Table (Abbreviated)<a class="headerlink" href="#generated-lecturer-marking-guide-core-table-abbreviated_5" title="Permanent link">&para;</a></h4>
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Criterion</th>
+<th>Where to Look</th>
+<th>Full Marks</th>
+<th>Deduct Marks When</th>
+<th>Typical Feedback Comment</th>
+<th>Marks</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Message Clarity</td>
+<td>Poster content, headline</td>
+<td>Core message is clear, specific, and immediately understood</td>
+<td>Message is vague, unclear, or buried in text</td>
+<td>The poster communicates a clear message, but the headline could more directly state the key takeaway.</td>
+<td>10</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Audience Appropriateness</td>
+<td>Poster content, language, imagery</td>
+<td>Content, language, and imagery are appropriate for the target audience</td>
+<td>Content is too technical, too generic, or inappropriate for the audience</td>
+<td>The poster is generally appropriate for the target audience, but some language could be more accessible.</td>
+<td>10</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Visual Design</td>
+<td>Layout, colour, typography, imagery</td>
+<td>Design is professional, visually appealing, and supports the message</td>
+<td>Design is cluttered, inconsistent, or distracts from the message</td>
+<td>The design is visually appealing but could be more effective with a cleaner layout and more consistent typography.</td>
+<td>10</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Evidence and Accuracy</td>
+<td>Poster content, rationale</td>
+<td>Content is accurate, evidence-based, and appropriately cited</td>
+<td>Content is inaccurate, unsupported, or not cited</td>
+<td>The content is accurate and evidence-based, but some claims would benefit from clearer citation.</td>
+<td>10</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Rationale</td>
+<td>300-word rationale</td>
+<td>Rationale clearly explains design choices and links to the brief and audience</td>
+<td>Rationale is missing, vague, or disconnected from the poster</td>
+<td>The rationale explains some design choices, but stronger links to the target audience and the brief are needed.</td>
+<td>5</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Professional Presentation</td>
+<td>Poster as a whole</td>
+<td>Poster is professionally presented, well-produced, and meets the submission requirements</td>
+<td>Poster is poorly produced, incomplete, or does not meet the submission requirements</td>
+<td>The poster is well-produced but does not fully meet the submission requirements (e.g., size, file format).</td>
+<td>5</td>
+</tr>
+</tbody>
+</table>
+<h4 id="generated-lecturer-marking-guide-supplemental-page-abbreviated_5">Generated Lecturer Marking Guide — Supplemental Page (Abbreviated)<a class="headerlink" href="#generated-lecturer-marking-guide-supplemental-page-abbreviated_5" title="Permanent link">&para;</a></h4>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>┌─────────────────────────────────────────────────────────────┐
+</span><span id="__span-5-2"><a id="__codelineno-5-2" name="__codelineno-5-2" href="#__codelineno-5-2"></a>│ LECTURER MARKING GUIDE — Health Awareness Poster            │
+</span><span id="__span-5-3"><a id="__codelineno-5-3" name="__codelineno-5-3" href="#__codelineno-5-3"></a>│ Practical (non-code artefact) | Assignment | Standalone     │
+</span><span id="__span-5-4"><a id="__codelineno-5-4" name="__codelineno-5-4" href="#__codelineno-5-4"></a>│ 50 Marks                                                    │
+</span><span id="__span-5-5"><a id="__codelineno-5-5" name="__codelineno-5-5" href="#__codelineno-5-5"></a>├─────────────────────────────────────────────────────────────┤
+</span><span id="__span-5-6"><a id="__codelineno-5-6" name="__codelineno-5-6" href="#__codelineno-5-6"></a>│                                                             │
+</span><span id="__span-5-7"><a id="__codelineno-5-7" name="__codelineno-5-7" href="#__codelineno-5-7"></a>│ ASSESSMENT OVERVIEW                                         │
+</span><span id="__span-5-8"><a id="__codelineno-5-8" name="__codelineno-5-8" href="#__codelineno-5-8"></a>│ - Learning outcomes: message clarity, audience              │
+</span><span id="__span-5-9"><a id="__codelineno-5-9" name="__codelineno-5-9" href="#__codelineno-5-9"></a>│ appropriateness, visual design, evidence, rationale         │
+</span><span id="__span-5-10"><a id="__codelineno-5-10" name="__codelineno-5-10" href="#__codelineno-5-10"></a>│ - Submission: A1 poster (PDF) + 300-word rationale          │
+</span><span id="__span-5-11"><a id="__codelineno-5-11" name="__codelineno-5-11" href="#__codelineno-5-11"></a>│ - Marking scale: 0–50                                       │
+</span><span id="__span-5-12"><a id="__codelineno-5-12" name="__codelineno-5-12" href="#__codelineno-5-12"></a>│                                                             │
+</span><span id="__span-5-13"><a id="__codelineno-5-13" name="__codelineno-5-13" href="#__codelineno-5-13"></a>│ MARKING GUIDANCE                                            │
+</span><span id="__span-5-14"><a id="__codelineno-5-14" name="__codelineno-5-14" href="#__codelineno-5-14"></a>│ - Review the poster and the rationale                       │
+</span><span id="__span-5-15"><a id="__codelineno-5-15" name="__codelineno-5-15" href="#__codelineno-5-15"></a>│ - Use the core table for each criterion                     │
+</span><span id="__span-5-16"><a id="__codelineno-5-16" name="__codelineno-5-16" href="#__codelineno-5-16"></a>│ - Compare against the sample posters for calibration        │
+</span><span id="__span-5-17"><a id="__codelineno-5-17" name="__codelineno-5-17" href="#__codelineno-5-17"></a>│                                                             │
+</span><span id="__span-5-18"><a id="__codelineno-5-18" name="__codelineno-5-18" href="#__codelineno-5-18"></a>│ FEEDBACK FRAMING                                            │
+</span><span id="__span-5-19"><a id="__codelineno-5-19" name="__codelineno-5-19" href="#__codelineno-5-19"></a>│ - Developmental tone, second person                         │
+</span><span id="__span-5-20"><a id="__codelineno-5-20" name="__codelineno-5-20" href="#__codelineno-5-20"></a>│ - Strength + gap + suggestion                               │
+</span><span id="__span-5-21"><a id="__codelineno-5-21" name="__codelineno-5-21" href="#__codelineno-5-21"></a>│                                                             │
+</span><span id="__span-5-22"><a id="__codelineno-5-22" name="__codelineno-5-22" href="#__codelineno-5-22"></a>│ MEMORANDUM GUIDANCE                                         │
+</span><span id="__span-5-23"><a id="__codelineno-5-23" name="__codelineno-5-23" href="#__codelineno-5-23"></a>│ - No memorandum provided                                    │
+</span><span id="__span-5-24"><a id="__codelineno-5-24" name="__codelineno-5-24" href="#__codelineno-5-24"></a>│ - Use the full-mark expectations and deduction triggers     │
+</span><span id="__span-5-25"><a id="__codelineno-5-25" name="__codelineno-5-25" href="#__codelineno-5-25"></a>│ - Calibrate against the sample posters                      │
+</span><span id="__span-5-26"><a id="__codelineno-5-26" name="__codelineno-5-26" href="#__codelineno-5-26"></a>│                                                             │
+</span><span id="__span-5-27"><a id="__codelineno-5-27" name="__codelineno-5-27" href="#__codelineno-5-27"></a>│ MODERATION NOTES                                            │
+</span><span id="__span-5-28"><a id="__codelineno-5-28" name="__codelineno-5-28" href="#__codelineno-5-28"></a>│ - Compare against the sample posters                        │
+</span><span id="__span-5-29"><a id="__codelineno-5-29" name="__codelineno-5-29" href="#__codelineno-5-29"></a>│ - Check that similar-quality posters are marked similarly   │
+</span><span id="__span-5-30"><a id="__codelineno-5-30" name="__codelineno-5-30" href="#__codelineno-5-30"></a>│ - Verify that design quality is assessed consistently       │
+</span><span id="__span-5-31"><a id="__codelineno-5-31" name="__codelineno-5-31" href="#__codelineno-5-31"></a>│                                                             │
+</span><span id="__span-5-32"><a id="__codelineno-5-32" name="__codelineno-5-32" href="#__codelineno-5-32"></a>└─────────────────────────────────────────────────────────────┘
+</span></code></pre></div>
+<h4 id="generated-lecturer-marking-guide-extended-guide-abbreviated_5">Generated Lecturer Marking Guide — Extended Guide (Abbreviated)<a class="headerlink" href="#generated-lecturer-marking-guide-extended-guide-abbreviated_5" title="Permanent link">&para;</a></h4>
+<p><strong>Criterion 3 — Visual Design</strong></p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Weighting</strong></td>
+<td>10 marks</td>
+</tr>
+<tr>
+<td><strong>Purpose</strong></td>
+<td>To evaluate the student's ability to design a poster that is visually appealing, professional, and supports the message</td>
+</tr>
+<tr>
+<td><strong>Evidence Locations</strong></td>
+<td>The poster itself (layout, colour, typography, imagery)</td>
+</tr>
+<tr>
+<td><strong>Expected Evidence</strong></td>
+<td>Layout is clear and logical; colour scheme is appropriate and consistent; typography is readable and hierarchical; imagery supports the message; design is professional</td>
+</tr>
+<tr>
+<td><strong>Full Mark Expectations</strong></td>
+<td>Design is professional, visually appealing, and supports the message; layout is clear and logical; colour scheme is appropriate and consistent; typography is readable and hierarchical; imagery supports the message</td>
+</tr>
+<tr>
+<td><strong>Minor Deduction Triggers</strong></td>
+<td>Design is mostly professional but has minor issues (e.g., slightly cluttered layout, inconsistent typography)</td>
+</tr>
+<tr>
+<td><strong>Moderate Deduction Triggers</strong></td>
+<td>Design is inconsistent or cluttered; typography is inconsistent; imagery does not fully support the message</td>
+</tr>
+<tr>
+<td><strong>Major Deduction Triggers</strong></td>
+<td>Design is poor; layout is confusing; typography is unreadable; imagery is irrelevant or missing</td>
+</tr>
+<tr>
+<td><strong>Zero Mark Conditions</strong></td>
+<td>No poster; poster is blank or illegible</td>
+</tr>
+<tr>
+<td><strong>Common Student Errors</strong></td>
+<td>Cluttered layout; too much text; inconsistent typography; poor colour choices; irrelevant imagery</td>
+</tr>
+<tr>
+<td><strong>Reusable Feedback Comments</strong></td>
+<td><strong>Strong:</strong> "The design is professional, visually appealing, and effectively supports the message." <strong>Meets:</strong> "The design is generally professional, with minor improvements needed in layout or typography." <strong>Minor:</strong> "The design is functional but could be more effective with a cleaner layout and more consistent typography." <strong>Significant:</strong> "The design is cluttered and inconsistent, which distracts from the message." <strong>Insufficient:</strong> "No meaningful design was demonstrated."</td>
+</tr>
+<tr>
+<td><strong>Moderation Notes</strong></td>
+<td>Verify that design quality is assessed consistently across posters; compare against the sample posters</td>
+</tr>
+</tbody>
+</table>
+<h4 id="real-world-use_5">Real-World Use<a class="headerlink" href="#real-world-use_5" title="Permanent link">&para;</a></h4>
+<table>
+<thead>
+<tr>
+<th>Context</th>
+<th>How It's Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>On screen</strong></td>
+<td>The lecturer opens the extended guide in a second window while reviewing the poster (PDF) and the rationale. The sample posters are open in a third window for calibration.</td>
+</tr>
+<tr>
+<td><strong>On paper</strong></td>
+<td>The lecturer prints the core table and supplemental page. While reviewing printed posters, they refer to the core table for each criterion. The sample posters are kept nearby for calibration.</td>
+</tr>
+</tbody>
+</table>
+<h4 id="marking-workflow-walkthrough_5">Marking Workflow — Walkthrough<a class="headerlink" href="#marking-workflow-walkthrough_5" title="Permanent link">&para;</a></h4>
+<p><strong>Student submission:</strong> A poster on the importance of vaccination. The poster has a clear headline, a photograph of a nurse administering a vaccine, three short bullet points, and a QR code linking to a website. The layout is somewhat cluttered — the QR code is in the bottom right corner, but the bullet points are in a narrow column on the left. The rationale explains the choice of imagery and the use of the QR code, but does not explain the layout.</p>
+<p><strong>Marking Criterion 3 — Visual Design:</strong></p>
+<ol>
+<li><strong>Look where the guide says to look:</strong> The lecturer reviews the poster's layout, colour, typography, and imagery.</li>
+<li><strong>Compare against full-mark expectations:</strong> The full-mark expectation is "design is professional, visually appealing, and supports the message; layout is clear and logical." The student's poster is visually appealing and supports the message, but the layout is somewhat cluttered.</li>
+<li><strong>Identify the deduction band:</strong> The design is mostly professional but has minor issues. This matches the <strong>Minor Deduction</strong> trigger: "Design is mostly professional but has minor issues (e.g., slightly cluttered layout, inconsistent typography)."</li>
+<li><strong>Select the feedback comment:</strong> The lecturer selects the "Minor Improvements Required" comment: "The design is functional but could be more effective with a cleaner layout and more consistent typography."</li>
+<li><strong>Personalise the feedback:</strong> The lecturer adds: "The photograph and colour scheme are strong. However, the bullet points and the QR code are competing for attention. Consider using a clearer grid layout to guide the viewer's eye from the headline to the key message to the QR code."</li>
+<li><strong>Record the mark and the reason:</strong> The lecturer records 8/10 (Minor Deduction) and the reason: "Visually appealing, but layout is cluttered and competing elements distract from the message."</li>
+</ol>
+<p><strong>Result:</strong> The student receives clear, criterion-specific feedback that tells them what was strong and what to do differently.</p>
+<hr />
+<h3 id="68-summary-of-worked-examples">6.8 Summary of Worked Examples<a class="headerlink" href="#68-summary-of-worked-examples" title="Permanent link">&para;</a></h3>
+<table>
+<thead>
+<tr>
+<th>Example</th>
+<th>Mode</th>
+<th>Format</th>
+<th>Structure</th>
+<th>Key Demonstration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>6.2</td>
+<td>Practical</td>
+<td>Assignment</td>
+<td>Continuous (PoE)</td>
+<td>PoE progression and feedback implementation</td>
+</tr>
+<tr>
+<td>6.3</td>
+<td>Theory</td>
+<td>Assignment</td>
+<td>Standalone</td>
+<td>Theory application and critical analysis</td>
+</tr>
+<tr>
+<td>6.4</td>
+<td>Theory</td>
+<td>Exam</td>
+<td>Standalone</td>
+<td>Paper-based marking with memorandum</td>
+</tr>
+<tr>
+<td>6.5</td>
+<td>Mixed</td>
+<td>Presentation</td>
+<td>Standalone</td>
+<td>Observation-based marking</td>
+</tr>
+<tr>
+<td>6.6</td>
+<td>Practical</td>
+<td>Test</td>
+<td>Standalone</td>
+<td>Time-constrained practical marking</td>
+</tr>
+<tr>
+<td>6.7</td>
+<td>Practical</td>
+<td>Assignment</td>
+<td>Standalone</td>
+<td>Non-code practical artefact (poster design)</td>
+</tr>
+</tbody>
+</table>
+<h4 id="what-the-examples-demonstrate">What the Examples Demonstrate<a class="headerlink" href="#what-the-examples-demonstrate" title="Permanent link">&para;</a></h4>
+<table>
+<thead>
+<tr>
+<th>Lesson</th>
+<th>How It Is Demonstrated</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>The guide is used differently in different contexts</strong></td>
+<td>On paper (6.2, 6.4, 6.7), on screen (6.3, 6.5, 6.6)</td>
+</tr>
+<tr>
+<td><strong>The memorandum is complementary, not competing</strong></td>
+<td>Used in 6.3, 6.4, 6.6; not used in 6.2, 6.5, 6.7</td>
+</tr>
+<tr>
+<td><strong>The core table is the at-a-glance tool</strong></td>
+<td>Used in all examples</td>
+</tr>
+<tr>
+<td><strong>The extended guide provides depth</strong></td>
+<td>Used in all examples</td>
+</tr>
+<tr>
+<td><strong>The marking workflow is consistent</strong></td>
+<td>Look → compare → identify band → select feedback → personalise → record</td>
+</tr>
+<tr>
+<td><strong>The feedback is criterion-specific and actionable</strong></td>
+<td>Demonstrated in all examples</td>
+</tr>
+<tr>
+<td><strong>The real-world use is clear</strong></td>
+<td>Described in all examples</td>
+</tr>
+<tr>
+<td><strong>Practical does not mean code</strong></td>
+<td>Demonstrated in 6.7 (poster design)</td>
+</tr>
+<tr>
+<td><strong>The framework applies to non-code artefacts</strong></td>
+<td>Demonstrated in 6.7</td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../part-5-configuration/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Part 5 — Institutional Configuration">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Part 5 — Institutional Configuration
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../part-7-universal-prompt/" class="md-footer__link md-footer__link--next" aria-label="Next: Part 7 — The Universal Prompt">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Part 7 — The Universal Prompt
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; 2026 Jessel Sookha
+    </div>
+  
+  
+</div>
+      
+        
+<div class="md-social">
+  
+    
+    
+    
+    
+    <a href="https://github.com/jesselsookha" target="_blank" rel="noopener" title="Jessel Sookha on GitHub" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+    </a>
+  
+    
+    
+    
+    
+    <a href="https://www.linkedin.com/in/jesselsookha/" target="_blank" rel="noopener" title="Jessel Sookha on LinkedIn" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3M135.4 416H69V202.2h66.5V416zM102.2 96a38.5 38.5 0 1 1 0 77 38.5 38.5 0 1 1 0-77m282.1 320h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9z"/></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.sections", "navigation.expand", "navigation.indexes", "navigation.top", "navigation.tracking", "navigation.instant", "search.suggest", "search.highlight", "search.share", "content.code.copy", "content.code.annotate", "toc.follow", "navigation.footer"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="https://unpkg.com/mermaid@10/dist/mermaid.min.js"></script>
+      
+    
+  </body>
+</html>

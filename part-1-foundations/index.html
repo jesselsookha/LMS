@@ -1,0 +1,1689 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Lecturer Marking Specification Framework">
+      
+      
+        <meta name="author" content="Jessel Sookha">
+      
+      
+        <link rel="canonical" href="https://jesselsookha.github.io/LMS/part-1-foundations/">
+      
+      
+        <link rel="prev" href="..">
+      
+      
+        <link rel="next" href="../part-2-generation-process/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Part 1 — Foundations - LMS.md</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Manrope:300,300i,400,400i,700,700i%7CFira+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Manrope";--md-code-font:"Fira Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/custom.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#part-1-foundations" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="LMS.md" class="md-header__button md-logo" aria-label="LMS.md" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            LMS.md
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Part 1 — Foundations
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Share" aria-label="Share" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/jesselsookha/LMS" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    jesselsookha/LMS
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="LMS.md" class="md-nav__button md-logo" aria-label="LMS.md" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    LMS.md
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/jesselsookha/LMS" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    jesselsookha/LMS
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 1 — Foundations
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 1 — Foundations
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#11-purpose-of-lmsmd" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 Purpose of LMS.md
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-the-three-assessment-documents" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2 The Three Assessment Documents
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#13-assessment-types" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3 Assessment Types
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#14-the-lecturer-marking-guide-as-output" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.4 The Lecturer Marking Guide as Output
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#15-relationship-to-arsmd" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.5 Relationship to ARS.md
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#16-scope-and-limitations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.6 Scope and Limitations
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#17-when-lmsmd-is-needed-and-when-it-is-not" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.7 When LMS.md Is Needed and When It Is Not
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../part-2-generation-process/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 2 — The Generation Process
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../part-3-marking-structure/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 3 — The Marking Specification Structure
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../part-4-assessment-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 4 — Assessment Type Guidance
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../part-5-configuration/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 5 — Institutional Configuration
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../part-6-worked-examples/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 6 — Worked Examples
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../part-7-universal-prompt/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 7 — The Universal Prompt
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../appendix-a-marking-template/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Appendix A — Criterion-Level Marking Template
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../appendix-b-theory-tables/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Appendix B — Theory Rubric Performance Level Table
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../appendix-c-practical-tables/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Appendix C — Practical Rubric Performance Level Table
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../appendix-d-feedback-bank/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Appendix D — Feedback Comment Bank
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../appendix-e-moderation-checklist/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Appendix E — Moderation Checklist
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../appendix-f-glossary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Appendix F — Glossary
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_15" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../downloads/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Downloads
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_15" id="__nav_15_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_15_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_15">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Downloads
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../downloads/LMS-v4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Full LMS.md (V4)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#11-purpose-of-lmsmd" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.1 Purpose of LMS.md
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#12-the-three-assessment-documents" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.2 The Three Assessment Documents
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#13-assessment-types" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.3 Assessment Types
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#14-the-lecturer-marking-guide-as-output" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.4 The Lecturer Marking Guide as Output
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#15-relationship-to-arsmd" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.5 Relationship to ARS.md
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#16-scope-and-limitations" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.6 Scope and Limitations
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#17-when-lmsmd-is-needed-and-when-it-is-not" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        1.7 When LMS.md Is Needed and When It Is Not
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="part-1-foundations">Part 1 — Foundations<a class="headerlink" href="#part-1-foundations" title="Permanent link">&para;</a></h1>
+<h3 id="11-purpose-of-lmsmd">1.1 Purpose of LMS.md<a class="headerlink" href="#11-purpose-of-lmsmd" title="Permanent link">&para;</a></h3>
+<p>LMS.md is a generator specification. It is not a template to be filled in, and it is not a marking tool. It is a framework that, when applied to assessment materials, produces a <strong>Lecturer Marking Guide</strong> — a structured, criterion-by-criterion document that helps a lecturer understand the rubric more deeply, know where to look for evidence, recognise what justifies a deduction, and provide consistent, useful feedback to students.</p>
+<p>LMS.md exists to solve a specific problem: <strong>rubrics tell lecturers what to assess, but not how to assess it consistently.</strong> Two lecturers reading the same rubric may award different marks for the same submission. LMS.md reduces that variance by translating the rubric into operational guidance.</p>
+<h4 id="what-lmsmd-is">What LMS.md Is<a class="headerlink" href="#what-lmsmd-is" title="Permanent link">&para;</a></h4>
+<ul>
+<li>A <strong>generator specification</strong> — it describes the process by which a Lecturer Marking Guide is produced</li>
+<li>A <strong>stand-alone framework</strong> — it does not depend on ARS.md or any other project</li>
+<li>A <strong>lecturer-facing tool</strong> — it is designed for first markers, second markers, moderators, and external examiners</li>
+<li>A <strong>consistency mechanism</strong> — it reduces subjective interpretation of the rubric</li>
+<li>A <strong>feedback aid</strong> — it provides reusable, criterion-specific feedback comments</li>
+<li>A <strong>quality assurance tool</strong> — it supports moderation and defensible marking</li>
+</ul>
+<h4 id="what-lmsmd-is-not">What LMS.md Is Not<a class="headerlink" href="#what-lmsmd-is-not" title="Permanent link">&para;</a></h4>
+<ul>
+<li><strong>Not a marking tool</strong> — it does not mark student work, assign grades, or replace the lecturer's judgment</li>
+<li><strong>Not a memorandum</strong> — it does not tell the lecturer what the "correct" answer is; it tells the lecturer what evidence to look for and how to evaluate it</li>
+<li><strong>Not a replacement for the rubric</strong> — it interprets the rubric; it does not override it</li>
+<li><strong>Not a sub-module of ARS.md</strong> — it is a stand-alone project that can optionally be used alongside ARS.md</li>
+<li><strong>Not a substitute for institutional policy</strong> — it is configurable to institutional conventions; it does not impose its own</li>
+</ul>
+<h4 id="who-lmsmd-is-for">Who LMS.md Is For<a class="headerlink" href="#who-lmsmd-is-for" title="Permanent link">&para;</a></h4>
+<table>
+<thead>
+<tr>
+<th>Audience</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>First markers</strong></td>
+<td>To understand the rubric, locate evidence, apply deductions consistently, and provide feedback</td>
+</tr>
+<tr>
+<td><strong>Second markers</strong></td>
+<td>To verify rubric interpretation, check deduction rationale, and review borderline marks</td>
+</tr>
+<tr>
+<td><strong>Moderators</strong></td>
+<td>To review marking consistency, deduction rationale, feedback quality, and evidence alignment</td>
+</tr>
+<tr>
+<td><strong>External examiners</strong></td>
+<td>To verify that assessment aligns to outcomes, that the rubric supports assessment, and that marking appears consistent</td>
+</tr>
+<tr>
+<td><strong>Assessment designers</strong></td>
+<td>To check that the rubric is operational — that it can actually be marked consistently</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="12-the-three-assessment-documents">1.2 The Three Assessment Documents<a class="headerlink" href="#12-the-three-assessment-documents" title="Permanent link">&para;</a></h3>
+<p>A lecturer marking an assessment may work with three distinct documents. LMS.md is concerned with the third.</p>
+<table>
+<thead>
+<tr>
+<th>Document</th>
+<th>Purpose</th>
+<th>What It Tells the Lecturer</th>
+<th>When It Is Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Memorandum</strong></td>
+<td>What is correct; what marks to award for what content</td>
+<td>"The answer is X; award Y marks for stating X"</td>
+<td>During marking, especially for theory assessments</td>
+</tr>
+<tr>
+<td><strong>Rubric</strong></td>
+<td>What criteria are being assessed; how marks are distributed</td>
+<td>"Criterion A is worth 20 marks; Criterion B is worth 15 marks"</td>
+<td>Throughout marking and moderation</td>
+</tr>
+<tr>
+<td><strong>Lecturer Marking Guide</strong></td>
+<td>Why the criteria exist; where to look; what evidence counts; what justifies deductions; how to provide feedback</td>
+<td>"Criterion A exists to assess X; look for evidence in Y; deduct marks when Z; use feedback comment W"</td>
+<td>Throughout marking, moderation, and feedback</td>
+</tr>
+</tbody>
+</table>
+<h4 id="how-they-relate">How They Relate<a class="headerlink" href="#how-they-relate" title="Permanent link">&para;</a></h4>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>                    RUBRIC
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>                      │
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>                      │ (defines criteria and weightings)
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>                      ▼
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>              ┌───────────────┐
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>              │               │
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>              ▼               ▼
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>        MEMORANDUM      LECTURER MARKING GUIDE
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>        (optional)      (generated by LMS.md)
+</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>              │               │
+</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>              │               │
+</span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>              └───────┬───────┘
+</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>                      │
+</span><span id="__span-0-14"><a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a>                      ▼
+</span><span id="__span-0-15"><a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a>                   MARKING
+</span><span id="__span-0-16"><a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a>                      │
+</span><span id="__span-0-17"><a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a>                      ▼
+</span><span id="__span-0-18"><a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a>                  FEEDBACK
+</span></code></pre></div>
+<p>The memorandum and the Lecturer Marking Guide are complementary, not competing:</p>
+<ul>
+<li>The <strong>memorandum</strong> tells the lecturer <em>what</em> is correct.</li>
+<li>The <strong>Lecturer Marking Guide</strong> tells the lecturer <em>how</em> to evaluate what is correct — where to look, what evidence counts, what justifies a deduction, and what feedback to provide.</li>
+</ul>
+<h4 id="the-memorandum-distinction">The Memorandum Distinction<a class="headerlink" href="#the-memorandum-distinction" title="Permanent link">&para;</a></h4>
+<p>The memorandum is an <strong>optional input</strong> to LMS.md. Where it is provided, LMS.md uses it to inform the Lecturer Marking Guide — particularly for theory assessments, where the memorandum often contains the specific content the lecturer expects.</p>
+<p>Where no memorandum is provided, LMS.md generates the Lecturer Marking Guide from the rubric and other assessment materials alone. In this case, the Lecturer Marking Guide includes simple guidance points to help the lecturer mark without a memorandum — for example:</p>
+<ul>
+<li>What to look for in the absence of a model answer</li>
+<li>How to evaluate quality where there is no single correct answer</li>
+<li>How to apply the rubric consistently across scripts</li>
+<li>How to provide feedback that is useful even without a memorandum</li>
+</ul>
+<p>The Lecturer Marking Guide does not replace the memorandum. It <strong>informs</strong> the use of the memorandum, and where no memorandum exists, it <strong>supports</strong> the lecturer in marking without one.</p>
+<hr />
+<h3 id="13-assessment-types">1.3 Assessment Types<a class="headerlink" href="#13-assessment-types" title="Permanent link">&para;</a></h3>
+<p>LMS.md supports all assessment types. The structure of the Lecturer Marking Guide is common across types, but the guidance within it is type-specific.</p>
+<p>Assessment types are described using three dimensions: <strong>Mode</strong> (theory, practical, mixed), <strong>Format</strong> (assignment, test, exam, presentation, portfolio), and <strong>Structure</strong> (standalone, continuous/PoE, group, individual). These dimensions are explained in detail in <strong>Part 4 — Assessment Type Guidance</strong>.</p>
+<p>The table below summarises the three dimensions and the evidence shift for each:</p>
+<table>
+<thead>
+<tr>
+<th>Dimension</th>
+<th>Options</th>
+<th>Evidence Shift</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Mode</strong></td>
+<td>Theory, Practical, Mixed</td>
+<td>Cognitive, functional, or both</td>
+</tr>
+<tr>
+<td><strong>Format</strong></td>
+<td>Assignment, Test, Exam, Presentation, Portfolio</td>
+<td>Submission, answers, delivery, or portfolio</td>
+</tr>
+<tr>
+<td><strong>Structure</strong></td>
+<td>Standalone, Continuous (PoE), Group, Individual</td>
+<td>Independent, progression, or collaboration</td>
+</tr>
+</tbody>
+</table>
+<h4 id="common-structure-type-specific-guidance">Common Structure, Type-Specific Guidance<a class="headerlink" href="#common-structure-type-specific-guidance" title="Permanent link">&para;</a></h4>
+<p>Every Lecturer Marking Guide contains the same core structure:</p>
+<ul>
+<li>Assessment overview</li>
+<li>Evidence map</li>
+<li>Criterion-level marking guidance</li>
+<li>Deduction framework</li>
+<li>Feedback bank</li>
+<li>Moderation guide</li>
+<li>Quality assurance checks</li>
+</ul>
+<p>What changes across assessment types is the <strong>content</strong> of each section:</p>
+<table>
+<thead>
+<tr>
+<th>Section</th>
+<th>Theory</th>
+<th>Practical</th>
+<th>Exam</th>
+<th>Presentation</th>
+<th>Group Work</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Evidence map</td>
+<td>Where in the report/essay to look</td>
+<td>Where in the code/website to look</td>
+<td>Where in the answer booklet to look</td>
+<td>What to observe during delivery</td>
+<td>Where to find individual vs group evidence</td>
+</tr>
+<tr>
+<td>Full-mark expectations</td>
+<td>Depth of analysis, use of sources</td>
+<td>Functionality, code quality</td>
+<td>Accuracy, completeness</td>
+<td>Clarity, engagement</td>
+<td>Individual contribution, collaboration</td>
+</tr>
+<tr>
+<td>Deduction triggers</td>
+<td>Weak analysis, poor sourcing</td>
+<td>Broken functionality, poor UX</td>
+<td>Incorrect answers, missing workings</td>
+<td>Unclear delivery, poor visuals</td>
+<td>Unequal contribution, lack of collaboration</td>
+</tr>
+<tr>
+<td>Feedback comments</td>
+<td>Criterion-specific academic feedback</td>
+<td>Criterion-specific technical feedback</td>
+<td>Criterion-specific exam feedback</td>
+<td>Criterion-specific presentation feedback</td>
+<td>Criterion-specific group work feedback</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>For detailed guidance on each dimension, see Part 4 — Assessment Type Guidance.</strong></p>
+</blockquote>
+<hr />
+<h3 id="14-the-lecturer-marking-guide-as-output">1.4 The Lecturer Marking Guide as Output<a class="headerlink" href="#14-the-lecturer-marking-guide-as-output" title="Permanent link">&para;</a></h3>
+<p>The Lecturer Marking Guide is the primary output artefact of LMS.md. It is a structured, criterion-by-criterion document that the lecturer can use during marking, moderation, and feedback.</p>
+<h4 id="what-it-contains">What It Contains<a class="headerlink" href="#what-it-contains" title="Permanent link">&para;</a></h4>
+<table>
+<thead>
+<tr>
+<th>Section</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Assessment Overview</strong></td>
+<td>Subject, assessment title, type, total marks, submission format, learning outcomes</td>
+</tr>
+<tr>
+<td><strong>Evidence Map</strong></td>
+<td>Where to look for evidence for each requirement</td>
+</tr>
+<tr>
+<td><strong>Criterion-Level Marking Guidance</strong></td>
+<td>For each criterion: purpose, evidence locations, full-mark expectations, deduction triggers, common student errors, reusable feedback comments, moderation notes</td>
+</tr>
+<tr>
+<td><strong>Deduction Framework</strong></td>
+<td>How to apply deductions consistently — minor, moderate, major, zero</td>
+</tr>
+<tr>
+<td><strong>Feedback Bank</strong></td>
+<td>Reusable, criterion-specific feedback comments</td>
+</tr>
+<tr>
+<td><strong>Moderation Guide</strong></td>
+<td>Consistency checks, disagreement resolution, borderline decision guidance</td>
+</tr>
+<tr>
+<td><strong>Quality Assurance Checks</strong></td>
+<td>Over-marking and under-marking indicators, calibration guidance</td>
+</tr>
+</tbody>
+</table>
+<h4 id="how-it-is-used">How It Is Used<a class="headerlink" href="#how-it-is-used" title="Permanent link">&para;</a></h4>
+<table>
+<thead>
+<tr>
+<th>Context</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Marking on paper</strong></td>
+<td>Printed and kept in plain sight while marking scripts</td>
+</tr>
+<tr>
+<td><strong>Marking on screen</strong></td>
+<td>Kept in a second window alongside the submission</td>
+</tr>
+<tr>
+<td><strong>Moderation</strong></td>
+<td>Used to check that marking is consistent across scripts</td>
+</tr>
+<tr>
+<td><strong>Second marking</strong></td>
+<td>Used to verify that the first marker's deductions are justified</td>
+</tr>
+<tr>
+<td><strong>Feedback</strong></td>
+<td>Used to select appropriate feedback comments for each criterion</td>
+</tr>
+<tr>
+<td><strong>External examination</strong></td>
+<td>Used to verify that marking is defensible and aligned to the rubric</td>
+</tr>
+</tbody>
+</table>
+<h4 id="how-it-is-exported">How It Is Exported<a class="headerlink" href="#how-it-is-exported" title="Permanent link">&para;</a></h4>
+<p>The Lecturer Marking Guide is exported in two formats:</p>
+<table>
+<thead>
+<tr>
+<th>Format</th>
+<th>Use</th>
+<th>Constraint</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Markdown</strong></td>
+<td>Screen use — full guide with all sections</td>
+<td>No page limit</td>
+</tr>
+<tr>
+<td><strong>Structured table (Excel/Word)</strong></td>
+<td>Print use — core table + supplemental page</td>
+<td>2 pages maximum</td>
+</tr>
+</tbody>
+</table>
+<p>The <strong>core table</strong> (1 page) contains the essential marking guidance — criterion, where to look, full-mark expectations, deduction triggers, and feedback comments — in a compact format that the lecturer can keep on the table while marking.</p>
+<p>The <strong>supplemental page</strong> (1 page) contains the context, framing, and additional guidance that does not fit in the core table — assessment overview, marking guidance, feedback framing, memorandum guidance, moderation notes.</p>
+<p>Together, the core table and supplemental page form the <strong>2-page printed output</strong>.</p>
+<p>The <strong>extended guide</strong> is the full guide — all sections, all guidance, all moderation notes — for screen use, moderation, and second marking.</p>
+<blockquote>
+<p><strong>For detailed guidance on each format, see Part 3 — The Marking Specification Structure.</strong></p>
+</blockquote>
+<h4 id="how-it-is-used-alongside-a-memorandum">How It Is Used Alongside a Memorandum<a class="headerlink" href="#how-it-is-used-alongside-a-memorandum" title="Permanent link">&para;</a></h4>
+<p>Where a memorandum is provided:</p>
+<ul>
+<li>The Lecturer Marking Guide is used <strong>with</strong> the memorandum, not instead of it</li>
+<li>The memorandum tells the lecturer what is correct; the Lecturer Marking Guide tells the lecturer how to evaluate what is correct</li>
+<li>The Lecturer Marking Guide includes a section on <strong>using the memorandum effectively</strong> — for example, how to apply the memorandum consistently, how to handle partial answers, how to award marks for unexpected but valid responses</li>
+</ul>
+<h4 id="how-it-is-used-without-a-memorandum">How It Is Used Without a Memorandum<a class="headerlink" href="#how-it-is-used-without-a-memorandum" title="Permanent link">&para;</a></h4>
+<p>Where no memorandum is provided:</p>
+<ul>
+<li>The Lecturer Marking Guide is used <strong>instead of</strong> a memorandum</li>
+<li>It includes <strong>simple guidance points</strong> to help the lecturer mark without one — for example, what to look for, how to evaluate quality, how to apply the rubric consistently</li>
+<li>It includes <strong>calibration guidance</strong> — how to align marking across scripts when there is no model answer to refer to</li>
+</ul>
+<hr />
+<h3 id="15-relationship-to-arsmd">1.5 Relationship to ARS.md<a class="headerlink" href="#15-relationship-to-arsmd" title="Permanent link">&para;</a></h3>
+<p>LMS.md is a <strong>stand-alone project</strong>. It does not depend on <a href="https://github.com/jesselsookha/ARS">ARS.md</a>, and ARS.md does not depend on LMS.md. Both projects serve lecturers — they are complementary tools for the same audience, not dependent modules of a single system.</p>
+<table>
+<thead>
+<tr>
+<th>Project</th>
+<th>Audience</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>ARS.md</strong></td>
+<td>Lecturers</td>
+<td>"How should the AI act as a second marker or moderator?"</td>
+</tr>
+<tr>
+<td><strong>LMS.md</strong></td>
+<td>Lecturers</td>
+<td>"What should I assess, where should I look, and why would I deduct marks?"</td>
+</tr>
+</tbody>
+</table>
+<h4 id="what-each-project-produces">What Each Project Produces<a class="headerlink" href="#what-each-project-produces" title="Permanent link">&para;</a></h4>
+<table>
+<thead>
+<tr>
+<th>Project</th>
+<th>Output</th>
+<th>Format</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>LMS.md</strong></td>
+<td>Lecturer Marking Guide</td>
+<td>Human-readable document (Markdown, Word, Excel, print)</td>
+<td>Used by a lecturer while marking, moderating, or providing feedback</td>
+</tr>
+<tr>
+<td><strong>ARS.md</strong></td>
+<td>Assessment Review Specification</td>
+<td>AI-readable specification</td>
+<td>Used to instruct an AI to act as a second marker or moderator consistently across a cohort</td>
+</tr>
+</tbody>
+</table>
+<h4 id="how-they-relate_1">How They Relate<a class="headerlink" href="#how-they-relate_1" title="Permanent link">&para;</a></h4>
+<p>The two projects are <strong>complementary but independent</strong>:</p>
+<ul>
+<li>A lecturer can use <strong>LMS.md</strong> without any connection to ARS.md — for example, marking a written assessment on paper, with the Lecturer Marking Guide printed and kept in plain sight.</li>
+<li>A lecturer can use <strong>ARS.md</strong> without any connection to LMS.md — for example, instructing an AI to act as a second marker on a cohort, with the marking guidance provided directly in the ARS conversation.</li>
+<li>Where both are used, the relationship is <strong>additive</strong>: a detailed Lecturer Marking Guide produced via LMS.md can make the ARS.md conversation smoother, because much of the marking guidance is already documented and can be adapted into the ARS. The lecturer does not need to re-derive the evidence map, deduction triggers, or feedback comments from scratch.</li>
+</ul>
+<h4 id="no-students-in-this-storyline">No Students in This Storyline<a class="headerlink" href="#no-students-in-this-storyline" title="Permanent link">&para;</a></h4>
+<p>Neither LMS.md nor ARS.md is a student-facing project. There are no students in this storyline. Both projects exist to support <strong>lecturers</strong> — marking their assessments, on their own with the output from LMS.md, or with AI assistance through ARS.md.</p>
+<h4 id="where-to-find-arsmd">Where to Find ARS.md<a class="headerlink" href="#where-to-find-arsmd" title="Permanent link">&para;</a></h4>
+<p>ARS.md is a separate project. Lecturers who wish to explore it can find it here:</p>
+<ul>
+<li><strong>Repository:</strong> <a href="https://github.com/jesselsookha/ARS">https://github.com/jesselsookha/ARS</a></li>
+<li><strong>Project site:</strong> <a href="https://jesselsookha.github.io/ARS/">https://jesselsookha.github.io/ARS/</a>  </li>
+</ul>
+<p><em>(Sookha, 2026)</em></p>
+<p>This relationship is documented here for context. It is not a structural dependency. LMS.md stands on its own.</p>
+<hr />
+<h3 id="16-scope-and-limitations">1.6 Scope and Limitations<a class="headerlink" href="#16-scope-and-limitations" title="Permanent link">&para;</a></h3>
+<h4 id="what-lmsmd-does">What LMS.md Does<a class="headerlink" href="#what-lmsmd-does" title="Permanent link">&para;</a></h4>
+<ul>
+<li>Translates assessment materials into a Lecturer Marking Guide</li>
+<li>Directs the lecturer to the right evidence</li>
+<li>Provides consistent deduction triggers</li>
+<li>Supplies reusable, criterion-specific feedback comments</li>
+<li>Supports moderation and quality assurance</li>
+<li>Makes marking more consistent, more transparent, and more defensible</li>
+</ul>
+<h4 id="what-lmsmd-does-not-do">What LMS.md Does Not Do<a class="headerlink" href="#what-lmsmd-does-not-do" title="Permanent link">&para;</a></h4>
+<ul>
+<li>Mark student work</li>
+<li>Assign grades</li>
+<li>Replace the lecturer's judgment</li>
+<li>Replace the memorandum</li>
+<li>Override the rubric</li>
+<li>Impose institutional conventions</li>
+<li>Guarantee that all markers will agree</li>
+</ul>
+<h4 id="the-lecturer-remains-the-marker">The Lecturer Remains the Marker<a class="headerlink" href="#the-lecturer-remains-the-marker" title="Permanent link">&para;</a></h4>
+<p>LMS.md is a tool to support the lecturer, not to replace them. The lecturer remains responsible for:</p>
+<ul>
+<li>Interpreting the rubric</li>
+<li>Locating evidence</li>
+<li>Applying deductions</li>
+<li>Awarding marks</li>
+<li>Providing feedback</li>
+<li>Moderating marking</li>
+<li>Defending marks to external examiners</li>
+</ul>
+<p>LMS.md makes these responsibilities easier, more consistent, and more transparent. It does not remove them.</p>
+<hr />
+<h3 id="17-when-lmsmd-is-needed-and-when-it-is-not">1.7 When LMS.md Is Needed and When It Is Not<a class="headerlink" href="#17-when-lmsmd-is-needed-and-when-it-is-not" title="Permanent link">&para;</a></h3>
+<p>LMS.md is not for every assessment. It is a tool for a specific problem — <strong>assessments where the rubric is the primary marking tool and the memorandum does not provide detailed guidance.</strong> For assessments where detailed marking guidance already exists, LMS.md may not be needed.</p>
+<p>This section explains when LMS.md is needed and when it is not, so that lecturers can decide whether it is the right tool for their assessment.</p>
+<h4 id="when-lmsmd-is-needed">When LMS.md Is Needed<a class="headerlink" href="#when-lmsmd-is-needed" title="Permanent link">&para;</a></h4>
+<p>LMS.md is needed when the assessment is <strong>open-ended</strong> — when the rubric leaves too much open to interpretation. This includes:</p>
+<table>
+<thead>
+<tr>
+<th>Assessment Type</th>
+<th>Why LMS.md Is Needed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Programming assignments with variations</strong></td>
+<td>Students may approach the same problem in different ways. The rubric may not anticipate every valid approach. LMS.md helps the marker recognise valid variations and apply deductions consistently.</td>
+</tr>
+<tr>
+<td><strong>Research-based assignments</strong></td>
+<td>Students may choose different sources, different arguments, and different conclusions. The rubric may not anticipate every valid approach. LMS.md helps the marker evaluate quality consistently.</td>
+</tr>
+<tr>
+<td><strong>Essay-based assignments</strong></td>
+<td>Students may structure their essays differently, use different evidence, and reach different conclusions. The rubric may not anticipate every valid approach. LMS.md helps the marker evaluate quality consistently.</td>
+</tr>
+<tr>
+<td><strong>Case studies</strong></td>
+<td>Students may interpret the case differently and reach different conclusions. The rubric may not anticipate every valid interpretation. LMS.md helps the marker evaluate quality consistently.</td>
+</tr>
+<tr>
+<td><strong>Assessments where answers are not meant to be specific</strong></td>
+<td>When the assessment values originality, creativity, or critical thinking, there may be no single correct answer. LMS.md helps the marker evaluate quality consistently without penalising valid alternatives.</td>
+</tr>
+</tbody>
+</table>
+<p>In these assessments, the rubric tells the marker <strong>what</strong> to assess, but not <strong>how</strong> to assess it. LMS.md fills that gap.</p>
+<h4 id="when-lmsmd-is-not-needed">When LMS.md Is Not Needed<a class="headerlink" href="#when-lmsmd-is-not-needed" title="Permanent link">&para;</a></h4>
+<p>LMS.md may not be needed when the assessment already provides <strong>detailed marking guidance</strong>. This includes:</p>
+<table>
+<thead>
+<tr>
+<th>Assessment Type</th>
+<th>Why LMS.md May Not Be Needed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Tests and exams with detailed memoranda</strong></td>
+<td>The memorandum already provides model answers, mark allocations, and performance-level descriptors. The marker has enough guidance to mark consistently.</td>
+</tr>
+<tr>
+<td><strong>Assessments with checklist-based marking</strong></td>
+<td>The rubric or memorandum already breaks down the marks into specific, observable elements. The marker has enough guidance to mark consistently.</td>
+</tr>
+<tr>
+<td><strong>Assessments with detailed rubrics</strong></td>
+<td>The rubric already provides performance-level descriptors for each criterion. The marker has enough guidance to mark consistently.</td>
+</tr>
+<tr>
+<td><strong>Assessments where the answers are specific</strong></td>
+<td>When there is a single correct answer (e.g., a multiple-choice test, a calculation), the marking is already objective. LMS.md adds little value.</td>
+</tr>
+</tbody>
+</table>
+<p>In these assessments, the memorandum or rubric already does the work that LMS.md would do. LMS.md is not needed — though it may still be useful for calibration or moderation.</p>
+<h4 id="the-cross-campus-alignment-benefit">The Cross-Campus Alignment Benefit<a class="headerlink" href="#the-cross-campus-alignment-benefit" title="Permanent link">&para;</a></h4>
+<p>Where the same subject is taught on multiple campuses, LMS.md provides an additional benefit: <strong>alignment</strong>.</p>
+<table>
+<thead>
+<tr>
+<th>Benefit</th>
+<th>What It Means</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Consistent rubric interpretation</strong></td>
+<td>Markers on different campuses interpret the rubric in the same way</td>
+</tr>
+<tr>
+<td><strong>Consistent deduction triggers</strong></td>
+<td>Markers on different campuses apply the same deduction triggers</td>
+</tr>
+<tr>
+<td><strong>Consistent feedback voice</strong></td>
+<td>Markers on different campuses use a similar feedback voice</td>
+</tr>
+<tr>
+<td><strong>Consistent mark allocation</strong></td>
+<td>Markers on different campuses allocate marks in the same way</td>
+</tr>
+</tbody>
+</table>
+<p>When lecturers for the same subject begin discussions across campuses, a shared Lecturer Marking Guide helps everyone align on what to mark, where to look, and how to apply deductions. This is particularly valuable for subjects with large cohorts, multiple markers, or open-ended assessments.</p>
+<h4 id="how-to-decide">How to Decide<a class="headerlink" href="#how-to-decide" title="Permanent link">&para;</a></h4>
+<p>To decide whether LMS.md is needed for your assessment, ask:</p>
+<table>
+<thead>
+<tr>
+<th>Question</th>
+<th>If Yes</th>
+<th>If No</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Does the rubric leave significant room for interpretation?</strong></td>
+<td>LMS.md is likely needed</td>
+<td>LMS.md may not be needed</td>
+</tr>
+<tr>
+<td><strong>Does the memorandum provide detailed marking guidance?</strong></td>
+<td>LMS.md may not be needed</td>
+<td>LMS.md is likely needed</td>
+</tr>
+<tr>
+<td><strong>Are students likely to approach the assessment in different ways?</strong></td>
+<td>LMS.md is likely needed</td>
+<td>LMS.md may not be needed</td>
+</tr>
+<tr>
+<td><strong>Is the assessment marked by multiple markers or across multiple campuses?</strong></td>
+<td>LMS.md is likely needed for alignment</td>
+<td>LMS.md may not be needed</td>
+</tr>
+<tr>
+<td><strong>Is the assessment open-ended (research, essay, case study, programming with variations)?</strong></td>
+<td>LMS.md is likely needed</td>
+<td>LMS.md may not be needed</td>
+</tr>
+</tbody>
+</table>
+<p>If the answer to most of these questions is "yes," LMS.md is likely the right tool. If the answer to most is "no," LMS.md may not be needed — though it may still be useful for calibration or moderation.</p>
+<hr />
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href=".." class="md-footer__link md-footer__link--prev" aria-label="Previous: Home">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Home
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../part-2-generation-process/" class="md-footer__link md-footer__link--next" aria-label="Next: Part 2 — The Generation Process">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Part 2 — The Generation Process
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; 2026 Jessel Sookha
+    </div>
+  
+  
+</div>
+      
+        
+<div class="md-social">
+  
+    
+    
+    
+    
+    <a href="https://github.com/jesselsookha" target="_blank" rel="noopener" title="Jessel Sookha on GitHub" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+    </a>
+  
+    
+    
+    
+    
+    <a href="https://www.linkedin.com/in/jesselsookha/" target="_blank" rel="noopener" title="Jessel Sookha on LinkedIn" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3M135.4 416H69V202.2h66.5V416zM102.2 96a38.5 38.5 0 1 1 0 77 38.5 38.5 0 1 1 0-77m282.1 320h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9z"/></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.sections", "navigation.expand", "navigation.indexes", "navigation.top", "navigation.tracking", "navigation.instant", "search.suggest", "search.highlight", "search.share", "content.code.copy", "content.code.annotate", "toc.follow", "navigation.footer"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="https://unpkg.com/mermaid@10/dist/mermaid.min.js"></script>
+      
+    
+  </body>
+</html>

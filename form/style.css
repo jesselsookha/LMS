@@ -1,0 +1,724 @@
+/* =============================================================================
+   LMS.md Prompt Generator — Styles (Revised)
+   ============================================================================= */
+
+/* -----------------------------------------------------------------------------
+   RESET & BASE
+   ----------------------------------------------------------------------------- */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 112.5%;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Manrope', sans-serif;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  background-color: #FAFDF9;
+  color: #263136;
+  min-height: 100vh;
+}
+
+body[data-theme="dark"] {
+  background-color: #181F23;
+  color: #E2EDE0;
+}
+
+/* -----------------------------------------------------------------------------
+   HEADER
+   ----------------------------------------------------------------------------- */
+.header {
+  background-color: #5D737E;
+  color: #FFFFFF;
+  border-bottom: 3px solid #87BBA2;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+body[data-theme="dark"] .header {
+  background-color: #252F34;
+  border-bottom-color: #F1E379;
+}
+
+.header__inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0.75rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header__brand {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+}
+
+.header__logo {
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: #FFFFFF;
+  text-decoration: none;
+}
+
+body[data-theme="dark"] .header__logo {
+  color: #F1E379;
+}
+
+.header__tagline {
+  font-size: 0.75rem;
+  opacity: 0.8;
+}
+
+.header__actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.theme-toggle {
+  background: none;
+  border: 1px solid rgba(255,255,255,0.3);
+  color: inherit;
+  padding: 0.4rem 0.6rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+  line-height: 1;
+}
+
+.theme-toggle:hover {
+  background-color: rgba(255,255,255,0.1);
+}
+
+.header__link {
+  color: #F1E379;
+  text-decoration: none;
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.header__link:hover {
+  text-decoration: underline;
+}
+
+/* -----------------------------------------------------------------------------
+   INSTRUCTIONS — full width
+   ----------------------------------------------------------------------------- */
+.instructions {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 1rem;
+}
+
+.instructions h1 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+  color: #5D737E;
+}
+
+body[data-theme="dark"] .instructions h1 {
+  color: #F1E379;
+}
+
+.instructions p {
+  margin-bottom: 0.5rem;
+  max-width: 100%;
+}
+
+.instructions__note {
+  font-size: 0.8rem;
+  color: #5D737E;
+  background-color: #EDF3EB;
+  padding: 0.75rem 1rem;
+  border-left: 3px solid #87BBA2;
+  border-radius: 4px;
+  margin-top: 1rem;
+}
+
+body[data-theme="dark"] .instructions__note {
+  background-color: #20292E;
+  color: #B8C9B3;
+}
+
+/* -----------------------------------------------------------------------------
+   LAYOUT
+   ----------------------------------------------------------------------------- */
+.layout {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem 1.5rem 3rem;
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+@media (max-width: 800px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* -----------------------------------------------------------------------------
+   SIDEBAR
+   ----------------------------------------------------------------------------- */
+.sidebar {
+  position: sticky;
+  top: 80px;
+}
+
+.sidebar__inner {
+  background-color: #FFFFFF;
+  border: 1px solid #D0E1CB;
+  border-radius: 8px;
+  padding: 1.25rem;
+}
+
+body[data-theme="dark"] .sidebar__inner {
+  background-color: #20292E;
+  border-color: #3D4F58;
+}
+
+.sidebar__title {
+  font-size: 0.9rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: #5D737E;
+}
+
+body[data-theme="dark"] .sidebar__title {
+  color: #F1E379;
+}
+
+.progress__bar {
+  background-color: #EDF3EB;
+  border-radius: 4px;
+  height: 6px;
+  overflow: hidden;
+  margin-bottom: 0.4rem;
+}
+
+body[data-theme="dark"] .progress__bar {
+  background-color: #2A353B;
+}
+
+.progress__fill {
+  background-color: #87BBA2;
+  height: 100%;
+  width: 0%;
+  transition: width 0.3s ease;
+}
+
+body[data-theme="dark"] .progress__fill {
+  background-color: #F1E379;
+}
+
+.progress__text {
+  font-size: 0.75rem;
+  color: #5D737E;
+  margin-bottom: 1rem;
+}
+
+body[data-theme="dark"] .progress__text {
+  color: #B8C9B3;
+}
+
+.checklist__heading {
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #9AABB4;
+  margin-bottom: 0.4rem;
+  margin-top: 0.75rem;
+}
+
+.checklist__heading--optional {
+  margin-top: 1rem;
+  color: #F1E379;
+}
+
+body[data-theme="dark"] .checklist__heading--optional {
+  color: #F1E379;
+}
+
+.checklist__list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.checklist__item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.35rem 0.5rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.checklist__item:hover {
+  background-color: #F0F5EE;
+}
+
+body[data-theme="dark"] .checklist__item:hover {
+  background-color: #2A353B;
+}
+
+.checklist__status {
+  font-size: 0.85rem;
+  width: 1rem;
+  text-align: center;
+  color: #9AABB4;
+}
+
+/* Completed — required fields: Muted Teal */
+.checklist__item--complete .checklist__status {
+  color: #87BBA2;
+  font-weight: 700;
+}
+
+.checklist__item--complete .checklist__label {
+  color: #87BBA2;
+  font-weight: 500;
+}
+
+/* Completed — optional fields: Pale Amber */
+.checklist__item--optional.checklist__item--complete .checklist__status {
+  color: #F1E379;
+}
+
+.checklist__item--optional.checklist__item--complete .checklist__label {
+  color: #F1E379;
+}
+
+/* Optional field labels — Muted Teal (not completed) */
+.checklist__item--optional .checklist__label {
+  color: #5D737E;
+  font-style: italic;
+}
+
+body[data-theme="dark"] .checklist__item--optional .checklist__label {
+  color: #B8C9B3;
+}
+
+/* -----------------------------------------------------------------------------
+   CONTENT — Form
+   ----------------------------------------------------------------------------- */
+.form__group {
+  border: 1px solid #D0E1CB;
+  border-radius: 8px;
+  padding: 1.25rem;
+  margin-bottom: 1.25rem;
+  background-color: #FFFFFF;
+}
+
+body[data-theme="dark"] .form__group {
+  background-color: #20292E;
+  border-color: #3D4F58;
+}
+
+.form__group--optional {
+  border-style: dashed;
+  opacity: 0.95;
+}
+
+.form__legend {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #5D737E;
+  padding: 0 0.4rem;
+}
+
+body[data-theme="dark"] .form__legend {
+  color: #F1E379;
+}
+
+.form__group--optional .form__legend {
+  color: #5D737E;
+  font-weight: 600;
+}
+
+body[data-theme="dark"] .form__group--optional .form__legend {
+  color: #B8C9B3;
+}
+
+.form__hint {
+  font-size: 0.75rem;
+  color: #5D737E;
+  margin-bottom: 0.75rem;
+}
+
+body[data-theme="dark"] .form__hint {
+  color: #B8C9B3;
+}
+
+.form__select,
+.form__textarea {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  font-family: inherit;
+  font-size: 0.85rem;
+  border: 1px solid #D0E1CB;
+  border-radius: 4px;
+  background-color: #FAFDF9;
+  color: inherit;
+}
+
+body[data-theme="dark"] .form__select,
+body[data-theme="dark"] .form__textarea {
+  background-color: #181F23;
+  border-color: #3D4F58;
+}
+
+.form__select:focus,
+.form__textarea:focus {
+  outline: 2px solid #87BBA2;
+  outline-offset: 1px;
+}
+
+body[data-theme="dark"] .form__select:focus,
+body[data-theme="dark"] .form__textarea:focus {
+  outline-color: #F1E379;
+}
+
+.form__radios,
+.form__checkboxes {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.form__radio,
+.form__checkbox {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.form__textarea {
+  resize: vertical;
+}
+
+.form__actions {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+/* -----------------------------------------------------------------------------
+   BUTTONS
+   ----------------------------------------------------------------------------- */
+.btn {
+  font-family: inherit;
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 0.6rem 1.25rem;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s, opacity 0.2s;
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn--primary {
+  background-color: #87BBA2;
+  color: #FFFFFF;
+}
+
+.btn--primary:hover:not(:disabled) {
+  background-color: #6A9E87;
+}
+
+body[data-theme="dark"] .btn--primary {
+  background-color: #F1E379;
+  color: #181F23;
+}
+
+body[data-theme="dark"] .btn--primary:hover:not(:disabled) {
+  background-color: #F5EB9A;
+}
+
+.btn--secondary {
+  background-color: transparent;
+  color: #5D737E;
+  border: 1px solid #D0E1CB;
+}
+
+.btn--secondary:hover:not(:disabled) {
+  background-color: #F0F5EE;
+}
+
+body[data-theme="dark"] .btn--secondary {
+  color: #B8C9B3;
+  border-color: #3D4F58;
+}
+
+body[data-theme="dark"] .btn--secondary:hover:not(:disabled) {
+  background-color: #2A353B;
+}
+
+/* Danger button — Reset */
+.btn--danger {
+  background-color: transparent;
+  color: #500303;
+  border: 2px solid #500303;
+}
+
+.btn--danger:hover:not(:disabled) {
+  background-color: #500303;
+  color: #FFFFFF;
+}
+
+body[data-theme="dark"] .btn--danger {
+  color: #F1E379;
+  border-color: #F1E379;
+}
+
+body[data-theme="dark"] .btn--danger:hover:not(:disabled) {
+  background-color: #F1E379;
+  color: #181F23;
+}
+
+/* -----------------------------------------------------------------------------
+   OUTPUT
+   ----------------------------------------------------------------------------- */
+.output {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  background-color: #FFFFFF;
+  border: 2px solid #87BBA2;
+  border-radius: 8px;
+}
+
+body[data-theme="dark"] .output {
+  background-color: #20292E;
+  border-color: #F1E379;
+}
+
+.output__title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #5D737E;
+  margin-bottom: 0.4rem;
+}
+
+body[data-theme="dark"] .output__title {
+  color: #F1E379;
+}
+
+.output__hint {
+  font-size: 0.75rem;
+  color: #5D737E;
+  margin-bottom: 1rem;
+}
+
+body[data-theme="dark"] .output__hint {
+  color: #B8C9B3;
+}
+
+.output__text {
+  width: 100%;
+  padding: 0.75rem;
+  font-family: 'Fira Mono', monospace;
+  font-size: 0.75rem;
+  line-height: 1.5;
+  border: 1px solid #D0E1CB;
+  border-radius: 4px;
+  background-color: #F8FAF7;
+  color: #263136;
+  resize: vertical;
+}
+
+body[data-theme="dark"] .output__text {
+  background-color: #181F23;
+  border-color: #3D4F58;
+  color: #D0E1CB;
+}
+
+.output__actions {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 1rem;
+  flex-wrap: wrap;
+}
+
+.tooltip {
+  position: fixed;
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%) translateY(20px);
+  background-color: #500303;
+  color: #FFFFFF;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s, transform 0.3s;
+  z-index: 100;
+}
+
+body[data-theme="dark"] .tooltip {
+  background-color: #F1E379;
+  color: #181F23;
+}
+
+.tooltip--visible {
+  opacity: 1;
+  transform: translateX(-50%) translateY(0);
+}
+
+.form__error {
+  color: #500303;
+  font-size: 0.8rem;
+  margin-top: 0.5rem;
+}
+
+body[data-theme="dark"] .form__error {
+  color: #F5EB9A;
+}
+
+/* -----------------------------------------------------------------------------
+   OUTPUT — What Happens Next
+   ----------------------------------------------------------------------------- */
+.output__next {
+  margin-top: 2rem;
+  padding: 1.25rem;
+  background-color: #F0F5EE;
+  border: 1px solid #87BBA2;
+  border-radius: 8px;
+}
+
+body[data-theme="dark"] .output__next {
+  background-color: #20292E;
+  border-color: #F1E379;
+}
+
+.output__next-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #5D737E;
+  margin-bottom: 0.75rem;
+}
+
+body[data-theme="dark"] .output__next-title {
+  color: #F1E379;
+}
+
+.output__next-list {
+  padding-left: 1.25rem;
+  margin-bottom: 0.75rem;
+  font-size: 0.85rem;
+}
+
+.output__next-list li {
+  margin-bottom: 0.35rem;
+}
+
+.output__next-hint {
+  font-size: 0.8rem;
+  color: #5D737E;
+}
+
+body[data-theme="dark"] .output__next-hint {
+  color: #B8C9B3;
+}
+
+.output__next-hint a {
+  color: #87BBA2;
+  text-decoration: underline;
+}
+
+body[data-theme="dark"] .output__next-hint a {
+  color: #F1E379;
+}
+
+/* =============================================================================
+   LINKS
+   ============================================================================= */
+
+/* Default links in the instructions and output areas */
+.instructions a,
+.output__next-hint a {
+  color: #5D737E;
+  text-decoration: underline;
+  text-decoration-color: #87BBA2;
+  text-underline-offset: 2px;
+}
+
+.instructions a:hover,
+.output__next-hint a:hover {
+  color: #87BBA2;
+  text-decoration-color: #5D737E;
+}
+
+/* Visited links — keep the same colour family, not purple */
+.instructions a:visited,
+.output__next-hint a:visited {
+  color: #500303;
+  text-decoration-color: #500303;
+}
+
+/* Dark mode */
+body[data-theme="dark"] .instructions a,
+body[data-theme="dark"] .output__next-hint a {
+  color: #F1E379;
+  text-decoration-color: #F1E379;
+}
+
+body[data-theme="dark"] .instructions a:hover,
+body[data-theme="dark"] .output__next-hint a:hover {
+  color: #FFFFFF;
+  text-decoration-color: #FFFFFF;
+}
+
+body[data-theme="dark"] .instructions a:visited,
+body[data-theme="dark"] .output__next-hint a:visited {
+  color: #87BBA2;
+  text-decoration-color: #87BBA2;
+}
+
+/* -----------------------------------------------------------------------------
+   DARK MODE — CHECKBOX VISIBILITY
+   ----------------------------------------------------------------------------- */
+.form__checkbox input[type="checkbox"],
+.form__radio input[type="radio"] {
+  accent-color: #87BBA2;
+}
+
+body[data-theme="dark"] .form__checkbox input[type="checkbox"],
+body[data-theme="dark"] .form__radio input[type="radio"] {
+  accent-color: #F1E379;
+}
+
+body[data-theme="dark"] .form__checkbox input[type="checkbox"] {
+  background-color: #181F23;
+  border: 2px solid #F1E379;
+}
+
+body[data-theme="dark"] .form__checkbox input[type="checkbox"]:checked {
+  background-color: #F1E379;
+  border-color: #F1E379;
+}
+

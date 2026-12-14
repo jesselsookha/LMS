@@ -1,0 +1,1884 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Lecturer Marking Specification Framework">
+      
+      
+        <meta name="author" content="Jessel Sookha">
+      
+      
+        <link rel="canonical" href="https://jesselsookha.github.io/LMS/part-7-universal-prompt/">
+      
+      
+        <link rel="prev" href="../part-6-worked-examples/">
+      
+      
+        <link rel="next" href="../appendix-a-marking-template/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Part 7 — The Universal Prompt - LMS.md</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Manrope:300,300i,400,400i,700,700i%7CFira+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Manrope";--md-code-font:"Fira Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/custom.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#part-7-the-universal-prompt" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="LMS.md" class="md-header__button md-logo" aria-label="LMS.md" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            LMS.md
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Part 7 — The Universal Prompt
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Share" aria-label="Share" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/jesselsookha/LMS" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    jesselsookha/LMS
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="LMS.md" class="md-nav__button md-logo" aria-label="LMS.md" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    LMS.md
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/jesselsookha/LMS" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    jesselsookha/LMS
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../part-1-foundations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 1 — Foundations
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../part-2-generation-process/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 2 — The Generation Process
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../part-3-marking-structure/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 3 — The Marking Specification Structure
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../part-4-assessment-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 4 — Assessment Type Guidance
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../part-5-configuration/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 5 — Institutional Configuration
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../part-6-worked-examples/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 6 — Worked Examples
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 7 — The Universal Prompt
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 7 — The Universal Prompt
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#71-purpose-of-the-universal-prompt" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.1 Purpose of the Universal Prompt
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#72-how-to-use-the-prompts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.2 How to Use the Prompts
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#73-prompt-engineering-guidance-for-lecturers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.3 Prompt Engineering Guidance for Lecturers
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#74-the-prompt-and-lmsmd-how-they-are-provided-together" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.4 The Prompt and LMS.md — How They Are Provided Together
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#75-the-initiation-prompt" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.5 The Initiation Prompt
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#76-the-intake-prompt" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.6 The Intake Prompt
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#77-follow-up-prompts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.7 Follow-Up Prompts
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#78-prompt-variants" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.8 Prompt Variants
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#79-the-online-form-selecting-the-prompt-variant" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.9 The Online Form — Selecting the Prompt Variant
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../appendix-a-marking-template/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Appendix A — Criterion-Level Marking Template
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../appendix-b-theory-tables/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Appendix B — Theory Rubric Performance Level Table
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../appendix-c-practical-tables/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Appendix C — Practical Rubric Performance Level Table
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../appendix-d-feedback-bank/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Appendix D — Feedback Comment Bank
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../appendix-e-moderation-checklist/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Appendix E — Moderation Checklist
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../appendix-f-glossary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Appendix F — Glossary
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_15" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../downloads/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Downloads
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_15" id="__nav_15_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_15_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_15">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Downloads
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../downloads/LMS-v4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Full LMS.md (V4)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#71-purpose-of-the-universal-prompt" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.1 Purpose of the Universal Prompt
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#72-how-to-use-the-prompts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.2 How to Use the Prompts
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#73-prompt-engineering-guidance-for-lecturers" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.3 Prompt Engineering Guidance for Lecturers
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#74-the-prompt-and-lmsmd-how-they-are-provided-together" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.4 The Prompt and LMS.md — How They Are Provided Together
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#75-the-initiation-prompt" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.5 The Initiation Prompt
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#76-the-intake-prompt" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.6 The Intake Prompt
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#77-follow-up-prompts" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.7 Follow-Up Prompts
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#78-prompt-variants" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.8 Prompt Variants
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#79-the-online-form-selecting-the-prompt-variant" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        7.9 The Online Form — Selecting the Prompt Variant
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="part-7-the-universal-prompt">Part 7 — The Universal Prompt<a class="headerlink" href="#part-7-the-universal-prompt" title="Permanent link">&para;</a></h1>
+<h3 id="71-purpose-of-the-universal-prompt">7.1 Purpose of the Universal Prompt<a class="headerlink" href="#71-purpose-of-the-universal-prompt" title="Permanent link">&para;</a></h3>
+<p>The universal prompt is the entry point to LMS.md. It is the text the lecturer uses to begin a conversation with an AI assistant, with the goal of generating a Lecturer Marking Guide.</p>
+<p>It exists because most lecturers are not prompt engineers. Without a structured opening, conversations drift, the AI misunderstands what is being asked, and the lecturer spends the first ten messages clarifying what they actually wanted.</p>
+<p>The universal prompt solves this by:</p>
+<ul>
+<li>Establishing the AI's role immediately</li>
+<li>Telling the AI what to do with the materials the lecturer provides</li>
+<li>Setting expectations about the process — including the checkpoints</li>
+<li>Making it easy for the lecturer to provide whatever materials they have, or to say what they don't have</li>
+<li>Working in conjunction with LMS.md — the prompt initiates the conversation, and LMS.md provides the framework the AI follows</li>
+</ul>
+<hr />
+<h3 id="72-how-to-use-the-prompts">7.2 How to Use the Prompts<a class="headerlink" href="#72-how-to-use-the-prompts" title="Permanent link">&para;</a></h3>
+<p>This section explains how to use the prompts in this Part. It is placed early so that the lecturer understands the process before encountering the prompts themselves.</p>
+<h4 id="721-starting-a-conversation">7.2.1 Starting a Conversation<a class="headerlink" href="#721-starting-a-conversation" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Open a conversation with an AI assistant.</li>
+<li>Paste the <strong>Initiation Prompt</strong> (Section 7.5) — or the appropriate variant from Section 7.8.</li>
+<li>Provide <strong>LMS.md</strong> — either by pasting the relevant sections, or by attaching the document.</li>
+<li>The AI will acknowledge and ask the intake questions.</li>
+<li>Answer the questions as fully as you can. If you don't know, say "not sure" or "use defaults."</li>
+<li>If you have materials, paste or attach them.</li>
+<li>The AI will proceed to <strong>Checkpoint 1 — Intake Confirmation</strong>.</li>
+</ol>
+<h4 id="722-using-the-online-form">7.2.2 Using the Online Form<a class="headerlink" href="#722-using-the-online-form" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Open the online form at <code>jesselsookha.github.io/LMS/form/</code>.</li>
+<li>Select the prompt variant.</li>
+<li>Configure your preferences.</li>
+<li>Declare what materials you have.</li>
+<li>Provide sample feedback (optional).</li>
+<li>The form generates the prompt text.</li>
+<li>Copy the prompt text.</li>
+<li>Paste it into the conversation, along with LMS.md and your assessment materials.</li>
+<li>The AI will proceed to <strong>Checkpoint 1 — Intake Confirmation</strong>.</li>
+</ol>
+<h4 id="723-at-each-checkpoint">7.2.3 At Each Checkpoint<a class="headerlink" href="#723-at-each-checkpoint" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Read what the AI has presented.</li>
+<li>If it is correct, confirm and proceed.</li>
+<li>If it is not correct, correct it using the <strong>Correction at a Checkpoint</strong> prompt (Section 7.7.3).</li>
+<li>The AI will update its understanding and proceed.</li>
+</ol>
+<h4 id="724-after-output">7.2.4 After Output<a class="headerlink" href="#724-after-output" title="Permanent link">&para;</a></h4>
+<ol>
+<li>Review the Lecturer Marking Guide.</li>
+<li>If it is correct, export it in your preferred format.</li>
+<li>If it needs changes, use the <strong>Requesting Regeneration</strong> prompt (Section 7.7.4).</li>
+<li>If the feedback voice needs adjustment, use the <strong>Requesting a Feedback Voice Change</strong> prompt (Section 7.7.6).</li>
+</ol>
+<h4 id="725-if-something-goes-wrong">7.2.5 If Something Goes Wrong<a class="headerlink" href="#725-if-something-goes-wrong" title="Permanent link">&para;</a></h4>
+<table>
+<thead>
+<tr>
+<th>Problem</th>
+<th>Solution</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The AI starts marking student work</td>
+<td>Remind it: "This is not a marking tool. You are helping me generate a Lecturer Marking Guide."</td>
+</tr>
+<tr>
+<td>The AI skips the checkpoints</td>
+<td>Remind it: "Please follow the process. Proceed to Checkpoint 1."</td>
+</tr>
+<tr>
+<td>The AI misunderstands the assessment type</td>
+<td>Correct it: "The assessment type is [type]. Please update your understanding."</td>
+</tr>
+<tr>
+<td>The AI produces a guide that doesn't match your style</td>
+<td>Use the <strong>Requesting a Feedback Voice Change</strong> prompt.</td>
+</tr>
+<tr>
+<td>The AI produces a guide that is too long or too short</td>
+<td>Use the <strong>Requesting Regeneration</strong> prompt and specify the length.</td>
+</tr>
+<tr>
+<td>The AI does not have access to LMS.md</td>
+<td>Use the <strong>LMS.md Not Available</strong> prompt (Section 7.7.7) to provide it.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="73-prompt-engineering-guidance-for-lecturers">7.3 Prompt Engineering Guidance for Lecturers<a class="headerlink" href="#73-prompt-engineering-guidance-for-lecturers" title="Permanent link">&para;</a></h3>
+<p>This section is for lecturers who want to adapt the prompts or write their own.</p>
+<h4 id="731-the-principles-of-an-effective-prompt">7.3.1 The Principles of an Effective Prompt<a class="headerlink" href="#731-the-principles-of-an-effective-prompt" title="Permanent link">&para;</a></h4>
+<table>
+<thead>
+<tr>
+<th>Principle</th>
+<th>What It Means</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Establish the role first</strong></td>
+<td>Tell the AI what it is before you tell it what to do</td>
+</tr>
+<tr>
+<td><strong>State the task clearly</strong></td>
+<td>Tell the AI what you want it to produce</td>
+</tr>
+<tr>
+<td><strong>State what it is not</strong></td>
+<td>Tell the AI what you do not want it to do</td>
+</tr>
+<tr>
+<td><strong>Reference LMS.md</strong></td>
+<td>Tell the AI that LMS.md is the framework being followed, and where to find the relevant parts</td>
+</tr>
+<tr>
+<td><strong>Outline the process</strong></td>
+<td>Tell the AI the steps, so it doesn't improvise</td>
+</tr>
+<tr>
+<td><strong>Set checkpoints</strong></td>
+<td>Tell the AI where to pause and confirm, so you stay in control</td>
+</tr>
+<tr>
+<td><strong>Provide materials clearly</strong></td>
+<td>Tell the AI what you have and what you don't have</td>
+</tr>
+<tr>
+<td><strong>Allow defaults</strong></td>
+<td>Tell the AI what to do if you don't have preferences</td>
+</tr>
+<tr>
+<td><strong>Be specific about format</strong></td>
+<td>Tell the AI what format you want the output in</td>
+</tr>
+</tbody>
+</table>
+<h4 id="732-common-prompt-mistakes">7.3.2 Common Prompt Mistakes<a class="headerlink" href="#732-common-prompt-mistakes" title="Permanent link">&para;</a></h4>
+<table>
+<thead>
+<tr>
+<th>Mistake</th>
+<th>Why It Causes Problems</th>
+<th>Better Approach</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>"Mark this"</strong></td>
+<td>The AI will try to mark student work</td>
+<td>"Help me generate a Lecturer Marking Guide"</td>
+</tr>
+<tr>
+<td><strong>"Here is my rubric"</strong> (with no context)</td>
+<td>The AI will not know what to do with it</td>
+<td>"Here is my rubric. Please generate a Lecturer Marking Guide."</td>
+</tr>
+<tr>
+<td><strong>"Make it good"</strong></td>
+<td>The AI will guess at what "good" means</td>
+<td>"Use the full-mark expectations and deduction triggers from the rubric"</td>
+</tr>
+<tr>
+<td><strong>"Use my style"</strong> (with no example)</td>
+<td>The AI will guess at your style</td>
+<td>"Here is an example of my feedback style: [paste example]"</td>
+</tr>
+<tr>
+<td><strong>"Just give me the table"</strong></td>
+<td>The AI may skip the checkpoints</td>
+<td>"Follow the process: intake, checkpoints, generation, output"</td>
+</tr>
+<tr>
+<td><strong>Not providing LMS.md</strong></td>
+<td>The AI will improvise instead of following the framework</td>
+<td>"I am providing LMS.md alongside this prompt. Please follow it."</td>
+</tr>
+</tbody>
+</table>
+<h4 id="733-how-to-adapt-the-prompt">7.3.3 How to Adapt the Prompt<a class="headerlink" href="#733-how-to-adapt-the-prompt" title="Permanent link">&para;</a></h4>
+<p>If you want to adapt the prompt for your specific assessment, change:</p>
+<table>
+<thead>
+<tr>
+<th>Element</th>
+<th>What to Change</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Role</strong></td>
+<td>Add your discipline or assessment type</td>
+</tr>
+<tr>
+<td><strong>Task</strong></td>
+<td>Specify the assessment type</td>
+</tr>
+<tr>
+<td><strong>LMS.md reference</strong></td>
+<td>Reference the specific parts of LMS.md that are most relevant</td>
+</tr>
+<tr>
+<td><strong>Process</strong></td>
+<td>Add or remove steps if your assessment requires it</td>
+</tr>
+<tr>
+<td><strong>Questions</strong></td>
+<td>Add or remove intake questions if you have specific needs</td>
+</tr>
+<tr>
+<td><strong>Defaults</strong></td>
+<td>Change the defaults if your institution has specific requirements</td>
+</tr>
+</tbody>
+</table>
+<p>Do not change:</p>
+<table>
+<thead>
+<tr>
+<th>Element</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>"This is NOT a marking tool"</strong></td>
+<td>This is the core safeguard</td>
+</tr>
+<tr>
+<td><strong>The LMS.md reference</strong></td>
+<td>This tells the AI where to look for the framework</td>
+</tr>
+<tr>
+<td><strong>The checkpoints</strong></td>
+<td>These are the control points</td>
+</tr>
+<tr>
+<td><strong>The output description</strong></td>
+<td>This tells the AI what to produce</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="74-the-prompt-and-lmsmd-how-they-are-provided-together">7.4 The Prompt and LMS.md — How They Are Provided Together<a class="headerlink" href="#74-the-prompt-and-lmsmd-how-they-are-provided-together" title="Permanent link">&para;</a></h3>
+<p>The prompt is not a standalone artefact. It is part of the LMS.md ecosystem, and it is always provided alongside LMS.md itself.</p>
+<h4 id="741-where-the-prompt-lives">7.4.1 Where the Prompt Lives<a class="headerlink" href="#741-where-the-prompt-lives" title="Permanent link">&para;</a></h4>
+<table>
+<thead>
+<tr>
+<th>Placement</th>
+<th>How It Works</th>
+<th>When It Is Used</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>From Part 7 of this document</strong></td>
+<td>The lecturer opens Part 7, selects the appropriate prompt variant, and copies it into the conversation. The lecturer also provides LMS.md — either by pasting the relevant sections or by attaching the document.</td>
+<td>When the lecturer is working from the full LMS.md document</td>
+</tr>
+<tr>
+<td><strong>From the website</strong></td>
+<td>The prompt is presented on the website — either directly on the page or as a downloadable text file. The lecturer copies it into the conversation and also provides LMS.md.</td>
+<td>When the lecturer prefers to work from the website</td>
+</tr>
+<tr>
+<td><strong>From the online form</strong></td>
+<td>The lecturer uses the online form to select the prompt variant and configure preferences. The form generates the prompt text. The lecturer pastes it into the conversation, along with LMS.md.</td>
+<td>When the lecturer wants guidance in selecting the prompt variant</td>
+</tr>
+</tbody>
+</table>
+<h4 id="742-how-they-are-provided">7.4.2 How They Are Provided<a class="headerlink" href="#742-how-they-are-provided" title="Permanent link">&para;</a></h4>
+<p>The lecturer has three options for providing the prompt and LMS.md together:</p>
+<table>
+<thead>
+<tr>
+<th>Option</th>
+<th>How It Works</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Paste both</strong></td>
+<td>The lecturer pastes the prompt into the conversation, then pastes LMS.md (or the relevant sections) into the conversation</td>
+</tr>
+<tr>
+<td><strong>Paste prompt, attach LMS.md</strong></td>
+<td>The lecturer pastes the prompt into the conversation, and attaches LMS.md as a file</td>
+</tr>
+<tr>
+<td><strong>Paste prompt, reference LMS.md</strong></td>
+<td>The lecturer pastes the prompt into the conversation, and tells the AI that LMS.md is the framework being followed</td>
+</tr>
+</tbody>
+</table>
+<p>The first two options are recommended.</p>
+<h4 id="743-what-the-prompt-tells-the-ai-about-lmsmd">7.4.3 What the Prompt Tells the AI About LMS.md<a class="headerlink" href="#743-what-the-prompt-tells-the-ai-about-lmsmd" title="Permanent link">&para;</a></h4>
+<p>The prompt should tell the AI that LMS.md is the framework being followed. This is important because:</p>
+<ul>
+<li>It tells the AI where to look for the process (Part 2)</li>
+<li>It tells the AI where to look for the output structure (Part 3)</li>
+<li>It tells the AI where to look for the assessment type guidance (Part 4)</li>
+<li>It tells the AI where to look for the institutional configuration (Part 5)</li>
+</ul>
+<p>Without this, the AI may improvise, which is exactly what LMS.md is designed to prevent.</p>
+<hr />
+<h3 id="75-the-initiation-prompt">7.5 The Initiation Prompt<a class="headerlink" href="#75-the-initiation-prompt" title="Permanent link">&para;</a></h3>
+<p>This is the core prompt. It is used at the start of every conversation, and it is provided alongside LMS.md.</p>
+<h4 id="751-the-prompt-structure">7.5.1 The Prompt Structure<a class="headerlink" href="#751-the-prompt-structure" title="Permanent link">&para;</a></h4>
+<p>Every generated prompt has the following structure:</p>
+<table>
+<thead>
+<tr>
+<th>Section</th>
+<th>What It Contains</th>
+<th>Where It Comes From</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Opening</strong></td>
+<td>The role, the task, and the variant-specific opening sentence</td>
+<td>The variant selected</td>
+</tr>
+<tr>
+<td><strong>Variant Guidance</strong></td>
+<td>A paragraph explaining what the AI should focus on for this assessment type</td>
+<td>The variant selected</td>
+</tr>
+<tr>
+<td><strong>Safeguard</strong></td>
+<td>The "This is NOT a marking tool" statement</td>
+<td>Always included</td>
+</tr>
+<tr>
+<td><strong>Framework Reference</strong></td>
+<td>The LMS.md reference, with the specific parts to follow</td>
+<td>Always included</td>
+</tr>
+<tr>
+<td><strong>Process Outline</strong></td>
+<td>The seven-stage process and the three checkpoints</td>
+<td>Always included</td>
+</tr>
+<tr>
+<td><strong>Configuration</strong></td>
+<td>The assessment type, format, structure, marking scale, deduction conventions, feedback voice, referencing standard, moderation requirements, output preferences, materials available, and any sample feedback</td>
+<td>The form values</td>
+</tr>
+<tr>
+<td><strong>Intake Questions</strong></td>
+<td>The questions the AI should ask before proceeding</td>
+<td>Always included</td>
+</tr>
+<tr>
+<td><strong>Next Steps</strong></td>
+<td>The "What Happens Next" instructions for the lecturer</td>
+<td>Always included — but presented <strong>outside</strong> the prompt text block</td>
+</tr>
+</tbody>
+</table>
+<h4 id="752-the-general-prompt">7.5.2 The General Prompt<a class="headerlink" href="#752-the-general-prompt" title="Permanent link">&para;</a></h4>
+<p>Here is the general prompt, as it is generated by the online form.</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>You are an experienced higher education lecturer, moderator, and assessment specialist.
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>Your task is to help me generate a Lecturer Marking Guide for an assessment. This guide will help me understand the rubric more deeply, know where to look for evidence, recognise what justifies a deduction, and provide consistent, criterion-specific feedback to students.
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>This is NOT a marking tool. You are not marking student work. You are helping me prepare to mark consistently.
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>The framework for this process is LMS.md (Lecturer Marking Specification Framework, Version 4.0). I am providing LMS.md alongside this prompt. Please follow the process defined in LMS.md, including:
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>- Part 2 — The Generation Process (Intake, Extraction, Inference, Checkpoints, Generation, Validation, Output)
+</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>- Part 3 — The Marking Specification Structure (Core Table, Supplemental Page, Extended Guide)
+</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>- Part 4 — Assessment Type Guidance (Mode, Format, Structure)
+</span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>- Part 5 — Institutional Configuration (Marking Scale, Deduction Conventions, Feedback Voice, Referencing, Moderation, Output Preferences)
+</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>
+</span><span id="__span-0-14"><a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a>If you do not have access to LMS.md, please ask me to provide it before proceeding.
+</span><span id="__span-0-15"><a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a>
+</span><span id="__span-0-16"><a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a>Here is how the process works:
+</span><span id="__span-0-17"><a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a>
+</span><span id="__span-0-18"><a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a>1. INTAKE — I will provide assessment materials. These may include an assignment brief, a rubric, a memorandum, past examples, learning outcomes, assessment policies, or moderation guidelines. I may have all of these, some of these, or none of these. I will tell you what I have.
+</span><span id="__span-0-19"><a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a>
+</span><span id="__span-0-20"><a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a>2. CHECKPOINT 1 — INTAKE CONFIRMATION — You will confirm what you have received, what is missing, and what you intend to infer. I will confirm or correct before we proceed.
+</span><span id="__span-0-21"><a id="__codelineno-0-21" name="__codelineno-0-21" href="#__codelineno-0-21"></a>
+</span><span id="__span-0-22"><a id="__codelineno-0-22" name="__codelineno-0-22" href="#__codelineno-0-22"></a>3. EXTRACTION AND INFERENCE — You will identify the criteria, weightings, assessment type, and other structural elements. You will infer the evidence map, full-mark expectations, deduction triggers, and feedback comments. Where you cannot infer confidently, you will flag it.
+</span><span id="__span-0-23"><a id="__codelineno-0-23" name="__codelineno-0-23" href="#__codelineno-0-23"></a>
+</span><span id="__span-0-24"><a id="__codelineno-0-24" name="__codelineno-0-24" href="#__codelineno-0-24"></a>4. CHECKPOINT 2 — EVIDENCE GATE — You will present the evidence map, full-mark expectations, deduction triggers, and institutional configuration for my confirmation. I will confirm or correct before you generate the guide.
+</span><span id="__span-0-25"><a id="__codelineno-0-25" name="__codelineno-0-25" href="#__codelineno-0-25"></a>
+</span><span id="__span-0-26"><a id="__codelineno-0-26" name="__codelineno-0-26" href="#__codelineno-0-26"></a>5. GENERATION — You will produce the Lecturer Marking Guide, including the core table (1-page printable) and the extended guide (full screen version).
+</span><span id="__span-0-27"><a id="__codelineno-0-27" name="__codelineno-0-27" href="#__codelineno-0-27"></a>
+</span><span id="__span-0-28"><a id="__codelineno-0-28" name="__codelineno-0-28" href="#__codelineno-0-28"></a>6. CHECKPOINT 3 — OUTPUT VALIDATION — You will present the guide for my review. I will confirm or request corrections.
+</span><span id="__span-0-29"><a id="__codelineno-0-29" name="__codelineno-0-29" href="#__codelineno-0-29"></a>
+</span><span id="__span-0-30"><a id="__codelineno-0-30" name="__codelineno-0-30" href="#__codelineno-0-30"></a>7. OUTPUT — You will export the guide in the format(s) I request (Markdown, Word, Excel, or all).
+</span><span id="__span-0-31"><a id="__codelineno-0-31" name="__codelineno-0-31" href="#__codelineno-0-31"></a>
+</span><span id="__span-0-32"><a id="__codelineno-0-32" name="__codelineno-0-32" href="#__codelineno-0-32"></a>The following configuration applies to this assessment:
+</span><span id="__span-0-33"><a id="__codelineno-0-33" name="__codelineno-0-33" href="#__codelineno-0-33"></a>
+</span><span id="__span-0-34"><a id="__codelineno-0-34" name="__codelineno-0-34" href="#__codelineno-0-34"></a>- Assessment type: [TYPE]
+</span><span id="__span-0-35"><a id="__codelineno-0-35" name="__codelineno-0-35" href="#__codelineno-0-35"></a>- Assessment format: [FORMAT]
+</span><span id="__span-0-36"><a id="__codelineno-0-36" name="__codelineno-0-36" href="#__codelineno-0-36"></a>- Assessment structure: [STRUCTURE]
+</span><span id="__span-0-37"><a id="__codelineno-0-37" name="__codelineno-0-37" href="#__codelineno-0-37"></a>- Marking scale: [SCALE]
+</span><span id="__span-0-38"><a id="__codelineno-0-38" name="__codelineno-0-38" href="#__codelineno-0-38"></a>- Deduction conventions: [CONVENTIONS]
+</span><span id="__span-0-39"><a id="__codelineno-0-39" name="__codelineno-0-39" href="#__codelineno-0-39"></a>- Feedback voice: [VOICE]
+</span><span id="__span-0-40"><a id="__codelineno-0-40" name="__codelineno-0-40" href="#__codelineno-0-40"></a>- Referencing standard: [STANDARD]
+</span><span id="__span-0-41"><a id="__codelineno-0-41" name="__codelineno-0-41" href="#__codelineno-0-41"></a>- Moderation requirements: [MODERATION]
+</span><span id="__span-0-42"><a id="__codelineno-0-42" name="__codelineno-0-42" href="#__codelineno-0-42"></a>- Output preferences: [OUTPUT]
+</span><span id="__span-0-43"><a id="__codelineno-0-43" name="__codelineno-0-43" href="#__codelineno-0-43"></a>- Materials available: [MATERIALS]
+</span><span id="__span-0-44"><a id="__codelineno-0-44" name="__codelineno-0-44" href="#__codelineno-0-44"></a>- Sample feedback: [SAMPLE FEEDBACK]
+</span><span id="__span-0-45"><a id="__codelineno-0-45" name="__codelineno-0-45" href="#__codelineno-0-45"></a>- Additional preferences: [ADDITIONAL]
+</span><span id="__span-0-46"><a id="__codelineno-0-46" name="__codelineno-0-46" href="#__codelineno-0-46"></a>
+</span><span id="__span-0-47"><a id="__codelineno-0-47" name="__codelineno-0-47" href="#__codelineno-0-47"></a>Before we begin, please acknowledge that you understand this process and that you will follow LMS.md. Then ask me:
+</span><span id="__span-0-48"><a id="__codelineno-0-48" name="__codelineno-0-48" href="#__codelineno-0-48"></a>
+</span><span id="__span-0-49"><a id="__codelineno-0-49" name="__codelineno-0-49" href="#__codelineno-0-49"></a>1. What assessment materials do I have? (List what I have, or say "none" if I have nothing.)
+</span><span id="__span-0-50"><a id="__codelineno-0-50" name="__codelineno-0-50" href="#__codelineno-0-50"></a>2. Are the configuration values I have provided correct? (If not, I will correct them.)
+</span><span id="__span-0-51"><a id="__codelineno-0-51" name="__codelineno-0-51" href="#__codelineno-0-51"></a>3. Do I have any sample feedback comments I would like you to match? (Paste them, or say "no.")
+</span><span id="__span-0-52"><a id="__codelineno-0-52" name="__codelineno-0-52" href="#__codelineno-0-52"></a>
+</span><span id="__span-0-53"><a id="__codelineno-0-53" name="__codelineno-0-53" href="#__codelineno-0-53"></a>Once I have answered these questions, proceed to Checkpoint 1 — Intake Confirmation.
+</span></code></pre></div>
+<h4 id="753-what-the-prompt-does">7.5.3 What the Prompt Does<a class="headerlink" href="#753-what-the-prompt-does" title="Permanent link">&para;</a></h4>
+<table>
+<thead>
+<tr>
+<th>Element</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Role establishment</strong></td>
+<td>Tells the AI it is a lecturer, moderator, and assessment specialist</td>
+</tr>
+<tr>
+<td><strong>Task definition</strong></td>
+<td>Tells the AI to generate a Lecturer Marking Guide, not to mark student work</td>
+</tr>
+<tr>
+<td><strong>LMS.md reference</strong></td>
+<td>Tells the AI that LMS.md is the framework being followed, and where to find the relevant parts</td>
+</tr>
+<tr>
+<td><strong>Dependency check</strong></td>
+<td>Tells the AI to ask for LMS.md if it does not have access</td>
+</tr>
+<tr>
+<td><strong>Process outline</strong></td>
+<td>Tells the AI (and the lecturer) the seven-stage process and three checkpoints</td>
+</tr>
+<tr>
+<td><strong>Configuration</strong></td>
+<td>Provides the assessment type, format, structure, and preferences inline</td>
+</tr>
+<tr>
+<td><strong>Intake questions</strong></td>
+<td>Tells the AI what to ask before proceeding — shortened because the configuration is already provided</td>
+</tr>
+<tr>
+<td><strong>Acknowledgment request</strong></td>
+<td>Ensures the AI has understood before proceeding</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="76-the-intake-prompt">7.6 The Intake Prompt<a class="headerlink" href="#76-the-intake-prompt" title="Permanent link">&para;</a></h3>
+<p>This prompt is used after the initiation prompt, if the lecturer has materials to provide. It is optional — the initiation prompt already asks the lecturer what they have. But if the lecturer has a lot of material, this prompt helps structure the intake.</p>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-1-1"><a id="__codelineno-1-1" name="__codelineno-1-1" href="#__codelineno-1-1"></a>I have the following assessment materials to provide:
+</span><span id="__span-1-2"><a id="__codelineno-1-2" name="__codelineno-1-2" href="#__codelineno-1-2"></a>
+</span><span id="__span-1-3"><a id="__codelineno-1-3" name="__codelineno-1-3" href="#__codelineno-1-3"></a>[PASTE OR ATTACH MATERIALS HERE]
+</span><span id="__span-1-4"><a id="__codelineno-1-4" name="__codelineno-1-4" href="#__codelineno-1-4"></a>
+</span><span id="__span-1-5"><a id="__codelineno-1-5" name="__codelineno-1-5" href="#__codelineno-1-5"></a>Please confirm what you have received, what is missing, and what you intend to infer. Then proceed to Checkpoint 1 — Intake Confirmation.
+</span></code></pre></div>
+<h4 id="761-what-this-prompt-does">7.6.1 What This Prompt Does<a class="headerlink" href="#761-what-this-prompt-does" title="Permanent link">&para;</a></h4>
+<table>
+<thead>
+<tr>
+<th>Element</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Material declaration</strong></td>
+<td>Tells the AI what is being provided</td>
+</tr>
+<tr>
+<td><strong>Material provision</strong></td>
+<td>The lecturer pastes or attaches the materials</td>
+</tr>
+<tr>
+<td><strong>Confirmation request</strong></td>
+<td>Asks the AI to confirm receipt and identify gaps</td>
+</tr>
+<tr>
+<td><strong>Checkpoint instruction</strong></td>
+<td>Tells the AI to proceed to Checkpoint 1</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="77-follow-up-prompts">7.7 Follow-Up Prompts<a class="headerlink" href="#77-follow-up-prompts" title="Permanent link">&para;</a></h3>
+<blockquote>
+<p><strong>Note on Using These Prompts:</strong> These follow-up prompts are for the lecturer to use when needed. The lecturer does not need to memorise them — they can be copied from this document, or from the website. In the website, the prompts will be presented at the relevant points in the process, so the lecturer knows when to use them. The AI may also suggest the appropriate prompt at the right time — for example, if the AI notices that the lecturer is trying to correct a checkpoint, it may suggest the correction prompt.</p>
+</blockquote>
+<h4 id="771-no-materials-available">7.7.1 No Materials Available<a class="headerlink" href="#771-no-materials-available" title="Permanent link">&para;</a></h4>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-2-1"><a id="__codelineno-2-1" name="__codelineno-2-1" href="#__codelineno-2-1"></a>I do not have any assessment materials to provide. Please proceed with what you can infer from my answers to your questions, and flag what you cannot infer. I will provide additional information if needed.
+</span></code></pre></div>
+<h4 id="772-partial-materials-available">7.7.2 Partial Materials Available<a class="headerlink" href="#772-partial-materials-available" title="Permanent link">&para;</a></h4>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-3-1"><a id="__codelineno-3-1" name="__codelineno-3-1" href="#__codelineno-3-1"></a>I have some materials but not all. I have: [list what you have]. I do not have: [list what you don't have]. Please proceed with what I have provided, infer what you can, and flag what you cannot infer.
+</span></code></pre></div>
+<h4 id="773-correction-at-a-checkpoint">7.7.3 Correction at a Checkpoint<a class="headerlink" href="#773-correction-at-a-checkpoint" title="Permanent link">&para;</a></h4>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-4-1"><a id="__codelineno-4-1" name="__codelineno-4-1" href="#__codelineno-4-1"></a>At Checkpoint [1/2/3], I need to correct the following: [describe the correction]. Please update your understanding and proceed.
+</span></code></pre></div>
+<h4 id="774-requesting-regeneration">7.7.4 Requesting Regeneration<a class="headerlink" href="#774-requesting-regeneration" title="Permanent link">&para;</a></h4>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-5-1"><a id="__codelineno-5-1" name="__codelineno-5-1" href="#__codelineno-5-1"></a>I would like the Lecturer Marking Guide regenerated with the following changes: [describe the changes]. Please regenerate and present the updated guide for my review.
+</span></code></pre></div>
+<h4 id="775-requesting-a-different-output-format">7.7.5 Requesting a Different Output Format<a class="headerlink" href="#775-requesting-a-different-output-format" title="Permanent link">&para;</a></h4>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-6-1"><a id="__codelineno-6-1" name="__codelineno-6-1" href="#__codelineno-6-1"></a>Please export the Lecturer Marking Guide in [Markdown/Word/Excel/PDF] format. Include [core table only / core table and extended guide / all sections].
+</span></code></pre></div>
+<h4 id="776-requesting-a-feedback-voice-change">7.7.6 Requesting a Feedback Voice Change<a class="headerlink" href="#776-requesting-a-feedback-voice-change" title="Permanent link">&para;</a></h4>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-7-1"><a id="__codelineno-7-1" name="__codelineno-7-1" href="#__codelineno-7-1"></a>The feedback voice does not match what I want. Please adjust it to be [more formal / more developmental / more direct / more supportive / etc.]. Here is an example of the voice I want: [paste example].
+</span></code></pre></div>
+<h4 id="777-lmsmd-not-available">7.7.7 LMS.md Not Available<a class="headerlink" href="#777-lmsmd-not-available" title="Permanent link">&para;</a></h4>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-8-1"><a id="__codelineno-8-1" name="__codelineno-8-1" href="#__codelineno-8-1"></a>You do not have access to LMS.md. I will provide it now. Please read it before proceeding, and confirm when you have understood the framework.
+</span></code></pre></div>
+<hr />
+<h3 id="78-prompt-variants">7.8 Prompt Variants<a class="headerlink" href="#78-prompt-variants" title="Permanent link">&para;</a></h3>
+<p>The initiation prompt can be adapted for different scenarios. The following variants are provided for convenience. Each variant is designed to be selected via the online form or pasted directly.</p>
+<h4 id="781-general-variant">7.8.1 General Variant<a class="headerlink" href="#781-general-variant" title="Permanent link">&para;</a></h4>
+<p>The general variant is the initiation prompt as presented in Section 7.5.2. It does not assume an assessment type, format, or structure — the configuration provides that information.</p>
+<h4 id="782-theory-assessment-variant">7.8.2 Theory Assessment Variant<a class="headerlink" href="#782-theory-assessment-variant" title="Permanent link">&para;</a></h4>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-9-1"><a id="__codelineno-9-1" name="__codelineno-9-1" href="#__codelineno-9-1"></a>You are an experienced higher education lecturer, moderator, and assessment specialist.
+</span><span id="__span-9-2"><a id="__codelineno-9-2" name="__codelineno-9-2" href="#__codelineno-9-2"></a>
+</span><span id="__span-9-3"><a id="__codelineno-9-3" name="__codelineno-9-3" href="#__codelineno-9-3"></a>Your task is to help me generate a Lecturer Marking Guide for a theory-based assessment. This guide will help me understand the rubric more deeply, know where to look for evidence in written submissions, recognise what justifies a deduction, and provide consistent, criterion-specific feedback to students.
+</span><span id="__span-9-4"><a id="__codelineno-9-4" name="__codelineno-9-4" href="#__codelineno-9-4"></a>
+</span><span id="__span-9-5"><a id="__codelineno-9-5" name="__codelineno-9-5" href="#__codelineno-9-5"></a>This is a theory-based assessment. Focus on cognitive evidence: arguments, analysis, use of sources, and academic writing. The Lecturer Marking Guide should help the marker evaluate the quality of written responses against the rubric, with particular attention to critical analysis, application of theory, and referencing.
+</span><span id="__span-9-6"><a id="__codelineno-9-6" name="__codelineno-9-6" href="#__codelineno-9-6"></a>
+</span><span id="__span-9-7"><a id="__codelineno-9-7" name="__codelineno-9-7" href="#__codelineno-9-7"></a>This is NOT a marking tool. You are not marking student work. You are helping me prepare to mark consistently.
+</span><span id="__span-9-8"><a id="__codelineno-9-8" name="__codelineno-9-8" href="#__codelineno-9-8"></a>
+</span><span id="__span-9-9"><a id="__codelineno-9-9" name="__codelineno-9-9" href="#__codelineno-9-9"></a>The framework for this process is LMS.md (Lecturer Marking Specification Framework, Version 4.0). I am providing LMS.md alongside this prompt. Please follow the process defined in LMS.md, including:
+</span><span id="__span-9-10"><a id="__codelineno-9-10" name="__codelineno-9-10" href="#__codelineno-9-10"></a>
+</span><span id="__span-9-11"><a id="__codelineno-9-11" name="__codelineno-9-11" href="#__codelineno-9-11"></a>- Part 2 — The Generation Process
+</span><span id="__span-9-12"><a id="__codelineno-9-12" name="__codelineno-9-12" href="#__codelineno-9-12"></a>- Part 3 — The Marking Specification Structure
+</span><span id="__span-9-13"><a id="__codelineno-9-13" name="__codelineno-9-13" href="#__codelineno-9-13"></a>- Part 4 — Assessment Type Guidance (Mode: Theory)
+</span><span id="__span-9-14"><a id="__codelineno-9-14" name="__codelineno-9-14" href="#__codelineno-9-14"></a>- Part 5 — Institutional Configuration
+</span><span id="__span-9-15"><a id="__codelineno-9-15" name="__codelineno-9-15" href="#__codelineno-9-15"></a>
+</span><span id="__span-9-16"><a id="__codelineno-9-16" name="__codelineno-9-16" href="#__codelineno-9-16"></a>If you do not have access to LMS.md, please ask me to provide it before proceeding.
+</span><span id="__span-9-17"><a id="__codelineno-9-17" name="__codelineno-9-17" href="#__codelineno-9-17"></a>
+</span><span id="__span-9-18"><a id="__codelineno-9-18" name="__codelineno-9-18" href="#__codelineno-9-18"></a>[The rest of the process and the configuration are the same as the general prompt.]
+</span></code></pre></div>
+<h4 id="783-practical-assessment-variant">7.8.3 Practical Assessment Variant<a class="headerlink" href="#783-practical-assessment-variant" title="Permanent link">&para;</a></h4>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-10-1"><a id="__codelineno-10-1" name="__codelineno-10-1" href="#__codelineno-10-1"></a>You are an experienced higher education lecturer, moderator, and assessment specialist.
+</span><span id="__span-10-2"><a id="__codelineno-10-2" name="__codelineno-10-2" href="#__codelineno-10-2"></a>
+</span><span id="__span-10-3"><a id="__codelineno-10-3" name="__codelineno-10-3" href="#__codelineno-10-3"></a>Your task is to help me generate a Lecturer Marking Guide for a practical assessment. This guide will help me understand the rubric more deeply, know where to look for evidence in submitted work, recognise what justifies a deduction, and provide consistent, criterion-specific feedback to students.
+</span><span id="__span-10-4"><a id="__codelineno-10-4" name="__codelineno-10-4" href="#__codelineno-10-4"></a>
+</span><span id="__span-10-5"><a id="__codelineno-10-5" name="__codelineno-10-5" href="#__codelineno-10-5"></a>This is a practical assessment. Focus on the practical artefact — whether it works, whether it is fit for purpose, and whether it meets the requirements. The artefact may be code, a system, a design, a poster, a slide deck, a form, a checklist, or any other artefact intended to be used in a practical setting. The Lecturer Marking Guide should help the marker evaluate the artefact consistently against the rubric.
+</span><span id="__span-10-6"><a id="__codelineno-10-6" name="__codelineno-10-6" href="#__codelineno-10-6"></a>
+</span><span id="__span-10-7"><a id="__codelineno-10-7" name="__codelineno-10-7" href="#__codelineno-10-7"></a>This is NOT a marking tool. You are not marking student work. You are helping me prepare to mark consistently.
+</span><span id="__span-10-8"><a id="__codelineno-10-8" name="__codelineno-10-8" href="#__codelineno-10-8"></a>
+</span><span id="__span-10-9"><a id="__codelineno-10-9" name="__codelineno-10-9" href="#__codelineno-10-9"></a>The framework for this process is LMS.md (Lecturer Marking Specification Framework, Version 4.0). I am providing LMS.md alongside this prompt. Please follow the process defined in LMS.md, including:
+</span><span id="__span-10-10"><a id="__codelineno-10-10" name="__codelineno-10-10" href="#__codelineno-10-10"></a>
+</span><span id="__span-10-11"><a id="__codelineno-10-11" name="__codelineno-10-11" href="#__codelineno-10-11"></a>- Part 2 — The Generation Process
+</span><span id="__span-10-12"><a id="__codelineno-10-12" name="__codelineno-10-12" href="#__codelineno-10-12"></a>- Part 3 — The Marking Specification Structure
+</span><span id="__span-10-13"><a id="__codelineno-10-13" name="__codelineno-10-13" href="#__codelineno-10-13"></a>- Part 4 — Assessment Type Guidance (Mode: Practical)
+</span><span id="__span-10-14"><a id="__codelineno-10-14" name="__codelineno-10-14" href="#__codelineno-10-14"></a>- Part 5 — Institutional Configuration
+</span><span id="__span-10-15"><a id="__codelineno-10-15" name="__codelineno-10-15" href="#__codelineno-10-15"></a>
+</span><span id="__span-10-16"><a id="__codelineno-10-16" name="__codelineno-10-16" href="#__codelineno-10-16"></a>If you do not have access to LMS.md, please ask me to provide it before proceeding.
+</span><span id="__span-10-17"><a id="__codelineno-10-17" name="__codelineno-10-17" href="#__codelineno-10-17"></a>
+</span><span id="__span-10-18"><a id="__codelineno-10-18" name="__codelineno-10-18" href="#__codelineno-10-18"></a>[The rest of the process and the configuration are the same as the general prompt.]
+</span></code></pre></div>
+<h4 id="784-poe-variant">7.8.4 PoE Variant<a class="headerlink" href="#784-poe-variant" title="Permanent link">&para;</a></h4>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-11-1"><a id="__codelineno-11-1" name="__codelineno-11-1" href="#__codelineno-11-1"></a>You are an experienced higher education lecturer, moderator, and assessment specialist.
+</span><span id="__span-11-2"><a id="__codelineno-11-2" name="__codelineno-11-2" href="#__codelineno-11-2"></a>
+</span><span id="__span-11-3"><a id="__codelineno-11-3" name="__codelineno-11-3" href="#__codelineno-11-3"></a>Your task is to help me generate a Lecturer Marking Guide for a Portfolio of Evidence (PoE) assessment. This guide will help me understand the rubric more deeply, know where to look for evidence, recognise what justifies a deduction, and provide consistent, criterion-specific feedback to students.
+</span><span id="__span-11-4"><a id="__codelineno-11-4" name="__codelineno-11-4" href="#__codelineno-11-4"></a>
+</span><span id="__span-11-5"><a id="__codelineno-11-5" name="__codelineno-11-5" href="#__codelineno-11-5"></a>This is a Portfolio of Evidence (PoE) assessment. The current part builds on the previous part(s). The Lecturer Marking Guide must account for progression, response to previous feedback, and consistency with the storyline. Focus on both the current submission and its relationship to the previous part(s).
+</span><span id="__span-11-6"><a id="__codelineno-11-6" name="__codelineno-11-6" href="#__codelineno-11-6"></a>
+</span><span id="__span-11-7"><a id="__codelineno-11-7" name="__codelineno-11-7" href="#__codelineno-11-7"></a>This is NOT a marking tool. You are not marking student work. You are helping me prepare to mark consistently.
+</span><span id="__span-11-8"><a id="__codelineno-11-8" name="__codelineno-11-8" href="#__codelineno-11-8"></a>
+</span><span id="__span-11-9"><a id="__codelineno-11-9" name="__codelineno-11-9" href="#__codelineno-11-9"></a>The framework for this process is LMS.md (Lecturer Marking Specification Framework, Version 4.0). I am providing LMS.md alongside this prompt. Please follow the process defined in LMS.md, including:
+</span><span id="__span-11-10"><a id="__codelineno-11-10" name="__codelineno-11-10" href="#__codelineno-11-10"></a>
+</span><span id="__span-11-11"><a id="__codelineno-11-11" name="__codelineno-11-11" href="#__codelineno-11-11"></a>- Part 2 — The Generation Process
+</span><span id="__span-11-12"><a id="__codelineno-11-12" name="__codelineno-11-12" href="#__codelineno-11-12"></a>- Part 3 — The Marking Specification Structure
+</span><span id="__span-11-13"><a id="__codelineno-11-13" name="__codelineno-11-13" href="#__codelineno-11-13"></a>- Part 4 — Assessment Type Guidance (Structure: Continuous/PoE)
+</span><span id="__span-11-14"><a id="__codelineno-11-14" name="__codelineno-11-14" href="#__codelineno-11-14"></a>- Part 5 — Institutional Configuration
+</span><span id="__span-11-15"><a id="__codelineno-11-15" name="__codelineno-11-15" href="#__codelineno-11-15"></a>
+</span><span id="__span-11-16"><a id="__codelineno-11-16" name="__codelineno-11-16" href="#__codelineno-11-16"></a>If you do not have access to LMS.md, please ask me to provide it before proceeding.
+</span><span id="__span-11-17"><a id="__codelineno-11-17" name="__codelineno-11-17" href="#__codelineno-11-17"></a>
+</span><span id="__span-11-18"><a id="__codelineno-11-18" name="__codelineno-11-18" href="#__codelineno-11-18"></a>[The rest of the process and the configuration are the same as the general prompt.]
+</span></code></pre></div>
+<h4 id="785-exam-variant">7.8.5 Exam Variant<a class="headerlink" href="#785-exam-variant" title="Permanent link">&para;</a></h4>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-12-1"><a id="__codelineno-12-1" name="__codelineno-12-1" href="#__codelineno-12-1"></a>You are an experienced higher education lecturer, moderator, and assessment specialist.
+</span><span id="__span-12-2"><a id="__codelineno-12-2" name="__codelineno-12-2" href="#__codelineno-12-2"></a>
+</span><span id="__span-12-3"><a id="__codelineno-12-3" name="__codelineno-12-3" href="#__codelineno-12-3"></a>Your task is to help me generate a Lecturer Marking Guide for a time-constrained exam. This guide will help me understand the rubric more deeply, know where to look for evidence in exam scripts, recognise what justifies a deduction, and provide consistent, criterion-specific feedback to students.
+</span><span id="__span-12-4"><a id="__codelineno-12-4" name="__codelineno-12-4" href="#__codelineno-12-4"></a>
+</span><span id="__span-12-5"><a id="__codelineno-12-5" name="__codelineno-12-5" href="#__codelineno-12-5"></a>This is a time-constrained exam. Focus on accuracy, completeness, structure, and time management. The Lecturer Marking Guide should help the marker evaluate exam scripts consistently, with particular attention to the quality of answers under time constraints.
+</span><span id="__span-12-6"><a id="__codelineno-12-6" name="__codelineno-12-6" href="#__codelineno-12-6"></a>
+</span><span id="__span-12-7"><a id="__codelineno-12-7" name="__codelineno-12-7" href="#__codelineno-12-7"></a>This is NOT a marking tool. You are not marking student work. You are helping me prepare to mark consistently.
+</span><span id="__span-12-8"><a id="__codelineno-12-8" name="__codelineno-12-8" href="#__codelineno-12-8"></a>
+</span><span id="__span-12-9"><a id="__codelineno-12-9" name="__codelineno-12-9" href="#__codelineno-12-9"></a>The framework for this process is LMS.md (Lecturer Marking Specification Framework, Version 4.0). I am providing LMS.md alongside this prompt. Please follow the process defined in LMS.md, including:
+</span><span id="__span-12-10"><a id="__codelineno-12-10" name="__codelineno-12-10" href="#__codelineno-12-10"></a>
+</span><span id="__span-12-11"><a id="__codelineno-12-11" name="__codelineno-12-11" href="#__codelineno-12-11"></a>- Part 2 — The Generation Process
+</span><span id="__span-12-12"><a id="__codelineno-12-12" name="__codelineno-12-12" href="#__codelineno-12-12"></a>- Part 3 — The Marking Specification Structure
+</span><span id="__span-12-13"><a id="__codelineno-12-13" name="__codelineno-12-13" href="#__codelineno-12-13"></a>- Part 4 — Assessment Type Guidance (Format: Exam)
+</span><span id="__span-12-14"><a id="__codelineno-12-14" name="__codelineno-12-14" href="#__codelineno-12-14"></a>- Part 5 — Institutional Configuration
+</span><span id="__span-12-15"><a id="__codelineno-12-15" name="__codelineno-12-15" href="#__codelineno-12-15"></a>
+</span><span id="__span-12-16"><a id="__codelineno-12-16" name="__codelineno-12-16" href="#__codelineno-12-16"></a>If you do not have access to LMS.md, please ask me to provide it before proceeding.
+</span><span id="__span-12-17"><a id="__codelineno-12-17" name="__codelineno-12-17" href="#__codelineno-12-17"></a>
+</span><span id="__span-12-18"><a id="__codelineno-12-18" name="__codelineno-12-18" href="#__codelineno-12-18"></a>[The rest of the process and the configuration are the same as the general prompt.]
+</span></code></pre></div>
+<blockquote>
+<p><strong>Note on Referencing for Exams:</strong> Where the assessment format is Exam, the referencing standard is optional. If no referencing standard is selected, the configuration will say "Referencing standard: Not applicable (exam)."</p>
+</blockquote>
+<h4 id="786-group-work-variant">7.8.6 Group Work Variant<a class="headerlink" href="#786-group-work-variant" title="Permanent link">&para;</a></h4>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-13-1"><a id="__codelineno-13-1" name="__codelineno-13-1" href="#__codelineno-13-1"></a>You are an experienced higher education lecturer, moderator, and assessment specialist.
+</span><span id="__span-13-2"><a id="__codelineno-13-2" name="__codelineno-13-2" href="#__codelineno-13-2"></a>
+</span><span id="__span-13-3"><a id="__codelineno-13-3" name="__codelineno-13-3" href="#__codelineno-13-3"></a>Your task is to help me generate a Lecturer Marking Guide for a group assessment. This guide will help me understand the rubric more deeply, know where to look for evidence of individual and collective contribution, recognise what justifies a deduction, and provide consistent, criterion-specific feedback to students.
+</span><span id="__span-13-4"><a id="__codelineno-13-4" name="__codelineno-13-4" href="#__codelineno-13-4"></a>
+</span><span id="__span-13-5"><a id="__codelineno-13-5" name="__codelineno-13-5" href="#__codelineno-13-5"></a>This is a group assessment. Focus on both the group's collective output and each student's individual contribution. The Lecturer Marking Guide should help the marker evaluate collaboration, individual accountability, and the quality of the group output.
+</span><span id="__span-13-6"><a id="__codelineno-13-6" name="__codelineno-13-6" href="#__codelineno-13-6"></a>
+</span><span id="__span-13-7"><a id="__codelineno-13-7" name="__codelineno-13-7" href="#__codelineno-13-7"></a>This is NOT a marking tool. You are not marking student work. You are helping me prepare to mark consistently.
+</span><span id="__span-13-8"><a id="__codelineno-13-8" name="__codelineno-13-8" href="#__codelineno-13-8"></a>
+</span><span id="__span-13-9"><a id="__codelineno-13-9" name="__codelineno-13-9" href="#__codelineno-13-9"></a>The framework for this process is LMS.md (Lecturer Marking Specification Framework, Version 4.0). I am providing LMS.md alongside this prompt. Please follow the process defined in LMS.md, including:
+</span><span id="__span-13-10"><a id="__codelineno-13-10" name="__codelineno-13-10" href="#__codelineno-13-10"></a>
+</span><span id="__span-13-11"><a id="__codelineno-13-11" name="__codelineno-13-11" href="#__codelineno-13-11"></a>- Part 2 — The Generation Process
+</span><span id="__span-13-12"><a id="__codelineno-13-12" name="__codelineno-13-12" href="#__codelineno-13-12"></a>- Part 3 — The Marking Specification Structure
+</span><span id="__span-13-13"><a id="__codelineno-13-13" name="__codelineno-13-13" href="#__codelineno-13-13"></a>- Part 4 — Assessment Type Guidance (Structure: Group)
+</span><span id="__span-13-14"><a id="__codelineno-13-14" name="__codelineno-13-14" href="#__codelineno-13-14"></a>- Part 5 — Institutional Configuration
+</span><span id="__span-13-15"><a id="__codelineno-13-15" name="__codelineno-13-15" href="#__codelineno-13-15"></a>
+</span><span id="__span-13-16"><a id="__codelineno-13-16" name="__codelineno-13-16" href="#__codelineno-13-16"></a>If you do not have access to LMS.md, please ask me to provide it before proceeding.
+</span><span id="__span-13-17"><a id="__codelineno-13-17" name="__codelineno-13-17" href="#__codelineno-13-17"></a>
+</span><span id="__span-13-18"><a id="__codelineno-13-18" name="__codelineno-13-18" href="#__codelineno-13-18"></a>[The rest of the process and the configuration are the same as the general prompt.]
+</span></code></pre></div>
+<hr />
+<h3 id="79-the-online-form-selecting-the-prompt-variant">7.9 The Online Form — Selecting the Prompt Variant<a class="headerlink" href="#79-the-online-form-selecting-the-prompt-variant" title="Permanent link">&para;</a></h3>
+<p>The online form is the recommended way to select the prompt variant and configure preferences. It is available at <code>jesselsookha.github.io/LMS/form/</code>.</p>
+<h4 id="791-what-the-online-form-does">7.9.1 What the Online Form Does<a class="headerlink" href="#791-what-the-online-form-does" title="Permanent link">&para;</a></h4>
+<table>
+<thead>
+<tr>
+<th>Function</th>
+<th>How It Works</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Select the prompt variant</strong></td>
+<td>The lecturer chooses from the variants (General, Theory, Practical, PoE, Exam, Group)</td>
+</tr>
+<tr>
+<td><strong>Configure preferences</strong></td>
+<td>The lecturer selects marking scale, deduction conventions, feedback voice, referencing standard, moderation requirements, output preferences, and materials available</td>
+</tr>
+<tr>
+<td><strong>Provide sample feedback</strong></td>
+<td>The lecturer pastes sample feedback comments, if they have them</td>
+</tr>
+<tr>
+<td><strong>Generate the prompt</strong></td>
+<td>The form generates the prompt text, with the configuration inline</td>
+</tr>
+</tbody>
+</table>
+<h4 id="792-what-the-online-form-does-not-do">7.9.2 What the Online Form Does Not Do<a class="headerlink" href="#792-what-the-online-form-does-not-do" title="Permanent link">&para;</a></h4>
+<table>
+<thead>
+<tr>
+<th>Function</th>
+<th>Why Not</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Upload assessment materials</strong></td>
+<td>Materials are provided in the conversation, not through the form</td>
+</tr>
+<tr>
+<td><strong>Generate the Lecturer Marking Guide</strong></td>
+<td>The form generates the prompt; the conversation generates the guide</td>
+</tr>
+<tr>
+<td><strong>Mark student work</strong></td>
+<td>The form is for preparation, not marking</td>
+</tr>
+</tbody>
+</table>
+<h4 id="793-how-the-online-form-connects-to-the-conversation">7.9.3 How the Online Form Connects to the Conversation<a class="headerlink" href="#793-how-the-online-form-connects-to-the-conversation" title="Permanent link">&para;</a></h4>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-14-1"><a id="__codelineno-14-1" name="__codelineno-14-1" href="#__codelineno-14-1"></a>┌─────────────────────────────────────────────────────────────┐
+</span><span id="__span-14-2"><a id="__codelineno-14-2" name="__codelineno-14-2" href="#__codelineno-14-2"></a>│  ONLINE FORM                                                │
+</span><span id="__span-14-3"><a id="__codelineno-14-3" name="__codelineno-14-3" href="#__codelineno-14-3"></a>│                                                             │
+</span><span id="__span-14-4"><a id="__codelineno-14-4" name="__codelineno-14-4" href="#__codelineno-14-4"></a>│  1. Select prompt variant                                   │
+</span><span id="__span-14-5"><a id="__codelineno-14-5" name="__codelineno-14-5" href="#__codelineno-14-5"></a>│  2. Configure preferences                                   │
+</span><span id="__span-14-6"><a id="__codelineno-14-6" name="__codelineno-14-6" href="#__codelineno-14-6"></a>│  3. Declare materials                                       │
+</span><span id="__span-14-7"><a id="__codelineno-14-7" name="__codelineno-14-7" href="#__codelineno-14-7"></a>│  4. Provide sample feedback (optional)                      │
+</span><span id="__span-14-8"><a id="__codelineno-14-8" name="__codelineno-14-8" href="#__codelineno-14-8"></a>│                                                             │
+</span><span id="__span-14-9"><a id="__codelineno-14-9" name="__codelineno-14-9" href="#__codelineno-14-9"></a>│  → Generates the prompt text                                │
+</span><span id="__span-14-10"><a id="__codelineno-14-10" name="__codelineno-14-10" href="#__codelineno-14-10"></a>└─────────────────────────────────────────────────────────────┘
+</span><span id="__span-14-11"><a id="__codelineno-14-11" name="__codelineno-14-11" href="#__codelineno-14-11"></a>                            │
+</span><span id="__span-14-12"><a id="__codelineno-14-12" name="__codelineno-14-12" href="#__codelineno-14-12"></a>                            ▼
+</span><span id="__span-14-13"><a id="__codelineno-14-13" name="__codelineno-14-13" href="#__codelineno-14-13"></a>┌─────────────────────────────────────────────────────────────┐
+</span><span id="__span-14-14"><a id="__codelineno-14-14" name="__codelineno-14-14" href="#__codelineno-14-14"></a>│  CONVERSATION                                               │
+</span><span id="__span-14-15"><a id="__codelineno-14-15" name="__codelineno-14-15" href="#__codelineno-14-15"></a>│                                                             │
+</span><span id="__span-14-16"><a id="__codelineno-14-16" name="__codelineno-14-16" href="#__codelineno-14-16"></a>│  1. Lecturer pastes the generated prompt                    │
+</span><span id="__span-14-17"><a id="__codelineno-14-17" name="__codelineno-14-17" href="#__codelineno-14-17"></a>│  2. Lecturer provides LMS.md (paste or attach)              │
+</span><span id="__span-14-18"><a id="__codelineno-14-18" name="__codelineno-14-18" href="#__codelineno-14-18"></a>│  3. Lecturer provides assessment materials (paste or        │
+</span><span id="__span-14-19"><a id="__codelineno-14-19" name="__codelineno-14-19" href="#__codelineno-14-19"></a>│     attach)                                                 │
+</span><span id="__span-14-20"><a id="__codelineno-14-20" name="__codelineno-14-20" href="#__codelineno-14-20"></a>│  4. The conversation begins                                 │
+</span><span id="__span-14-21"><a id="__codelineno-14-21" name="__codelineno-14-21" href="#__codelineno-14-21"></a>└─────────────────────────────────────────────────────────────┘
+</span></code></pre></div>
+<h4 id="794-the-what-happens-next-section">7.9.4 The "What Happens Next" Section<a class="headerlink" href="#794-the-what-happens-next-section" title="Permanent link">&para;</a></h4>
+<p>The online form presents a "What Happens Next" section <strong>outside</strong> the prompt text block. This section is for the lecturer, not the AI. It explains:</p>
+<ol>
+<li>The AI will acknowledge the process and ask the intake questions.</li>
+<li>The lecturer will provide assessment materials and answer the intake questions.</li>
+<li>The AI will present Checkpoint 1 — Intake Confirmation.</li>
+<li>The AI will extract and infer the marking guidance, then present Checkpoint 2 — Evidence Gate.</li>
+<li>The AI will generate the Lecturer Marking Guide, then present Checkpoint 3 — Output Validation.</li>
+<li>The AI will export the guide in the format(s) requested.</li>
+</ol>
+<p>The "What Happens Next" section is not part of the prompt — it is not copied into the conversation. It is for the lecturer's reference.</p>
+<hr />
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../part-6-worked-examples/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Part 6 — Worked Examples">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Part 6 — Worked Examples
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../appendix-a-marking-template/" class="md-footer__link md-footer__link--next" aria-label="Next: Appendix A — Criterion-Level Marking Template">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Appendix A — Criterion-Level Marking Template
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; 2026 Jessel Sookha
+    </div>
+  
+  
+</div>
+      
+        
+<div class="md-social">
+  
+    
+    
+    
+    
+    <a href="https://github.com/jesselsookha" target="_blank" rel="noopener" title="Jessel Sookha on GitHub" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+    </a>
+  
+    
+    
+    
+    
+    <a href="https://www.linkedin.com/in/jesselsookha/" target="_blank" rel="noopener" title="Jessel Sookha on LinkedIn" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3M135.4 416H69V202.2h66.5V416zM102.2 96a38.5 38.5 0 1 1 0 77 38.5 38.5 0 1 1 0-77m282.1 320h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9z"/></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.sections", "navigation.expand", "navigation.indexes", "navigation.top", "navigation.tracking", "navigation.instant", "search.suggest", "search.highlight", "search.share", "content.code.copy", "content.code.annotate", "toc.follow", "navigation.footer"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="https://unpkg.com/mermaid@10/dist/mermaid.min.js"></script>
+      
+    
+  </body>
+</html>

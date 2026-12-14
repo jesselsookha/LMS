@@ -1,0 +1,1897 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Lecturer Marking Specification Framework">
+      
+      
+        <meta name="author" content="Jessel Sookha">
+      
+      
+        <link rel="canonical" href="https://jesselsookha.github.io/LMS/part-3-marking-structure/">
+      
+      
+        <link rel="prev" href="../part-2-generation-process/">
+      
+      
+        <link rel="next" href="../part-4-assessment-types/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Part 3 — The Marking Specification Structure - LMS.md</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Manrope:300,300i,400,400i,700,700i%7CFira+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Manrope";--md-code-font:"Fira Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/custom.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#part-3-the-marking-specification-structure" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="LMS.md" class="md-header__button md-logo" aria-label="LMS.md" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            LMS.md
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Part 3 — The Marking Specification Structure
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="custom" data-md-color-accent="custom"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+          <a href="javascript:void(0)" class="md-search__icon md-icon" title="Share" aria-label="Share" data-clipboard data-clipboard-text="" data-md-component="search-share" tabindex="-1">
+            
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.7s-.04-.47-.09-.7l7.05-4.11c.54.5 1.25.81 2.04.81a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3c0 .24.04.47.09.7L8.04 9.81C7.5 9.31 6.79 9 6 9a3 3 0 0 0-3 3 3 3 0 0 0 3 3c.79 0 1.5-.31 2.04-.81l7.12 4.15c-.05.21-.08.43-.08.66 0 1.61 1.31 2.91 2.92 2.91s2.92-1.3 2.92-2.91A2.92 2.92 0 0 0 18 16.08"/></svg>
+          </a>
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+        <div class="md-search__suggest" data-md-component="search-suggest"></div>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/jesselsookha/LMS" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    jesselsookha/LMS
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="LMS.md" class="md-nav__button md-logo" aria-label="LMS.md" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    LMS.md
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/jesselsookha/LMS" title="Go to repository" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    jesselsookha/LMS
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../part-1-foundations/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 1 — Foundations
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../part-2-generation-process/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 2 — The Generation Process
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 3 — The Marking Specification Structure
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 3 — The Marking Specification Structure
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#31-overview-of-the-lecturer-marking-guide" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 Overview of the Lecturer Marking Guide
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#32-the-core-table" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2 The Core Table
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#33-the-supplemental-page" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3 The Supplemental Page
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#34-the-extended-guide" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4 The Extended Guide
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#35-the-deduction-framework" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.5 The Deduction Framework
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#36-the-feedback-bank" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.6 The Feedback Bank
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#37-the-moderation-guide" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.7 The Moderation Guide
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#38-quality-assurance-checks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.8 Quality Assurance Checks
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../part-4-assessment-types/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 4 — Assessment Type Guidance
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../part-5-configuration/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 5 — Institutional Configuration
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../part-6-worked-examples/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 6 — Worked Examples
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../part-7-universal-prompt/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Part 7 — The Universal Prompt
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../appendix-a-marking-template/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Appendix A — Criterion-Level Marking Template
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../appendix-b-theory-tables/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Appendix B — Theory Rubric Performance Level Table
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../appendix-c-practical-tables/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Appendix C — Practical Rubric Performance Level Table
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../appendix-d-feedback-bank/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Appendix D — Feedback Comment Bank
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../appendix-e-moderation-checklist/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Appendix E — Moderation Checklist
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../appendix-f-glossary/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Appendix F — Glossary
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+      
+        
+          
+        
+      
+        
+      
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_15" >
+        
+          
+          <div class="md-nav__link md-nav__container">
+            <a href="../downloads/" class="md-nav__link ">
+              
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Downloads
+  
+
+    
+  </span>
+  
+  
+
+            </a>
+            
+              
+              <label class="md-nav__link " for="__nav_15" id="__nav_15_label" tabindex="">
+                <span class="md-nav__icon md-icon"></span>
+              </label>
+            
+          </div>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_15_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_15">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Downloads
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../downloads/LMS-v4/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Full LMS.md (V4)
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#31-overview-of-the-lecturer-marking-guide" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.1 Overview of the Lecturer Marking Guide
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#32-the-core-table" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.2 The Core Table
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#33-the-supplemental-page" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.3 The Supplemental Page
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#34-the-extended-guide" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.4 The Extended Guide
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#35-the-deduction-framework" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.5 The Deduction Framework
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#36-the-feedback-bank" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.6 The Feedback Bank
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#37-the-moderation-guide" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.7 The Moderation Guide
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#38-quality-assurance-checks" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        3.8 Quality Assurance Checks
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="part-3-the-marking-specification-structure">Part 3 — The Marking Specification Structure<a class="headerlink" href="#part-3-the-marking-specification-structure" title="Permanent link">&para;</a></h1>
+<h3 id="31-overview-of-the-lecturer-marking-guide">3.1 Overview of the Lecturer Marking Guide<a class="headerlink" href="#31-overview-of-the-lecturer-marking-guide" title="Permanent link">&para;</a></h3>
+<p>The Lecturer Marking Guide is the primary output artefact of LMS.md. It is a structured, criterion-by-criterion document that the lecturer can use during marking, moderation, and feedback.</p>
+<p>It is produced in two formats:</p>
+<table>
+<thead>
+<tr>
+<th>Format</th>
+<th>Content</th>
+<th>Constraint</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Core Table</strong></td>
+<td>Compact table — all criteria, essential columns</td>
+<td>1 page (table) + 1 page (supplemental)</td>
+<td>Printed and kept on the table while marking</td>
+</tr>
+<tr>
+<td><strong>Extended Guide</strong></td>
+<td>Full guide — all sections, all guidance</td>
+<td>No page limit</td>
+<td>Screen use — marking, moderation, second marking, external examination</td>
+</tr>
+</tbody>
+</table>
+<p>Both formats are generated from the same source material. They differ in depth, not in substance. The core table is the <strong>at-a-glance version</strong>; the extended guide is the <strong>reference version</strong>.</p>
+<hr />
+<h3 id="32-the-core-table">3.2 The Core Table<a class="headerlink" href="#32-the-core-table" title="Permanent link">&para;</a></h3>
+<h4 id="purpose">Purpose<a class="headerlink" href="#purpose" title="Permanent link">&para;</a></h4>
+<p>The core table is the 1-page printable version of the Lecturer Marking Guide. It is designed to be:</p>
+<ul>
+<li><strong>Compact</strong> — all criteria visible on a single page</li>
+<li><strong>Scannable</strong> — the lecturer can find the criterion they need at a glance</li>
+<li><strong>Actionable</strong> — each row tells the lecturer where to look, what earns full marks, what justifies a deduction, and what feedback to provide</li>
+<li><strong>Printable</strong> — fits on a single A4 or Letter page for a typical rubric (10–20 criteria)</li>
+</ul>
+<h4 id="structure">Structure<a class="headerlink" href="#structure" title="Permanent link">&para;</a></h4>
+<p>The core table has seven columns:</p>
+<table>
+<thead>
+<tr>
+<th>Column</th>
+<th>Purpose</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>#</strong></td>
+<td>Criterion number</td>
+<td>1</td>
+</tr>
+<tr>
+<td><strong>Criterion</strong></td>
+<td>Criterion name</td>
+<td>Part 2 Feedback Implementation</td>
+</tr>
+<tr>
+<td><strong>Where to Look</strong></td>
+<td>Evidence locations</td>
+<td>README, Changelog, Commit History, Website Improvements</td>
+</tr>
+<tr>
+<td><strong>Full Marks</strong></td>
+<td>What earns full marks</td>
+<td>Feedback addressed and improvements clearly documented</td>
+</tr>
+<tr>
+<td><strong>Deduct Marks When</strong></td>
+<td>Deduction triggers</td>
+<td>Feedback ignored, minimal changes, no evidence of corrections</td>
+</tr>
+<tr>
+<td><strong>Typical Feedback Comment</strong></td>
+<td>Reusable feedback</td>
+<td>Feedback from Part 2 was only partially addressed. Greater evidence of corrective action and documentation was required.</td>
+</tr>
+<tr>
+<td><strong>Marks</strong></td>
+<td>Weighting</td>
+<td>5</td>
+</tr>
+</tbody>
+</table>
+<h4 id="design-principles">Design Principles<a class="headerlink" href="#design-principles" title="Permanent link">&para;</a></h4>
+<table>
+<thead>
+<tr>
+<th>Principle</th>
+<th>Application</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Brevity</strong></td>
+<td>Each cell contains the minimum text needed to guide the marker. Full sentences are used only where necessary.</td>
+</tr>
+<tr>
+<td><strong>Consistency</strong></td>
+<td>The same column structure is used for every criterion, regardless of assessment type.</td>
+</tr>
+<tr>
+<td><strong>Scannability</strong></td>
+<td>Rows are ordered by criterion number. Criteria are not grouped by theme — the rubric order is preserved.</td>
+</tr>
+<tr>
+<td><strong>Completeness</strong></td>
+<td>Every criterion in the rubric appears in the table. No criterion is omitted.</td>
+</tr>
+<tr>
+<td><strong>Actionability</strong></td>
+<td>Each row tells the marker what to do, not just what to think.</td>
+</tr>
+</tbody>
+</table>
+<h4 id="formatting-guidance">Formatting Guidance<a class="headerlink" href="#formatting-guidance" title="Permanent link">&para;</a></h4>
+<p>Formatting will be finalised when we test examples. The following principles apply:</p>
+<ul>
+<li><strong>Font:</strong> Readable at A4/Letter size without zooming</li>
+<li><strong>Spacing:</strong> Compact but not cramped — enough white space to distinguish rows</li>
+<li><strong>Column widths:</strong> Proportional to content — "Criterion" and "Typical Feedback Comment" are wider; "#" and "Marks" are narrower</li>
+<li><strong>Borders:</strong> Light borders to distinguish cells without visual clutter</li>
+<li><strong>Header row:</strong> Bold, shaded, repeated if the table spans multiple pages</li>
+</ul>
+<h4 id="handling-large-rubrics">Handling Large Rubrics<a class="headerlink" href="#handling-large-rubrics" title="Permanent link">&para;</a></h4>
+<p>For rubrics with more than 20 criteria, the core table may exceed 1 page. In this case:</p>
+<ul>
+<li>The table is split across pages, with the header row repeated</li>
+<li>The supplemental page is moved to page 3</li>
+<li>The total printed output remains 3 pages maximum</li>
+</ul>
+<p>If the rubric is so large that 3 pages is not sufficient, the lecturer is advised to use the extended guide for screen marking instead of the printed core table.</p>
+<hr />
+<h3 id="33-the-supplemental-page">3.3 The Supplemental Page<a class="headerlink" href="#33-the-supplemental-page" title="Permanent link">&para;</a></h3>
+<h4 id="purpose_1">Purpose<a class="headerlink" href="#purpose_1" title="Permanent link">&para;</a></h4>
+<p>The supplemental page is the second page of the printed output. It provides context, framing, and additional guidance that does not fit in the core table.</p>
+<h4 id="content">Content<a class="headerlink" href="#content" title="Permanent link">&para;</a></h4>
+<p>The supplemental page may contain any of the following, depending on the assessment:</p>
+<table>
+<thead>
+<tr>
+<th>Section</th>
+<th>Purpose</th>
+<th>When Included</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Assessment Overview</strong></td>
+<td>Subject, assessment title, type, total marks, submission format, learning outcomes</td>
+<td>Always</td>
+</tr>
+<tr>
+<td><strong>Marking Guidance</strong></td>
+<td>How to use the core table, how to apply deductions, how to handle borderline cases</td>
+<td>Always</td>
+</tr>
+<tr>
+<td><strong>Feedback Framing</strong></td>
+<td>How to use the feedback comments, how to personalise them, how to avoid generic feedback</td>
+<td>Always</td>
+</tr>
+<tr>
+<td><strong>Memorandum Guidance</strong></td>
+<td>How to use the memorandum alongside the core table (if provided); what to do without one (if not provided)</td>
+<td>Always</td>
+</tr>
+<tr>
+<td><strong>Moderation Notes</strong></td>
+<td>Consistency checks, disagreement resolution, borderline decision guidance</td>
+<td>When moderation is required</td>
+</tr>
+<tr>
+<td><strong>Quality Assurance Checks</strong></td>
+<td>Over-marking and under-marking indicators, calibration guidance</td>
+<td>When second marking or external examination is required</td>
+</tr>
+<tr>
+<td><strong>Assessment-Specific Notes</strong></td>
+<td>Any guidance unique to this assessment — e.g., "This assessment builds on Part 2; check that Part 2 feedback was addressed"</td>
+<td>When applicable</td>
+</tr>
+</tbody>
+</table>
+<h4 id="design-principles_1">Design Principles<a class="headerlink" href="#design-principles_1" title="Permanent link">&para;</a></h4>
+<table>
+<thead>
+<tr>
+<th>Principle</th>
+<th>Application</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Brevity</strong></td>
+<td>The supplemental page is not a repeat of the extended guide. It is the minimum context needed to use the core table effectively.</td>
+</tr>
+<tr>
+<td><strong>Actionability</strong></td>
+<td>Each section tells the marker what to do, not just what to know.</td>
+</tr>
+<tr>
+<td><strong>Completeness</strong></td>
+<td>The supplemental page, combined with the core table, is sufficient for a first marker to mark the assessment without referring to the extended guide.</td>
+</tr>
+<tr>
+<td><strong>Referral</strong></td>
+<td>Where the marker needs more detail, the supplemental page refers to the extended guide (e.g., "For moderation guidance, see Section 3.7 of the extended (expanded) guide").</td>
+</tr>
+</tbody>
+</table>
+<h4 id="example-structure">Example Structure<a class="headerlink" href="#example-structure" title="Permanent link">&para;</a></h4>
+<div class="language-text highlight"><pre><span></span><code><span id="__span-0-1"><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a>┌─────────────────────────────────────────────────────────────┐
+</span><span id="__span-0-2"><a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>│  LECTURER MARKING GUIDE — [Assessment Title]                │
+</span><span id="__span-0-3"><a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a>│  [Subject] | [Assessment Type] | [Total Marks]              │
+</span><span id="__span-0-4"><a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a>├─────────────────────────────────────────────────────────────┤
+</span><span id="__span-0-5"><a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a>│                                                             │
+</span><span id="__span-0-6"><a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>│  ASSESSMENT OVERVIEW                                        │
+</span><span id="__span-0-7"><a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>│  - Learning outcomes assessed                               │
+</span><span id="__span-0-8"><a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a>│  - Submission format                                        │
+</span><span id="__span-0-9"><a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a>│  - Marking scale                                            │
+</span><span id="__span-0-10"><a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>│                                                             │
+</span><span id="__span-0-11"><a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a>│  MARKING GUIDANCE                                           │
+</span><span id="__span-0-12"><a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a>│  - How to use the core table                                │
+</span><span id="__span-0-13"><a id="__codelineno-0-13" name="__codelineno-0-13" href="#__codelineno-0-13"></a>│  - How to apply deductions                                  │
+</span><span id="__span-0-14"><a id="__codelineno-0-14" name="__codelineno-0-14" href="#__codelineno-0-14"></a>│  - How to handle borderline cases                           │
+</span><span id="__span-0-15"><a id="__codelineno-0-15" name="__codelineno-0-15" href="#__codelineno-0-15"></a>│                                                             │
+</span><span id="__span-0-16"><a id="__codelineno-0-16" name="__codelineno-0-16" href="#__codelineno-0-16"></a>│  FEEDBACK FRAMING                                           │
+</span><span id="__span-0-17"><a id="__codelineno-0-17" name="__codelineno-0-17" href="#__codelineno-0-17"></a>│  - How to use the feedback comments                         │
+</span><span id="__span-0-18"><a id="__codelineno-0-18" name="__codelineno-0-18" href="#__codelineno-0-18"></a>│  - How to personalise feedback                              │
+</span><span id="__span-0-19"><a id="__codelineno-0-19" name="__codelineno-0-19" href="#__codelineno-0-19"></a>│                                                             │
+</span><span id="__span-0-20"><a id="__codelineno-0-20" name="__codelineno-0-20" href="#__codelineno-0-20"></a>│  MEMORANDUM GUIDANCE                                        │
+</span><span id="__span-0-21"><a id="__codelineno-0-21" name="__codelineno-0-21" href="#__codelineno-0-21"></a>│  - Using the memorandum alongside the core table            │
+</span><span id="__span-0-22"><a id="__codelineno-0-22" name="__codelineno-0-22" href="#__codelineno-0-22"></a>│  - Marking without a memorandum                             │
+</span><span id="__span-0-23"><a id="__codelineno-0-23" name="__codelineno-0-23" href="#__codelineno-0-23"></a>│                                                             │
+</span><span id="__span-0-24"><a id="__codelineno-0-24" name="__codelineno-0-24" href="#__codelineno-0-24"></a>│  MODERATION NOTES                                           │
+</span><span id="__span-0-25"><a id="__codelineno-0-25" name="__codelineno-0-25" href="#__codelineno-0-25"></a>│  - Consistency checks                                       │
+</span><span id="__span-0-26"><a id="__codelineno-0-26" name="__codelineno-0-26" href="#__codelineno-0-26"></a>│  - Borderline decision guidance                             │
+</span><span id="__span-0-27"><a id="__codelineno-0-27" name="__codelineno-0-27" href="#__codelineno-0-27"></a>│                                                             │
+</span><span id="__span-0-28"><a id="__codelineno-0-28" name="__codelineno-0-28" href="#__codelineno-0-28"></a>└─────────────────────────────────────────────────────────────┘
+</span></code></pre></div>
+<hr />
+<h3 id="34-the-extended-guide">3.4 The Extended Guide<a class="headerlink" href="#34-the-extended-guide" title="Permanent link">&para;</a></h3>
+<h4 id="purpose_2">Purpose<a class="headerlink" href="#purpose_2" title="Permanent link">&para;</a></h4>
+<p>The extended guide is the full screen version of the Lecturer Marking Guide. It is designed to be:</p>
+<ul>
+<li><strong>Comprehensive</strong> — every criterion, every deduction trigger, every feedback comment</li>
+<li><strong>Referenced</strong> — used during moderation, second marking, and external examination</li>
+<li><strong>Navigable</strong> — structured with clear headings and cross-references</li>
+<li><strong>Defensible</strong> — provides the rationale for every mark awarded or deducted</li>
+</ul>
+<h4 id="structure_1">Structure<a class="headerlink" href="#structure_1" title="Permanent link">&para;</a></h4>
+<p>The extended guide contains the following sections:</p>
+<table>
+<thead>
+<tr>
+<th>Section</th>
+<th>Content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Assessment Overview</strong></td>
+<td>Subject, assessment title, type, total marks, submission format, learning outcomes, assessment purpose</td>
+</tr>
+<tr>
+<td><strong>Evidence Map</strong></td>
+<td>Where to look for evidence for each requirement</td>
+</tr>
+<tr>
+<td><strong>Criterion-Level Marking Guidance</strong></td>
+<td>For each criterion: purpose, evidence locations, expected evidence, full-mark expectations, minor/moderate/major deduction triggers, zero-mark conditions, common student errors, reusable feedback comments, moderation notes</td>
+</tr>
+<tr>
+<td><strong>Deduction Framework</strong></td>
+<td>How to apply deductions consistently — minor, moderate, major, zero</td>
+</tr>
+<tr>
+<td><strong>Feedback Bank</strong></td>
+<td>Reusable, criterion-specific feedback comments, organised by performance level</td>
+</tr>
+<tr>
+<td><strong>Moderation Guide</strong></td>
+<td>Consistency checks, disagreement resolution, borderline decision guidance</td>
+</tr>
+<tr>
+<td><strong>Quality Assurance Checks</strong></td>
+<td>Over-marking and under-marking indicators, calibration guidance</td>
+</tr>
+<tr>
+<td><strong>Memorandum Guidance</strong></td>
+<td>How to use the memorandum alongside the extended guide; what to do without one</td>
+</tr>
+</tbody>
+</table>
+<h4 id="criterion-level-marking-guidance-the-13-column-structure">Criterion-Level Marking Guidance — The 13-Column Structure<a class="headerlink" href="#criterion-level-marking-guidance-the-13-column-structure" title="Permanent link">&para;</a></h4>
+<p>The core of the extended guide is the criterion-level marking guidance. Each criterion is presented with the following fields:</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Criterion</strong></td>
+<td>Criterion name</td>
+</tr>
+<tr>
+<td><strong>Weighting</strong></td>
+<td>Marks available</td>
+</tr>
+<tr>
+<td><strong>Purpose</strong></td>
+<td>Why the criterion exists — what capability, skill, knowledge, or competency is being assessed</td>
+</tr>
+<tr>
+<td><strong>Evidence Locations</strong></td>
+<td>Where the marker should look</td>
+</tr>
+<tr>
+<td><strong>Expected Evidence</strong></td>
+<td>What should be present if the criterion has been met</td>
+</tr>
+<tr>
+<td><strong>Full Mark Expectations</strong></td>
+<td>What excellent work looks like</td>
+</tr>
+<tr>
+<td><strong>Minor Deduction Triggers</strong></td>
+<td>What justifies a small deduction</td>
+</tr>
+<tr>
+<td><strong>Moderate Deduction Triggers</strong></td>
+<td>What justifies a moderate deduction</td>
+</tr>
+<tr>
+<td><strong>Major Deduction Triggers</strong></td>
+<td>What justifies a large deduction</td>
+</tr>
+<tr>
+<td><strong>Zero Mark Conditions</strong></td>
+<td>When 0 is appropriate</td>
+</tr>
+<tr>
+<td><strong>Common Student Errors</strong></td>
+<td>What students typically get wrong</td>
+</tr>
+<tr>
+<td><strong>Reusable Feedback Comments</strong></td>
+<td>What feedback to provide, organised by performance level</td>
+</tr>
+<tr>
+<td><strong>Moderation Notes</strong></td>
+<td>What moderators should verify</td>
+</tr>
+</tbody>
+</table>
+<h4 id="design-principles_2">Design Principles<a class="headerlink" href="#design-principles_2" title="Permanent link">&para;</a></h4>
+<table>
+<thead>
+<tr>
+<th>Principle</th>
+<th>Application</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Depth</strong></td>
+<td>Each field is populated with as much detail as is useful. There is no page limit.</td>
+</tr>
+<tr>
+<td><strong>Consistency</strong></td>
+<td>The same 13-column structure is used for every criterion, regardless of assessment type.</td>
+</tr>
+<tr>
+<td><strong>Specificity</strong></td>
+<td>Feedback comments are criterion-specific, not generic. Deduction triggers are observable, not subjective.</td>
+</tr>
+<tr>
+<td><strong>Defensibility</strong></td>
+<td>Every deduction trigger is justified by reference to the rubric or the assessment brief.</td>
+</tr>
+<tr>
+<td><strong>Moderation-readiness</strong></td>
+<td>The moderation notes for each criterion tell the moderator what to verify.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h3 id="35-the-deduction-framework">3.5 The Deduction Framework<a class="headerlink" href="#35-the-deduction-framework" title="Permanent link">&para;</a></h3>
+<h4 id="purpose_3">Purpose<a class="headerlink" href="#purpose_3" title="Permanent link">&para;</a></h4>
+<p>The deduction framework provides a consistent way to apply deductions across criteria. It ensures that two markers reading the same submission apply the same deduction for the same shortcoming.</p>
+<h4 id="structure_2">Structure<a class="headerlink" href="#structure_2" title="Permanent link">&para;</a></h4>
+<p>The deduction framework has two components:</p>
+<table>
+<thead>
+<tr>
+<th>Component</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Deduction Bands</strong></td>
+<td>Descriptive bands that define what constitutes a minor, moderate, major, or zero deduction</td>
+</tr>
+<tr>
+<td><strong>Institutional Configuration</strong></td>
+<td>Configurable deduction ranges that align with institutional policy</td>
+</tr>
+</tbody>
+</table>
+<h4 id="deduction-bands">Deduction Bands<a class="headerlink" href="#deduction-bands" title="Permanent link">&para;</a></h4>
+<table>
+<thead>
+<tr>
+<th>Band</th>
+<th>Description</th>
+<th>Typical Indicator</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Full Marks</strong></td>
+<td>Criterion fully met; no meaningful shortcomings</td>
+<td>All expected evidence is present; quality is excellent</td>
+</tr>
+<tr>
+<td><strong>Minor Deduction</strong></td>
+<td>Criterion largely met; small gaps or weaknesses</td>
+<td>One element is missing or underdeveloped; quality is good but not excellent</td>
+</tr>
+<tr>
+<td><strong>Moderate Deduction</strong></td>
+<td>Criterion partially met; noticeable shortcomings</td>
+<td>Several elements are missing or underdeveloped; quality is satisfactory but not good</td>
+</tr>
+<tr>
+<td><strong>Major Deduction</strong></td>
+<td>Criterion barely met; significant shortcomings</td>
+<td>Most elements are missing or underdeveloped; quality is poor</td>
+</tr>
+<tr>
+<td><strong>Zero</strong></td>
+<td>Criterion not met; no evidence</td>
+<td>No evidence of the required capability, skill, or knowledge</td>
+</tr>
+</tbody>
+</table>
+<h4 id="institutional-configuration">Institutional Configuration<a class="headerlink" href="#institutional-configuration" title="Permanent link">&para;</a></h4>
+<p>The deduction bands are descriptive. The numerical ranges are configurable:</p>
+<table>
+<thead>
+<tr>
+<th>Configuration</th>
+<th>Options</th>
+<th>Default</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Deduction ranges</strong></td>
+<td>Institution-specific (e.g., minor –5% to –20%)</td>
+<td>Descriptive bands (no fixed percentages)</td>
+</tr>
+<tr>
+<td><strong>Marking scale</strong></td>
+<td>0–100, 0–10, A–F, pass/fail</td>
+<td>0–100</td>
+</tr>
+<tr>
+<td><strong>Rounding</strong></td>
+<td>Round up, round down, round to nearest</td>
+<td>Institution-specific</td>
+</tr>
+</tbody>
+</table>
+<p>The lecturer confirms the institutional configuration at <strong>Checkpoint 2 — Evidence Gate</strong>.</p>
+<h4 id="applying-the-framework">Applying the Framework<a class="headerlink" href="#applying-the-framework" title="Permanent link">&para;</a></h4>
+<p>For each criterion, the marker:</p>
+<ol>
+<li>Reads the full-mark expectations.</li>
+<li>Compares the submission against the expectations.</li>
+<li>Identifies which deduction band best describes the submission.</li>
+<li>Applies the deduction according to the institutional configuration.</li>
+<li>Records the deduction and the reason in the feedback.</li>
+</ol>
+<p>The deduction framework is not a formula. It is a <strong>structured judgment aid</strong>. The marker remains responsible for the final mark.</p>
+<hr />
+<h3 id="36-the-feedback-bank">3.6 The Feedback Bank<a class="headerlink" href="#36-the-feedback-bank" title="Permanent link">&para;</a></h3>
+<h4 id="purpose_4">Purpose<a class="headerlink" href="#purpose_4" title="Permanent link">&para;</a></h4>
+<p>The feedback bank provides reusable, criterion-specific feedback comments that the marker can use, adapt, or personalise. It saves marking time and ensures consistency across submissions.</p>
+<h4 id="structure_3">Structure<a class="headerlink" href="#structure_3" title="Permanent link">&para;</a></h4>
+<p>The feedback bank is organised by criterion and by performance level:</p>
+<table>
+<thead>
+<tr>
+<th>Performance Level</th>
+<th>Feedback Type</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Strong Performance</strong></td>
+<td>Feedback for submissions that meet or exceed full-mark expectations</td>
+</tr>
+<tr>
+<td><strong>Meets Expectations</strong></td>
+<td>Feedback for submissions that meet the criterion with minor shortcomings</td>
+</tr>
+<tr>
+<td><strong>Minor Improvements Required</strong></td>
+<td>Feedback for submissions that are functional but have noticeable gaps</td>
+</tr>
+<tr>
+<td><strong>Significant Improvements Required</strong></td>
+<td>Feedback for submissions with major shortcomings</td>
+</tr>
+<tr>
+<td><strong>Insufficient Evidence</strong></td>
+<td>Feedback for submissions with no meaningful evidence of the criterion</td>
+</tr>
+</tbody>
+</table>
+<h4 id="example-enquiry-validation">Example — Enquiry Validation<a class="headerlink" href="#example-enquiry-validation" title="Permanent link">&para;</a></h4>
+<table>
+<thead>
+<tr>
+<th>Performance Level</th>
+<th>Feedback Comment</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Strong Performance</strong></td>
+<td>Comprehensive validation has been implemented across all enquiry form fields, providing users with immediate and meaningful feedback.</td>
+</tr>
+<tr>
+<td><strong>Meets Expectations</strong></td>
+<td>Validation has been implemented successfully and prevents most invalid submissions.</td>
+</tr>
+<tr>
+<td><strong>Minor Improvements Required</strong></td>
+<td>Validation is functional but could be expanded to additional fields and enhanced with clearer user feedback.</td>
+</tr>
+<tr>
+<td><strong>Significant Improvements Required</strong></td>
+<td>Validation has been attempted; however, several input fields continue to allow invalid data.</td>
+</tr>
+<tr>
+<td><strong>Insufficient Evidence</strong></td>
+<td>No meaningful validation functionality was demonstrated for the enquiry form.</td>
+</tr>
+</tbody>
+</table>
+<h4 id="design-principles_3">Design Principles<a class="headerlink" href="#design-principles_3" title="Permanent link">&para;</a></h4>
+<table>
+<thead>
+<tr>
+<th>Principle</th>
+<th>Application</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Criterion-specific</strong></td>
+<td>Feedback comments reference the specific criterion, not generic praise or criticism.</td>
+</tr>
+<tr>
+<td><strong>Actionable</strong></td>
+<td>Feedback comments tell the student what to do next, not just what was wrong.</td>
+</tr>
+<tr>
+<td><strong>Personalisation-ready</strong></td>
+<td>Feedback comments are written so that the marker can add a sentence of specific detail without rewriting the comment.</td>
+</tr>
+<tr>
+<td><strong>Consistent</strong></td>
+<td>Feedback comments use consistent terminology across criteria.</td>
+</tr>
+<tr>
+<td><strong>Constructive</strong></td>
+<td>Feedback comments are developmental, not punitive.</td>
+</tr>
+</tbody>
+</table>
+<h4 id="using-the-feedback-bank">Using the Feedback Bank<a class="headerlink" href="#using-the-feedback-bank" title="Permanent link">&para;</a></h4>
+<p>The marker:</p>
+<ol>
+<li>Identifies the performance level for the criterion.</li>
+<li>Selects the corresponding feedback comment.</li>
+<li>Personalises the comment with specific detail from the submission.</li>
+<li>Includes the comment in the student's feedback.</li>
+</ol>
+<p>The feedback bank is a <strong>starting point</strong>, not a final answer. The marker remains responsible for the feedback.</p>
+<hr />
+<h3 id="37-the-moderation-guide">3.7 The Moderation Guide<a class="headerlink" href="#37-the-moderation-guide" title="Permanent link">&para;</a></h3>
+<h4 id="purpose_5">Purpose<a class="headerlink" href="#purpose_5" title="Permanent link">&para;</a></h4>
+<p>The moderation guide supports consistent marking across scripts. It tells moderators what to check, how to check it, and what to do when they find inconsistencies.</p>
+<h4 id="structure_4">Structure<a class="headerlink" href="#structure_4" title="Permanent link">&para;</a></h4>
+<p>The moderation guide contains:</p>
+<table>
+<thead>
+<tr>
+<th>Section</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Consistency Checks</strong></td>
+<td>What to compare across scripts</td>
+</tr>
+<tr>
+<td><strong>Disagreement Resolution</strong></td>
+<td>What to do when markers disagree</td>
+</tr>
+<tr>
+<td><strong>Borderline Decision Guidance</strong></td>
+<td>How to handle submissions at grade boundaries</td>
+</tr>
+<tr>
+<td><strong>Over-Marking Indicators</strong></td>
+<td>What to watch for when marks may be too high</td>
+</tr>
+<tr>
+<td><strong>Under-Marking Indicators</strong></td>
+<td>What to watch for when marks may be too low</td>
+</tr>
+</tbody>
+</table>
+<h4 id="consistency-checks">Consistency Checks<a class="headerlink" href="#consistency-checks" title="Permanent link">&para;</a></h4>
+<p>The moderator should check:</p>
+<ul>
+<li>Are similar-quality submissions marked similarly?</li>
+<li>Are deductions applied consistently across scripts?</li>
+<li>Are feedback comments criterion-specific and actionable?</li>
+<li>Are borderline submissions marked consistently?</li>
+<li>Are the full-mark expectations applied consistently?</li>
+</ul>
+<h4 id="disagreement-resolution">Disagreement Resolution<a class="headerlink" href="#disagreement-resolution" title="Permanent link">&para;</a></h4>
+<p>When markers disagree:</p>
+<ol>
+<li>Both markers review the criterion-level marking guidance.</li>
+<li>Both markers review the submission against the full-mark expectations and deduction triggers.</li>
+<li>If disagreement persists, the moderator reviews the submission and makes a final decision.</li>
+<li>The decision is recorded, with rationale, for future calibration.</li>
+</ol>
+<h4 id="borderline-decision-guidance">Borderline Decision Guidance<a class="headerlink" href="#borderline-decision-guidance" title="Permanent link">&para;</a></h4>
+<p>For submissions at grade boundaries:</p>
+<ul>
+<li>Refer to the full-mark expectations and deduction triggers.</li>
+<li>Consider the submission as a whole, not just individual criteria.</li>
+<li>Apply the institutional rounding convention.</li>
+<li>Record the decision and rationale.</li>
+</ul>
+<h4 id="over-marking-indicators">Over-Marking Indicators<a class="headerlink" href="#over-marking-indicators" title="Permanent link">&para;</a></h4>
+<p>Watch for:</p>
+<ul>
+<li>Full marks awarded without evidence</li>
+<li>Deductions not applied where triggers are present</li>
+<li>Feedback that is generic or unsupported</li>
+<li>Marks that are consistently higher than the moderation sample</li>
+</ul>
+<h4 id="under-marking-indicators">Under-Marking Indicators<a class="headerlink" href="#under-marking-indicators" title="Permanent link">&para;</a></h4>
+<p>Watch for:</p>
+<ul>
+<li>Deductions applied without justification</li>
+<li>Full-mark expectations applied too strictly</li>
+<li>Feedback that is punitive rather than developmental</li>
+<li>Marks that are consistently lower than the moderation sample</li>
+</ul>
+<hr />
+<h3 id="38-quality-assurance-checks">3.8 Quality Assurance Checks<a class="headerlink" href="#38-quality-assurance-checks" title="Permanent link">&para;</a></h3>
+<h4 id="purpose_6">Purpose<a class="headerlink" href="#purpose_6" title="Permanent link">&para;</a></h4>
+<p>The quality assurance checks support calibration and defensibility. They tell the marker what to verify before finalising marks.</p>
+<h4 id="structure_5">Structure<a class="headerlink" href="#structure_5" title="Permanent link">&para;</a></h4>
+<p>The quality assurance checks contain:</p>
+<table>
+<thead>
+<tr>
+<th>Check</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Evidence Alignment</strong></td>
+<td>Verify that marks are supported by evidence</td>
+</tr>
+<tr>
+<td><strong>Deduction Justification</strong></td>
+<td>Verify that deductions are justified by the deduction triggers</td>
+</tr>
+<tr>
+<td><strong>Feedback Quality</strong></td>
+<td>Verify that feedback is criterion-specific, actionable, and constructive</td>
+</tr>
+<tr>
+<td><strong>Consistency</strong></td>
+<td>Verify that similar-quality submissions are marked similarly</td>
+</tr>
+<tr>
+<td><strong>Defensibility</strong></td>
+<td>Verify that marks could be defended to an external examiner</td>
+</tr>
+</tbody>
+</table>
+<h4 id="evidence-alignment">Evidence Alignment<a class="headerlink" href="#evidence-alignment" title="Permanent link">&para;</a></h4>
+<p>For each criterion, verify:</p>
+<ul>
+<li>The mark awarded is supported by evidence in the submission.</li>
+<li>The evidence is located where the evidence map says it should be.</li>
+<li>The evidence is of the quality described in the full-mark expectations.</li>
+</ul>
+<h4 id="deduction-justification">Deduction Justification<a class="headerlink" href="#deduction-justification" title="Permanent link">&para;</a></h4>
+<p>For each deduction, verify:</p>
+<ul>
+<li>The deduction is justified by a deduction trigger.</li>
+<li>The deduction band matches the severity of the shortcoming.</li>
+<li>The deduction is consistent with deductions applied to similar submissions.</li>
+</ul>
+<h4 id="feedback-quality">Feedback Quality<a class="headerlink" href="#feedback-quality" title="Permanent link">&para;</a></h4>
+<p>For each feedback comment, verify:</p>
+<ul>
+<li>The comment is criterion-specific.</li>
+<li>The comment is actionable.</li>
+<li>The comment is constructive.</li>
+<li>The comment is personalised with specific detail.</li>
+</ul>
+<h4 id="consistency">Consistency<a class="headerlink" href="#consistency" title="Permanent link">&para;</a></h4>
+<p>Across the cohort, verify:</p>
+<ul>
+<li>Similar-quality submissions are marked similarly.</li>
+<li>Deductions are applied consistently.</li>
+<li>Feedback comments are used consistently.</li>
+<li>Borderline submissions are marked consistently.</li>
+</ul>
+<h4 id="defensibility">Defensibility<a class="headerlink" href="#defensibility" title="Permanent link">&para;</a></h4>
+<p>For the cohort as a whole, verify:</p>
+<ul>
+<li>Marks are supported by evidence.</li>
+<li>Deductions are justified.</li>
+<li>Feedback is criterion-specific.</li>
+<li>Marking is consistent.</li>
+<li>Marking could be defended to an external examiner.</li>
+</ul>
+<hr />
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+    
+      
+      <nav class="md-footer__inner md-grid" aria-label="Footer" >
+        
+          
+          <a href="../part-2-generation-process/" class="md-footer__link md-footer__link--prev" aria-label="Previous: Part 2 — The Generation Process">
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+            </div>
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Previous
+              </span>
+              <div class="md-ellipsis">
+                Part 2 — The Generation Process
+              </div>
+            </div>
+          </a>
+        
+        
+          
+          <a href="../part-4-assessment-types/" class="md-footer__link md-footer__link--next" aria-label="Next: Part 4 — Assessment Type Guidance">
+            <div class="md-footer__title">
+              <span class="md-footer__direction">
+                Next
+              </span>
+              <div class="md-ellipsis">
+                Part 4 — Assessment Type Guidance
+              </div>
+            </div>
+            <div class="md-footer__button md-icon">
+              
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 11v2h12l-5.5 5.5 1.42 1.42L19.84 12l-7.92-7.92L10.5 5.5 16 11z"/></svg>
+            </div>
+          </a>
+        
+      </nav>
+    
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+    <div class="md-copyright__highlight">
+      Copyright &copy; 2026 Jessel Sookha
+    </div>
+  
+  
+</div>
+      
+        
+<div class="md-social">
+  
+    
+    
+    
+    
+    <a href="https://github.com/jesselsookha" target="_blank" rel="noopener" title="Jessel Sookha on GitHub" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M173.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6m-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3m44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9M252.8 8C114.1 8 8 113.3 8 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C436.2 457.8 504 362.9 504 252 504 113.3 391.5 8 252.8 8M105.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1m-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7m32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1m-11.4-14.7c-1.6 1-1.6 3.6 0 5.9s4.3 3.3 5.6 2.3c1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2"/></svg>
+    </a>
+  
+    
+    
+    
+    
+    <a href="https://www.linkedin.com/in/jesselsookha/" target="_blank" rel="noopener" title="Jessel Sookha on LinkedIn" class="md-social__link">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3M135.4 416H69V202.2h66.5V416zM102.2 96a38.5 38.5 0 1 1 0 77 38.5 38.5 0 1 1 0-77m282.1 320h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9z"/></svg>
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.sections", "navigation.expand", "navigation.indexes", "navigation.top", "navigation.tracking", "navigation.instant", "search.suggest", "search.highlight", "search.share", "content.code.copy", "content.code.annotate", "toc.follow", "navigation.footer"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="https://unpkg.com/mermaid@10/dist/mermaid.min.js"></script>
+      
+    
+  </body>
+</html>

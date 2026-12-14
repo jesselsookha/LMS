@@ -139,11 +139,10 @@ markdown_extensions:
 # =============================================================================
 plugins:
   - search
-  # - extrafiles:   # Uncomment after installing mkdocs-extrafiles
-  #     files:
-  #       - src: form/  # Copy form/ into built site
-  #         dest: form/
-
+  - extrafiles:
+      files:
+        - src: form/
+          dest: form/
 # =============================================================================
 # NAVIGATION
 # =============================================================================
@@ -165,7 +164,6 @@ nav:
   - Downloads:
     - Overview: downloads/index.md
     - Full LMS.md (V4): downloads/LMS-v4.md
-  - Prompt Generator: form/index.html
 
 # =============================================================================
 # EXTRA

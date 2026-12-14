@@ -141,8 +141,13 @@ plugins:
   - search
   - extrafiles:
       files:
-        - src: form/
-          dest: form/
+        - src: form/index.html
+          dest: form/index.html
+        - src: form/style.css
+          dest: form/style.css
+        - src: form/script.js
+          dest: form/script.js
+
 # =============================================================================
 # NAVIGATION
 # =============================================================================
